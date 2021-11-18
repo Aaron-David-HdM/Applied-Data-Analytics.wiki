@@ -4,8 +4,8 @@ Es werden Fragen wie "Wieviel Mehrumsatz kann das Unternehmen erwarten", "Wie wi
 ## Ideen(Usecases) für unsere drei Methoden:
 
 **Clustering:**
-- Welche Werbeanzeige erzeugt mehr Traffic im Online-Store?
-- (Welche Werbeanzeige erhöht den Traffic von welcher Zielgruppe?) -> Eventuell mit anderer Methode?
+1. Welche Werbeanzeige erzeugt mehr Traffic im Online-Store?
+2. (Welche Werbeanzeige erhöht den Traffic von welcher Zielgruppe?) -> Eventuell mit anderer Methode?
 
 **Regression:**
 
