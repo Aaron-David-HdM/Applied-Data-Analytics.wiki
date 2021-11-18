@@ -12,3 +12,17 @@ Es werden Fragen wie "Wieviel Mehrumsatz kann das Unternehmen erwarten", "Wie wi
 
 
 **Classification:**
+
+
+
+## Algorithmen:
+
+**Clustering:**
+
+
+
+**Regression:**
+
+
+
+**Classification:**
