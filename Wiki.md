@@ -19,3 +19,8 @@
 
 **Regression:**
 
+
+## Testmethoden
+
+**A/B-Test:** 
+
