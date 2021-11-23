@@ -6,4 +6,3 @@
 **Regression:**
 
 **Classification:** 
-`print("helloworld")`
