@@ -1,1 +1,1 @@
-Frage 1: 
+Frage 1: Wir würden gerne in Data Storytelling für jeden Usecase jeweils den erfolgreichsten Algorithmus präsentieren. Nicht jeden. In Ordnung?
