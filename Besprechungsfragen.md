@@ -5,3 +5,5 @@ Frage 2: Zu welchem Modell gehört der A/B-Test?
 Frage 3: Geeigneter Daten-Zeitraum für den A/B-Test?
 
 Frage 4: Welche Datenmenge ist optimal?
+
+Frage 5: Dürfen wir unsere Doku auch im GitHub-Wiki umsetzen?
