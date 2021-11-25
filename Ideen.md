@@ -4,7 +4,7 @@ Es werden Fragen wie "Wieviel Mehrumsatz kann das Unternehmen erwarten", "Wie wi
 Quelle für mögliche Modelle/Methoden/Algorithmen:
 https://github.com/kirenz/applied-analytics/blob/main/slides/L07_2_models_algorithms.pdf
 
-## Ideen(Usecases) für unsere drei Methoden:
+## Ideen(Usecases) für unsere drei Modelle:
 
 **Clustering:**
 1. Welche Werbeanzeige erzeugt mehr Traffic im Online-Store?
