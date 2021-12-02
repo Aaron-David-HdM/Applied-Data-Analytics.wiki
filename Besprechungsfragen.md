@@ -13,4 +13,4 @@ Frage 6: Kann die K-Means Cluster Analyse zusammen mit A/B Test benutzt werden?
 
 Frage 7: Müssen die zwei Werbeanzeigen aufgesplittet werden oder können die Daten zusammen in einer Statistik visualisiert werden?
 
-Frage 8: WIe kommen die Daten auf Google Analytics zustande? Prozente und Anzahl stimmen oft nicht überein. 
+Frage 8: Wie kommen die Daten auf Google Analytics zustande? Prozente und Anzahl stimmen oft nicht überein. 
