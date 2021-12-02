@@ -3,7 +3,12 @@ Frage 1: Wir würden gerne in Data Storytelling für jeden Usecase jeweils den e
 Frage 2: Zu welchem Modell gehört der A/B-Test?
 
 Frage 3: Geeigneter Daten-Zeitraum für den A/B-Test?
+         1 Monat?
 
 Frage 4: Welche Datenmenge ist optimal?
 
 Frage 5: Dürfen wir unsere Doku auch im GitHub-Wiki umsetzen?
+
+Frage 6: Kann die K-Means Cluster Analyse zusammen mit A/B Test benutzen?
+
+Frage 7: Müssen die zwei Werbeanzeigen aufgesplittet werden oder können die Daten zusammen in einer Statistik visualisiert werden?
