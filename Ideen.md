@@ -1,10 +1,12 @@
-
-***
 Wir sind eine Unternehmensberatung für Userinterfaceoptimierungen. Wir analysieren die bestehenden Daten von beispielsweise Websites, entwickeln neue Features/Verbesserungen und möchten diese verkaufen. Im Anschluss werden diese Ergebnisse dem Unternehmen mittels eines Dashboards vorgestellt.
 Es werden Fragen wie "Wieviel Mehrumsatz kann das Unternehmen erwarten", "Wie wird der Usertraffic auf der Website erhöht", "..." geklärt.
 
 Quelle für mögliche Modelle/Methoden/Algorithmen:
 https://github.com/kirenz/applied-analytics/blob/main/slides/L07_2_models_algorithms.pdf
+
+
+***
+
 
 ## Ideen(Usecases) für unsere drei Modelle:
 
@@ -34,4 +36,3 @@ https://github.com/kirenz/applied-analytics/blob/main/slides/L07_2_models_algori
 
 **Classification:**
 
-***
