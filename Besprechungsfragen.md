@@ -22,3 +22,4 @@ Frage 10: Wie werden die Analysen von Data Analytics in Data Storytelling angewa
 Frage 11: Fragen zum Report: Was soll in die Excel-Tabelle und in die PowerPoint? (gereinigte Daten?)
                              Was soll in die PowerPoint/PDF? (Erklärungen zum Dashboard)
 
+Frage 12: Big Idea Worksheet: Was ist mit der 'audience' gemeint? Wir denken dabei an das Unternehmen, dem wir unsere Ergebnisse präsentieren. Stimmt das? 
