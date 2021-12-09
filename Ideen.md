@@ -10,6 +10,8 @@ https://github.com/kirenz/applied-analytics/blob/main/slides/L07_2_models_algori
 1. Welche Werbeanzeige erzeugt mehr Traffic im Online-Store?
 2. (Welche Werbeanzeige erhöht den Traffic von welcher Zielgruppe?) -> Eventuell mit anderer Methode?
 
+`print("Hello World")`
+
 **Regression:**
 
 
