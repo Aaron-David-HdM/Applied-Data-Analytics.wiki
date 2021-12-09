@@ -18,3 +18,7 @@ Frage 8: Wie kommen die Daten auf Google Analytics zustande? Prozente und Anzahl
 Frage 9: Wie genau soll unsere fiktive Firma (Auftraggeber) definiert werden?
 
 Frage 10: Wie werden die Analysen von Data Analytics in Data Storytelling angewandt? Werden alle drei Use Cases im Dashboard angezeigt?
+
+Frage 11: Fragen zum Report: Was soll in die Excel-Tabelle und in die PowerPoint? (gereinigte Daten?)
+                             Was soll in die PowerPoint/PDF? (Erklärungen zum Dashboard)
+
