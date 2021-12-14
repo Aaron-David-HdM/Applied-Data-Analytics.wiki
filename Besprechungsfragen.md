@@ -1,29 +1,39 @@
-1. Wir würden gerne in Data Storytelling für jeden Usecase jeweils den erfolgreichsten Algorithmus präsentieren. Nicht jeden. In Ordnung?
+Zu welchem Machine Learning-Methode gehört der A/B-Test in unserem Fall?
+> Antwort:
 
-2. Zu welchem Modell gehört der A/B-Test?
+Dürfen wir unsere Doku auch im [GitHub-Wiki](https://github.com/Aaron-David-HdM/Applied-Data-Analytics/wiki) umsetzen?
+> Antwort:
 
-3. Geeigneter Daten-Zeitraum für den A/B-Test?
-         1 Monat?
+Stimmt es, dass der A/B-Test eine Datenbeschaffungsmaßnahme ist? (So stellen wir uns das vor.)
+> Antwort:
 
-4. Welche Datenmenge ist optimal?
+Wie kommen die Daten auf Google Analytics zustande? Prozente und Anzahl stimmen oft nicht überein. Wir haben die [Daten](https://github.com/Aaron-David-HdM/Applied-Data-Analytics/blob/main/UseCase_1/Testgruppe_A.csv) nun angepasst.
 
-5. Dürfen wir unsere Doku auch im GitHub-Wiki umsetzen?
+> Antwort:
 
-6. Kann die K-Means Cluster Analyse zusammen mit A/B Test benutzt werden?
+Wie genau soll unsere fiktive Firma (Auftraggeber) von uns definiert werden?
+> Antwort:
 
-7. Müssen die zwei Werbeanzeigen aufgesplittet werden oder können die Daten zusammen in einer Statistik visualisiert werden?
+Wie werden die Analysen von Data Analytics in Data Storytelling angewandt? Werden alle drei Use Cases im Dashboard angezeigt?
+> Antwort:
 
-8. Wie kommen die Daten auf Google Analytics zustande? Prozente und Anzahl stimmen oft nicht überein. 
+Visualisierungen in Applied Data Analytics mit 'Seaborn' und in Data Storytelling mit 'plotly'? -> Doppelte Arbeit?
+> Antwort:
 
-9. Wie genau soll unsere fiktive Firma (Auftraggeber) definiert werden?
+Wir würden gerne in Data Storytelling für jeden Usecase jeweils den erfolgreichsten/zielführendsten Algorithmus präsentieren. Nicht jeden, aber kurzes Erwähnen der anderen durchgeführten Algorithmen. In Ordnung?
+> Antwort:
 
-10. Wie werden die Analysen von Data Analytics in Data Storytelling angewandt? Werden alle drei Use Cases im Dashboard angezeigt?
+Frage zum Report: Was soll genau in die Excel-Tabelle? Nur Rohdaten oder bereinigte Daten?
+> Antwort:
 
-11. Fragen zum Report: Was soll in die Excel-Tabelle und in die PowerPoint? (gereinigte Daten?)
-                             Was soll in die PowerPoint/PDF? (Erklärungen zum Dashboard)
+Frage zum Report: Was genau kommt in die PDF ? (Erklärungen zum Dashboard oder nochmals Visualisierungen, die wir der Firma vorstellen?)
+> Antwort:
 
-12. Big Idea Worksheet: Was ist mit der 'audience' gemeint? Wir denken dabei an das Unternehmen, dem wir unsere Ergebnisse präsentieren. Stimmt das? 
+Big Idea Worksheet: Was ist mit der [audience](https://drive.google.com/file/d/1rqKJSGaK7wyiClDi6RO-weDc3Vrhg5ZJ/view) gemeint? Wir denken dabei an das Unternehmen, dem wir unsere Ergebnisse präsentieren. Stimmt das?
+> Antwort:
 
-13. Soll das Dashboard auf einem Server laufen oder reicht es, wenn es lokal abrufbar ist?
+Soll das Dashboard auf einem Server laufen oder reicht es, wenn es lokal abrufbar/ausführbar ist?
+> Antwort:
 
-14. Wir haben unsere Daten an Hand des A/B-Tests generiert (Altersgruppen und Aufrufzahlen). Können wir diese Daten für die Regression und die Classification benutzen?
+Wir haben unsere Daten an Hand des A/B-Tests generiert (Altersgruppen und Aufrufzahlen). Können wir diese Daten auch für die Regression und die Classification benutzen?
+> Antwort:
