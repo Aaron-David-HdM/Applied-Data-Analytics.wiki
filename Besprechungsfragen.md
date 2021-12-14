@@ -25,3 +25,5 @@
 12. Big Idea Worksheet: Was ist mit der 'audience' gemeint? Wir denken dabei an das Unternehmen, dem wir unsere Ergebnisse präsentieren. Stimmt das? 
 
 13. Soll das Dashboard auf einem Server laufen oder reicht es, wenn es lokal abrufbar ist?
+
+14. Wir haben unsere Daten an Hand des A/B-Tests generiert (Altersgruppen und Aufrufzahlen). Können wir diese Daten für die Regression und die Classification benutzen?
