@@ -38,6 +38,6 @@ Soll das Dashboard auf einem Server laufen oder reicht es, wenn es lokal abrufba
 Wir haben unsere Daten an Hand des A/B-Tests generiert (Altersgruppen und Aufrufzahlen). Können wir diese Daten auch für die Regression und die Classification benutzen?
 > Antwort:
 
-Bei der Durchführung des A/B-Tests gibt es eine Variable (n), die die Anzahl der Nutzer der Seite angibt. Also in unserem Fall wie oft jemand auf die Werbung geklickt hat. Sollte diese Zahl für die Datensätze A und B gleich sein? 
+Bei der Durchführung des A/B-Tests gibt es eine Variable (n), die die Anzahl der Nutzer der Seite angibt. Also in unserem Fall wie oft jemand auf die Werbung geklickt hat. Sollte diese Zahl für die Datensätze A und B gleich sein? [Unser Test](https://github.com/Aaron-David-HdM/Applied-Data-Analytics/blob/main/UseCase_1/Durchf%C3%BChrung_A_B-Test.ipynb), [Ihr Beispiel](https://colab.research.google.com/github/kirenz/python-notebooks/blob/main/ab-test/ab_test_tutorial.ipynb#scrollTo=BSTo2jXbaN5w)
 
 Bei unserem Binomialtest kommt als Ergebnis eine sehr niedrige Zahl raus. Ist das so richtig? 
