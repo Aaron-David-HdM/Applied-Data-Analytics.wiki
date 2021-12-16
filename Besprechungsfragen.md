@@ -39,3 +39,5 @@ Wir haben unsere Daten an Hand des A/B-Tests generiert (Altersgruppen und Aufruf
 > Antwort:
 
 Bei der Durchführung des A/B-Tests gibt es eine Variable (n), die die Anzahl der Nutzer der Seite angibt. Also in unserem Fall wie oft jemand auf die Werbung geklickt hat. Sollte diese Zahl für die Datensätze A und B gleich sein? 
+
+Bei unserem Binomialtest kommt als Ergebnis eine sehr niedrige Zahl raus. Ist das so richtig? 
