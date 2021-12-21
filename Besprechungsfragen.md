@@ -25,6 +25,15 @@ Wir haben unsere Daten an Hand des A/B-Tests generiert (Altersgruppen und Aufruf
 ***
 # Neue Fragen für den 23.12.2021
 
+Unsere Idee zu Usecase 2:
+Marktsegmentierung: Kunden basierend auf ihren demografischen Merkmalen und ihrem Kaufverhalten gruppieren (clustern), um eine Marktstrategie für die Firma, die uns engagiert hat, auszuarbeiten.
+
+Dafür würden wir erneut auf Daten von Google Analytics zurückgreifen. Aufbauend auf unserem ersten Usecase würden wir nun herausarbeiten wollen, welche Zielgruppe welche Produkte kauft, um so der jüngeren Zielgruppe möglichst viele, passende Produkte anbieten zu können. Weiter untersuchen wir wieviel Geld die einzelnen Kunden bei ihrem Kauf ausgeben. Außerdem wollen wir noch das Besuch-zu-Kaufverhältnis untersuchen.
+
+Einen Termin vereinbaren.
+> Termin: 
+
+
 Dürfen wir unsere Doku auch im [GitHub-Wiki](https://github.com/Aaron-David-HdM/Applied-Data-Analytics/wiki) umsetzen?
 > Antwort:
 
