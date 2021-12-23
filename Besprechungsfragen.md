@@ -31,26 +31,26 @@ Marktsegmentierung: Kunden basierend auf ihren demografischen Merkmalen und ihre
 Dafür würden wir erneut auf Daten von Google Analytics zurückgreifen. Aufbauend auf unserem ersten Usecase würden wir nun herausarbeiten wollen, welche Zielgruppe welche Produkte kauft, um so der jüngeren Zielgruppe möglichst viele, passende Produkte anbieten zu können. Weiter untersuchen wir wieviel Geld die einzelnen Kunden bei ihrem Kauf ausgeben. Außerdem wollen wir noch das Besuch-zu-Kaufverhältnis untersuchen.
 
 Einen Termin vereinbaren.
-> Termin: 
+> Termin: In größerer Runde. Und weitere, kurze Besprechungen nach den Ferien.
 
 
 Dürfen wir unsere Doku auch im [GitHub-Wiki](https://github.com/Aaron-David-HdM/Applied-Data-Analytics/wiki) umsetzen?
-> Antwort:
+> Antwort: Ja!
 
 Bei der Durchführung des A/B-Tests gibt es eine Variable (n), die die Anzahl der Nutzer der Seite angibt. Also in unserem Fall wie oft jemand auf die Werbung geklickt hat. Sollte diese Zahl für die Datensätze A und B gleich sein? [Unser Test](https://github.com/Aaron-David-HdM/Applied-Data-Analytics/blob/main/UseCase_1/Durchf%C3%BChrung_A_B-Test.ipynb), [Ihr Beispiel](https://colab.research.google.com/github/kirenz/python-notebooks/blob/main/ab-test/ab_test_tutorial.ipynb#scrollTo=BSTo2jXbaN5w)
-> Antwort:
+> Antwort: Nein, müssen nicht gleich sein.
 
 Bei unserem Binomialtest kommt als Ergebnis eine sehr niedrige Zahl raus. Ist das so richtig? 
-> Antwort:
+> Antwort: Ergebnis von 0,00 deuten. -> Ist wohl ein gutes Ergebnis. 
 
 Frage zum Report: Was soll genau in die Excel-Tabelle? Nur Rohdaten oder bereinigte Daten?
-> Antwort: 
+> Antwort: Bereinigte Daten. (Geht darum, zu zeigen, dass wir Esxcel-Tabellen exportieren können.)
 
 Wir würden gerne in Data Storytelling für jeden Usecase jeweils den erfolgreichsten/zielführendsten Algorithmus präsentieren. Nicht jeden, aber kurzes Erwähnen der anderen durchgeführten Algorithmen. In Ordnung?
-> Antwort:
+> Antwort: Ja, ist sinnvoll.
 
 Visualisierungen in Applied Data Analytics mit 'Seaborn' und in Data Storytelling mit 'plotly'? -> Doppelte Arbeit?
-> Antwort:
+> Antwort: Wir können Plotly für beides benutzen.
 
 Wie werden die Analysen von Data Analytics in Data Storytelling angewandt? Werden alle drei Use Cases im Dashboard angezeigt?
-> Antwort:
+> Antwort: Nein müssen nicht, aber machen wir.
