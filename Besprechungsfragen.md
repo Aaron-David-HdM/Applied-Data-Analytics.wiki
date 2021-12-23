@@ -23,7 +23,7 @@ Wir haben unsere Daten an Hand des A/B-Tests generiert (Altersgruppen und Aufruf
 
 
 ***
-# Neue Fragen für den 23.12.2021
+# Fragen vom 23.12.2021
 
 **Unsere Idee zu Usecase 2:**
 Marktsegmentierung: Kunden basierend auf ihren demografischen Merkmalen und ihrem Kaufverhalten gruppieren (clustern), um eine Marktstrategie für die Firma, die uns engagiert hat, auszuarbeiten.
