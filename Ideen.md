@@ -19,7 +19,6 @@ Z-Achse: Altersgruppen
 1. Welche Werbeanzeige erzeugt mehr Traffic im Online-Store?
 2. (Welche Werbeanzeige erhöht den Traffic von welcher Zielgruppe?) -> Eventuell mit anderer Methode?
 
-`print("Hello World")`
 
 **Regression:**
 
