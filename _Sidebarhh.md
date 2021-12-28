@@ -1,1 +1,0 @@
-Hier kommt ein [Link](https://github.com/Aaron-David-HdM/Applied-Data-Analytics/wiki/UseCase-1#auftrag)
