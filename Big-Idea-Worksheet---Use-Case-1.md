@@ -25,3 +25,5 @@ Durch die fehlende Anpassung der Werbeschaltung, findet keine Veränderung der B
 # Unsere Big Idea
 Wir können statistisch belegen, welche Werbung die jeweilige Zielgruppe anspricht und zu höheren Besuchszahlen führt. 
 ***
+
+[Zurück zum 1. Usecase](https://github.com/Aaron-David-HdM/Applied-Data-Analytics/wiki/UseCase-1#auftrag)
