@@ -11,6 +11,11 @@ https://github.com/kirenz/applied-analytics/blob/main/slides/L07_2_models_algori
 ## Ideen(Usecases) für unsere drei Modelle:
 
 **Clustering:**
+
+x-Achse: Produktkategorien (Google Analytics -> Interessen -> Segmente mit kaufbereiten Zielgruppen)
+y-Achse: Gezahlter Preis pro Einkauf/Alter/Kategorie
+Z-Achse: Altersgruppen
+
 1. Welche Werbeanzeige erzeugt mehr Traffic im Online-Store?
 2. (Welche Werbeanzeige erhöht den Traffic von welcher Zielgruppe?) -> Eventuell mit anderer Methode?
 
