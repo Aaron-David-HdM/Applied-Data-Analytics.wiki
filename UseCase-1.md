@@ -14,7 +14,7 @@ Eindeutige Ergebnisse, mit denen die Marketingabteilung Entscheidungen treffen k
 #### Maßnahmen, welche die Zuschauergruppe ergreifen sollten
 Es sollten Entscheidungen getroffen werden, wodurch die Firma ihre gewünschte Zielgruppe besser erreichen kann. 
 ***
-# Was steht auf dem Spiel?
+## Was steht auf dem Spiel?
 
 #### Vorteile, wenn unser Publikum nach unseren Empfehlungen handelt
 Die statistisch belegten Ergebnisse führen, zusammen mit einer danach ausgelegten Werbeschaltung, zu besseren Besuchszahlen der gewünschten Zielgruppe. 
