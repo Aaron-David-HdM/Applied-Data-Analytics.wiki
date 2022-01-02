@@ -54,3 +54,12 @@ Visualisierungen in Applied Data Analytics mit 'Seaborn' und in Data Storytellin
 
 Wie werden die Analysen von Data Analytics in Data Storytelling angewandt? Werden alle drei Use Cases im Dashboard angezeigt?
 > Antwort: Nein müssen nicht, aber machen wir.
+
+
+***
+# Fragen für 2022
+
+Wo kommt die Interpretation der Ergebnisse hin? Unser Vorschlag: Knappe Interpretation in Applied Data und ausführlichere Interpretation für Data Storytelling. Hier werden die Ergebnisse ja auch den Zuhörern vorgestellt.
+> Antwort:
+
+
