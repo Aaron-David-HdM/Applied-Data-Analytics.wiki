@@ -44,7 +44,7 @@ Bei unserem Binomialtest kommt als Ergebnis eine sehr niedrige Zahl raus. Ist da
 > Antwort: Ergebnis von 0,00 deuten. -> Ist wohl ein gutes Ergebnis. 
 
 Frage zum Report: Was soll genau in die Excel-Tabelle? Nur Rohdaten oder bereinigte Daten?
-> Antwort: Bereinigte Daten. (Geht darum, zu zeigen, dass wir Esxcel-Tabellen exportieren können.)
+> Antwort: Bereinigte Daten. (Geht darum, zu zeigen, dass wir Excel-Tabellen exportieren können.)
 
 Wir würden gerne in Data Storytelling für jeden Usecase jeweils den erfolgreichsten/zielführendsten Algorithmus präsentieren. Nicht jeden, aber kurzes Erwähnen der anderen durchgeführten Algorithmen. In Ordnung?
 > Antwort: Ja, ist sinnvoll.
