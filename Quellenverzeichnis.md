@@ -1,5 +1,8 @@
 ## Quellen:
 
+**Clustering-Daten:**
+https://www.kaggle.com/aungpyaeap/supermarket-sales
+
 **Clustering/Regression/Classification:**
 https://cloudvane.net/data-science/machine-learning-101-clustering-regression-and-classification/
 
