@@ -6,6 +6,9 @@ https://www.kaggle.com/aungpyaeap/supermarket-sales
 **Clustering-Elbow-Point-Graph Guide**
 https://analyticsindiamag.com/beginners-guide-to-k-means-clustering/
 
+**Clustering-Youtube-Inder**
+https://www.youtube.com/watch?v=3Spa10-mwsw&ab_channel=KunaalNaik
+
 **Clustering/Regression/Classification:**
 https://cloudvane.net/data-science/machine-learning-101-clustering-regression-and-classification/
 
