@@ -62,4 +62,7 @@ Wie werden die Analysen von Data Analytics in Data Storytelling angewandt? Werde
 Wo kommt die Interpretation der Ergebnisse hin? Unser Vorschlag: Knappe Interpretation in Applied Data und ausführlichere Interpretation für Data Storytelling. Hier werden die Ergebnisse ja auch den Zuhörern vorgestellt.
 > Antwort:
 
+Wo finden wir den Bewertungsbogen/ die Bewertungskriterien?
+> Antwort: 
+
 
