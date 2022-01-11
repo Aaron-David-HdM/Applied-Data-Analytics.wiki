@@ -19,7 +19,8 @@ Z-Achse: Altersgruppen
 1. Welche Werbeanzeige erzeugt mehr Traffic im Online-Store?
 2. (Welche Werbeanzeige erhöht den Traffic von welcher Zielgruppe?) -> Eventuell mit anderer Methode?
 
-
+Nun die einzelnen Cluster untersuchen. Average der einzelnen Cluster untersuchen wie in diesem [Video](https://www.youtube.com/watch?v=3Spa10-mwsw&ab_channel=KunaalNaik). 
+Unteschied zwischen k-Means und Ward recherchieren!
 **Regression:**
 
 
