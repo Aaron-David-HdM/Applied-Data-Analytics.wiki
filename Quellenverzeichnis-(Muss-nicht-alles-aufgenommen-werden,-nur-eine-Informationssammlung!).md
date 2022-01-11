@@ -1,31 +1,31 @@
 ## Quellen:
 
 **Clustering-Daten:**
-https://www.kaggle.com/aungpyaeap/supermarket-sales
+- https://www.kaggle.com/aungpyaeap/supermarket-sales
 
 **Cluster Analyse:**
-https://foad.wtf/
+- https://foad.wtf/
 
 **Clustering-Elbow-Point-Graph Guide:**
-https://analyticsindiamag.com/beginners-guide-to-k-means-clustering/
-https://vitalflux.com/elbow-method-silhouette-score-which-better/
+- https://analyticsindiamag.com/beginners-guide-to-k-means-clustering/
+- https://vitalflux.com/elbow-method-silhouette-score-which-better/
 
 **Silhouetten Analyse:**
-https://scikit-learn.org/stable/auto_examples/cluster/plot_kmeans_silhouette_analysis.html#
-https://vitalflux.com/elbow-method-silhouette-score-which-better/
-https://dzone.com/articles/kmeans-silhouette-score-explained-with-python-exam
+- https://scikit-learn.org/stable/auto_examples/cluster/plot_kmeans_silhouette_analysis.html#
+- https://vitalflux.com/elbow-method-silhouette-score-which-better/
+- https://dzone.com/articles/kmeans-silhouette-score-explained-with-python-exam
 
 **Noise Data:**
-https://www.quora.com/What-do-we-mean-when-we-use-the-word-noise-in-data-science-and-statistics
+- https://www.quora.com/What-do-we-mean-when-we-use-the-word-noise-in-data-science-and-statistics
 
 **Clustering-Youtube-Inder**
-https://www.youtube.com/watch?v=3Spa10-mwsw&ab_channel=KunaalNaik
+- https://www.youtube.com/watch?v=3Spa10-mwsw&ab_channel=KunaalNaik
 
 **Clustering/Regression/Classification:**
-https://cloudvane.net/data-science/machine-learning-101-clustering-regression-and-classification/
+- https://cloudvane.net/data-science/machine-learning-101-clustering-regression-and-classification/
 
 **Supervised/Unsupervised/Semi-Supervised:**
-https://towardsdatascience.com/what-is-machine-learning-a-short-note-on-supervised-unsupervised-semi-supervised-and-aed1573ae9bb
+- https://towardsdatascience.com/what-is-machine-learning-a-short-note-on-supervised-unsupervised-semi-supervised-and-aed1573ae9bb
 
 **Types of Machine Learning, Algorithms, Labelled and Unlabelled Data:**
-https://livebook.manning.com/book/grokking-machine-learning/2-1-what-is-the-difference-between-labelled-and-unlabelled-data-/v-4/106
+- https://livebook.manning.com/book/grokking-machine-learning/2-1-what-is-the-difference-between-labelled-and-unlabelled-data-/v-4/106
