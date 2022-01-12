@@ -59,10 +59,18 @@ Wie werden die Analysen von Data Analytics in Data Storytelling angewandt? Werde
 ***
 # Fragen für 2022
 
+Wann ist die Präsentation / Deadline in den beiden Projekten?
+> Antwort:
+
+
 Wo kommt die Interpretation der Ergebnisse hin? Unser Vorschlag: Knappe Interpretation in Applied Data und ausführlichere Interpretation für Data Storytelling. Hier werden die Ergebnisse ja auch den Zuhörern vorgestellt.
 > Antwort:
 
 Wo finden wir den Bewertungsbogen/ die Bewertungskriterien?
 > Antwort: 
 
+Findet die Präsentation online statt? 
+> Antwort:
+
+Am Montag, den 24.01.2022 ist ein Termin um 14:15 Uhr, an dem ich aufgrund einer Prüfung nicht teilnehmen kann.
 
