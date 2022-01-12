@@ -62,7 +62,7 @@ Wie werden die Analysen von Data Analytics in Data Storytelling angewandt? Werde
 Anhand welcher Kriterien entscheidet man sich zwischen dem k-Means-Algorithmus und dem Ward-Algorithmus?
 > Antwort:
 
-Was ergibt hier mehr Sinn? 3 oder 4 CLuster? Auch im Hinblick auf unsere Daten.
+Was ergibt hier mehr Sinn? 3 oder 4 CLuster? Auch im Hinblick auf unsere Daten. [Clusteranalyse mit dem gesamten Datensatz](https://github.com/Aaron-David-HdM/Applied-Data-Analytics/blob/main/UseCase_2/Durchf%C3%BChrung%20der%20Clusternanalyse%20mit%20dem%20gesamten%20Datensatz.ipynb)
 > Antwort:
 
 Sind diese prozentualen Unterschiede bereits Signifikant? [Bessere Bewertungen und nierdrigere Ausgaben ](https://github.com/Aaron-David-HdM/Applied-Data-Analytics/blob/main/UseCase_2/Durchf%C3%BChrung%20der%20Clusternanalyse%20mit%20unterdurchschnittlichen%20Bewertungen.ipynb)
