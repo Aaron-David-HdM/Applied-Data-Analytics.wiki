@@ -65,7 +65,7 @@ Anhand welcher Kriterien entscheidet man sich zwischen dem k-Means-Algorithmus u
 Was ergibt hier mehr Sinn? 3 oder 4 CLuster? Auch im Hinblick auf unsere Daten. [Clusteranalyse mit dem gesamten Datensatz](https://github.com/Aaron-David-HdM/Applied-Data-Analytics/blob/main/UseCase_2/Durchf%C3%BChrung%20der%20Clusternanalyse%20mit%20dem%20gesamten%20Datensatz.ipynb) Betrifft aber theoretisch alle Clusteranalysen.
 > Antwort:
 
-Sind diese prozentualen Unterschiede bereits Signifikant? [Bessere Bewertungen und nierdrigere Ausgaben ](https://github.com/Aaron-David-HdM/Applied-Data-Analytics/blob/main/UseCase_2/Durchf%C3%BChrung%20der%20Clusternanalyse%20mit%20unterdurchschnittlichen%20Bewertungen.ipynb)
+Sind diese prozentualen Unterschiede bereits Signifikant? [Bessere Bewertungen und niedrigere Ausgaben ](https://github.com/Aaron-David-HdM/Applied-Data-Analytics/blob/main/UseCase_2/Durchf%C3%BChrung%20der%20Clusternanalyse%20mit%20unterdurchschnittlichen%20Bewertungen.ipynb)
 > Antwort:
 
 Wann ist die Präsentation / Deadline in den beiden Projekten?
