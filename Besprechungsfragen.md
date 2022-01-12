@@ -57,11 +57,19 @@ Wie werden die Analysen von Data Analytics in Data Storytelling angewandt? Werde
 
 
 ***
-# Fragen für 2022
+# Fragen für 2022:
+
+Anhand welcher Kriterien entscheidet man sich zwischen dem k-Means-Algorithmus und dem Ward-Algorithmus?
+> Antwort:
+
+Was ergibt hier mehr Sinn? 3 oder 4 CLuster? Auch im Hinblick auf unsere Daten.
+> Antwort:
+
+Sind diese prozentualen Unterschiede bereits Signifikant? [Bessere Bewertungen und nierdrigere Ausgaben ](https://github.com/Aaron-David-HdM/Applied-Data-Analytics/blob/main/UseCase_2/Durchf%C3%BChrung%20der%20Clusternanalyse%20mit%20unterdurchschnittlichen%20Bewertungen.ipynb)
+> Antwort:
 
 Wann ist die Präsentation / Deadline in den beiden Projekten?
 > Antwort:
-
 
 Wo kommt die Interpretation der Ergebnisse hin? Unser Vorschlag: Knappe Interpretation in Applied Data und ausführlichere Interpretation für Data Storytelling. Hier werden die Ergebnisse ja auch den Zuhörern vorgestellt.
 > Antwort:
