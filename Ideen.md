@@ -21,8 +21,9 @@ Z-Achse: Altersgruppen
 
 Nun die einzelnen Cluster untersuchen. Average der einzelnen Cluster untersuchen wie in diesem [Video](https://www.youtube.com/watch?v=3Spa10-mwsw&ab_channel=KunaalNaik). 
 Unteschied zwischen k-Means und Ward recherchieren!
-**Regression:**
 
+**Regression:**
+Ähnlich wie in Kirenz' Beispiel [Linear Regression Basics](https://github.com/kirenz/applied-analytics/blob/main/slides/linear_regression_basics.pdf) möchten wir die lineare Regression nutzen, um herauszufinden, inwieweit die Werbeinvestition die Verkäufe innerhalb unserer Zielgruppe (18-34 Jahre) steigert.
 
 
 **Classification:**
