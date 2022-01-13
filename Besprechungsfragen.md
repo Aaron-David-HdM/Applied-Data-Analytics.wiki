@@ -60,13 +60,13 @@ Wie werden die Analysen von Data Analytics in Data Storytelling angewandt? Werde
 # Fragen für 2022:
 
 Anhand welcher Kriterien entscheidet man sich zwischen dem k-Means-Algorithmus und dem Ward-Algorithmus?
-> Antwort: Sehr situativ und hat viel Interpretationsspielraum. Keine festen Regeln.
+> Antwort: Sehr situativ und hat viel Interpretationsspielraum. Keine festen Regeln. 
 
 Was ergibt hier mehr Sinn? 3 oder 4 CLuster? Auch im Hinblick auf unsere Daten. [Clusteranalyse mit dem gesamten Datensatz](https://github.com/Aaron-David-HdM/Applied-Data-Analytics/blob/main/UseCase_2/Durchf%C3%BChrung%20der%20Clusternanalyse%20mit%20dem%20gesamten%20Datensatz.ipynb) Betrifft aber theoretisch alle Clusteranalysen.
 > Antwort: So wie wir es gemacht haben, ist es gut. Vier Cluster aufgrund der Datenlage ist sinnvoll! 
 
 Sind diese prozentualen Unterschiede bereits Signifikant? [Bessere Bewertungen und niedrigere Ausgaben ](https://github.com/Aaron-David-HdM/Applied-Data-Analytics/blob/main/UseCase_2/Durchf%C3%BChrung%20der%20Clusternanalyse%20mit%20unterdurchschnittlichen%20Bewertungen.ipynb)
-> Antwort: Müsste weiter untersucht werden, gehört aber nicht  zu diesem Projekt.
+> Antwort: Müsste weiter untersucht werden (Hypothesentest), gehört aber nicht  zu diesem Projekt. Kann aber in der Dokumentation erwähnt werden. 
 
 Wann ist die Präsentation / Deadline in den beiden Projekten?
 > Antwort: KW6 oder 7.
