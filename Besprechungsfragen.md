@@ -57,7 +57,7 @@ Wie werden die Analysen von Data Analytics in Data Storytelling angewandt? Werde
 
 
 ***
-# Fragen für 2022:
+# Fragen für den 13.01.2022:
 
 Anhand welcher Kriterien entscheidet man sich zwischen dem k-Means-Algorithmus und dem Ward-Algorithmus?
 > Antwort: Sehr situativ und hat viel Interpretationsspielraum. Keine festen Regeln. 
@@ -81,4 +81,10 @@ Findet die Präsentation online statt?
 > Antwort: Wahrscheinlich online.
 
 Am Montag, den 24.01.2022 ist ein Termin um 14:15 Uhr, an dem ich aufgrund einer Prüfung nicht teilnehmen kann.
+
+***
+# Fragen für den 24.01.2022:
+
+In den Unterlagen wird oft vom Predicten gesprochen. Ist was zwingend notwendig? Wir haben z.B. mit unserem Clustering nichts vorrausgesagt, sondern Zusammenhänge aufgedeckt.
+> Antwort:
 
