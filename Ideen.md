@@ -26,13 +26,19 @@ Unteschied zwischen k-Means und Ward recherchieren!
 
 Ähnlich wie in Kirenz' Beispiel [Linear Regression Basics](https://github.com/kirenz/applied-analytics/blob/main/slides/linear_regression_basics.pdf) möchten wir die lineare Regression nutzen, um herauszufinden, inwieweit die Werbeinvestition die Verkäufe innerhalb unserer Zielgruppe (18-34 Jahre) steigert.
 
-Idee Linear Regression: Ähnlich wie in Kirenz' Beispiel Linear Regression Basics möchten wir die lineare Regression nutzen, um herauszufinden, inwieweit die Werbeinvestition die Verkäufe innerhalb unserer Zielgruppe (18-34 Jahre) steigert.
+Idee Linear Regression: 
 
-Daten Linear Regression: Verkäufe und Werbeausgaben und eventuell (falls möglich) Geschlecht.
+Wie werden die jährlichen Käufe pro Nutzer durch das Alter, Einkommen und Geschlecht beeinflusst? -> Y Predicten!
 
+Y = Käufe pro Jahr
+x1 = Jährliches Einkommen
+x2 = Alter
+x3 = Geschlecht
 
 
 **Classification:**
+
+Predicten, ob ein Nutzer etwas kauft oder nicht, anhand seines Alters, Einkommens und Geschlechts.
 
 Daten Classification: Monatliches Einkommen = Total * 10, Gender = 0,1 mit einer von uns festgelegten Anzahl, Age = random 18-34, Purchase = 0, 1 (zwischen Gender und Purchase den DF shufflen (-> df = df.sample(frac=1).reset_index(drop=True)))
 
