@@ -85,4 +85,15 @@ Am Montag, den 24.01.2022 ist ein Termin um 14:15 Uhr, an dem ich aufgrund einer
 ***
 # Fragen für den 24.01.2022:
 
+Klassifikation: 
+Das Ergebnis der Klassifikation ist leider nicht so gut. Zumindest laut unserer Interpretation:
+Nicht-Käufer als Käufer (falsch-positiv) nicht so schlimm, weil er sowieso nichts gekauft hätte.
+Käufer als Nicht-Käufer (falsch-negativ) schlecht, weil wir möglicherweise einen Käufer verlieren.
+
+[Klassifikation](https://github.com/Aaron-David-HdM/Applied-Data-Analytics/blob/main/UseCase_3/Durchfuehrung%20der%20Klassifikationsanalyse.ipynb).
+
+Was können wir dagegen machen? Kann das für dieses Porjekt so stehen bleiben?
+
+> Antwort:
+
 
