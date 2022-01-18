@@ -1,5 +1,8 @@
 ## Quellen:
 
+**Regression vs Klassifikation:**
+- https://data-science-blog.com/blog/2017/12/20/maschinelles-lernen-klassifikation-vs-regression/
+
 **Clustering-Daten:**
 - https://www.kaggle.com/aungpyaeap/supermarket-sales
 
