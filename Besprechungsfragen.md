@@ -87,8 +87,11 @@ Am Montag, den 24.01.2022 ist ein Termin um 14:15 Uhr, an dem ich aufgrund einer
 
 Klassifikation: 
 Das Ergebnis der Klassifikation ist leider nicht so gut. Zumindest laut unserer Interpretation:
-Nicht-Käufer als Käufer (falsch-positiv) nicht so schlimm, weil er sowieso nichts gekauft hätte.
-Käufer als Nicht-Käufer (falsch-negativ) schlecht, weil wir möglicherweise einen Käufer verlieren.
+- Nicht-Käufer als Käufer (falsch-positiv) nicht so schlimm, weil er sowieso nichts gekauft hätte.
+- Käufer als Nicht-Käufer (falsch-negativ) schlecht, weil wir möglicherweise einen Käufer verlieren.
+
+- Precision und Recall sind bei der Käuferklasse leider beide nicht gut.
+- Auch die accuracy und der f1-score sind nicht sonderlich berauschend. 
 
 [Klassifikation](https://github.com/Aaron-David-HdM/Applied-Data-Analytics/blob/main/UseCase_3/Durchfuehrung%20der%20Klassifikationsanalyse.ipynb).
 
