@@ -95,7 +95,7 @@ Das Ergebnis der Klassifikation ist leider nicht so gut. Zumindest laut unserer 
 
 [Klassifikation](https://github.com/Aaron-David-HdM/Applied-Data-Analytics/blob/main/UseCase_3/Durchfuehrung%20der%20Klassifikationsanalyse.ipynb).
 
-Was können wir dagegen machen? Kann das für dieses Porjekt so stehen bleiben?
+Was können wir dagegen machen? Kann das für dieses Projekt so stehen bleiben?
 
 > Antwort:
 
