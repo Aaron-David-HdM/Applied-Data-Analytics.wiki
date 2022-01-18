@@ -85,6 +85,4 @@ Am Montag, den 24.01.2022 ist ein Termin um 14:15 Uhr, an dem ich aufgrund einer
 ***
 # Fragen für den 24.01.2022:
 
-In den Unterlagen wird oft vom Predicten gesprochen. Ist was zwingend notwendig? Wir haben z.B. mit unserem Clustering nichts vorrausgesagt, sondern Zusammenhänge aufgedeckt.
-> Antwort:
 
