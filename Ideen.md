@@ -28,12 +28,12 @@ Unteschied zwischen k-Means und Ward recherchieren!
 
 Idee Linear Regression: 
 
-Wie werden die jährlichen Käufe pro Nutzer durch das Alter, Einkommen und Geschlecht beeinflusst? -> Y Predicten!
+* Y = Käufe pro Jahr
+* x1 = Jährliches Einkommen
+* x2 = Alter
+* x3 = Geschlecht
 
-Y = Käufe pro Jahr
-x1 = Jährliches Einkommen
-x2 = Alter
-x3 = Geschlecht
+Wie werden die jährlichen Käufe pro Nutzer durch das Alter, Einkommen und Geschlecht beeinflusst? -> Y Predicten!
 
 
 **Classification:**
