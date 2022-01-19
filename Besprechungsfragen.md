@@ -101,3 +101,6 @@ Was können wir dagegen machen? Kann das für dieses Projekt so stehen bleiben?
 
 Zu einer Unternehmensberatung gehört abschließend ja auch eine Beratung dazu. Wie weit muss diese umgesetzt werden?
 > Antwort:
+
+An der praktischen Umsetzung haben wir durchgehend zusammen gearbeitet. Wie sollen wir das in der Doku festhalten? Sie wollten ja, dass wir erkennbar machen, wer and welchen Inhalten gearbeitet hat.
+> Antwort:
