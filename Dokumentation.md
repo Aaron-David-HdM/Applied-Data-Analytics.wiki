@@ -5,7 +5,7 @@ Hier kommt unsere Dokumentation für's Erste rein.
 - Projektorganisation (GitHub, Wiki, KanbanBoard)
 - Einleitung über unsere Firma (Unternehmensberatung)
 - Data Science Lyfecycle!
-- UseCases (Auftrag/Idee, Daten, Umsetzung, Interpretation, Beratung)
+- UseCases (Auftrag/Idee, Daten, Umsetzung, Interpretation, Beratung) werden nach dem Data Science Lifecycle strukturiert.
 - Quellenverzeichnis
 
 
