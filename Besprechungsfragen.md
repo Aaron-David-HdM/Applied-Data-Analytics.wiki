@@ -99,4 +99,5 @@ Was können wir dagegen machen? Kann das für dieses Projekt so stehen bleiben?
 
 > Antwort:
 
-
+Zu einer Unternehmensberaturng gehört abschließend ja auch eine Beratung dazu. Wie weit muss diese umgesetzt werden?
+> Antwort:
