@@ -105,8 +105,8 @@ Zu einer Unternehmensberatung gehört abschließend ja auch eine Beratung dazu. 
 An der praktischen Umsetzung haben wir durchgehend zusammen gearbeitet. Wie sollen wir das in der Doku festhalten? Sie wollten ja, dass wir erkennbar machen, wer and welchen Inhalten gearbeitet hat.
 > Antwort:
 
-Wir sollen uns in Data Storytelling auch am Data Science Lifecycle orientieren. Wenn wir jedoch nicht auf unsere Datenbeschaffung/Datenbereinigung und auf das Model eingehen sollen, wo fangen wir dann beim DSL an? 
+Wir sollen uns in Data Storytelling auch am Data Science Lifecycle orientieren. Wenn wir jedoch nicht auf unsere Datenbeschaffung/Datenbereinigung und auf das Model eingehen sollen, wo fangen wir dann beim Data Science Lifecycle an? 
 > Antwort:
 
-Zählt das Dashboard als Deployment des DSL?
+Zählt das Dashboard als Deployment des Data Science Lifecycles?
 > Antwort:
