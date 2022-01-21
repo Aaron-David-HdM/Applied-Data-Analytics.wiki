@@ -1,6 +1,6 @@
 ## Quellen(in Doku benutzt):
 
-
+* Witzenleiter, M. (2021). Quick Guide A/B Testing: Wie Sie Ihr Website- und E-Commerce-Testing erfolgreich auf- und umsetzen (1. Aufl. 2021 Aufl.). Springer Gabler.
 
 
 ## Quellen(noch nicht in Doku benutzt):
