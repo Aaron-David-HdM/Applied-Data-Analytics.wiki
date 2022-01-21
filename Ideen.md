@@ -1,6 +1,18 @@
 Wir sind eine Unternehmensberatung für Userinterfaceoptimierungen. Wir analysieren die bestehenden Daten von beispielsweise Websites, entwickeln neue Features/Verbesserungen und möchten diese verkaufen. Im Anschluss werden diese Ergebnisse dem Unternehmen mittels eines Dashboards vorgestellt.
 Es werden Fragen wie "Wieviel Mehrumsatz kann das Unternehmen erwarten", "Wie wird der Usertraffic auf der Website erhöht", "..." geklärt.
 
+### Ideen:
+- Kurze Einleitung über das Projekt
+- Projektorganisation (GitHub, Wiki, KanbanBoard)
+- Einleitung über unsere Firma (Unternehmensberatung)
+- UseCases (Auftrag/Idee, Daten, Umsetzung, Interpretation, Beratung) werden nach dem Data Science Lifecycle strukturiert.
+- Quellenverzeichnis
+
+
+**Elbow Point Graph:**
+With an increase in the number of clusters (k), the average distance decreases. To find the optimal number of clusters (k), observe the plot and find the value of k for which there is a sharp and steep fall of the distance. This is will be an optimal point of k where an elbow occurs.
+
+
 Quelle für mögliche Modelle/Methoden/Algorithmen:
 https://github.com/kirenz/applied-analytics/blob/main/slides/L07_2_models_algorithms.pdf
 
