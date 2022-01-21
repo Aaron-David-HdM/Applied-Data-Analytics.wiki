@@ -121,3 +121,6 @@ Beispiel: [Darwin Core Task Group, (2015, 02. Juni). Darwin Core XML guide. TDWG
 
 Wir wollten in der Dokumentation auch über den Code schreiben. Müss dort auch grundlegender Code erklärt werden?
 > Antwort:
+
+Müssen wir Ihre Folien als Quellen angeben?
+> Antwort:
