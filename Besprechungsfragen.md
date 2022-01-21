@@ -118,3 +118,6 @@ Können wir im Quellenverzeichnis die Zitation mittels APA als Linknamen verwend
 
 Beispiel: [Darwin Core Task Group, (2015, 02. Juni). Darwin Core XML guide. TDWG. [16.08.2021]](https://dwc.tdwg.org/xml/.)
 > Antwort:
+
+Wir wollten in der Dokumentation auch über den Code schreiben. Müss dort auch grundlegender Code erklärt werden?
+> Antwort:
