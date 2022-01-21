@@ -1,4 +1,9 @@
-## Quellen:
+## Quellen(in Doku benutzt):
+
+
+
+
+## Quellen(noch nicht in Doku benutzt):
 
 **Regression vs Klassifikation:**
 - https://data-science-blog.com/blog/2017/12/20/maschinelles-lernen-klassifikation-vs-regression/
