@@ -18,3 +18,13 @@ Die fiktive Unternehmensberatung erhält von ihren Kunden Auträge, im Folgenden
 Aufträge im Folgenden UseCases genannt, die sich mit verschiedenen Unternehmensbereichen der Firmen beschäftigen.
 
 
+
+# Use Case 1 - A/B-Test:
+Einleitung: 
+
+
+## Was ist ein A/B-Test
+
+
+
+## Datenbeschaffung
