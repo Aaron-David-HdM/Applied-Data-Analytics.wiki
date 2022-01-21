@@ -22,14 +22,14 @@ Die fiktive Unternehmensberatung erhält von ihren Kunden Auträge, im Folgenden
 Der erste Auftrag bestand darin, die Besucherzahlen zweier, im Internet geschalteter Werbeanzeigen genauer zu analysieren, um zu ermitteln, welche der beiden Werbungen mehr Besucherzahlen auf der Shopseite des Kunden generiert. Dabei stand besonders die Zielgruppe des Kunden im Fokus, welche aus den 18 bis 34 Jahre alten Kunden besteht, um so ihr neues Sortiment bestmöglich an die entsprechende Altersgruppe vermarkten zu können. 
 
 
-## Was ist ein A/B-Test?
+### Was ist ein A/B-Test?
 
 Der A/B-Test ist eine Testmethode, um zwei verschiedene Darstellungsweisen zu bewerten. Mit ihm können Unternehmen zielgerichtete und testbasierte Entscheidungen treffen, welche zuvor bereits an der gewünschten Zielgruppe getestet wurden.  
 Wird A/B-Testing beispielsweise für die Optimierung einer Website eingesetzt, so wird ein bestimmtes Element der Website verändert. Bei der Durchführung wird der Testgruppe A die Website ohne eine Veränderung dargestellt, während Testgruppe B die Website inklusive der Veränderung sieht. 
 Es gibt einige Punkte, die es während eines A/B-Tests zu beachten gilt. Ein wichtiger Aspekt ist die Auswahl der Testgruppen, welche optimalerweise gleichgroß sein sollten. Außerdem sollte die Veränderung der Website nicht zu umfangreich sein, damit die Ergebnisse interpretierbar bleiben. 
 Durch die Verwendung mehrerer A/B-Tests kann sich ein Unternehmen den Bedürfnissen der Zielgruppe besser anpassen. Diese Testmethode stellt einen der zentralen Erfolgsfaktoren von Unternehmen wie 'Google' oder 'Netflix' dar (vgl. Witzenleiter, 2021, S.2 f.)
 
-## Datenbeschaffung
+### Datenbeschaffung
 
 Im Rahmen dieses Use Cases wurden Daten aus dem 'Google Merchandise Store' über 'Google Analytics' bezogen und für die jeweiligen analytischen Aufgaben etwas zurechtgeschnitten. Das Trackingtool 'Google Analytics' stellt für Unternehmen eine Möglichkeit dar, verschiedenste Daten zu ihrer Onlinepräsenz sowie ihren Onlinegeschäften zu sammeln, analysieren und visualisieren. Neben Daten wie der Absprungrate von Website-Besuchern, Sitzungsdauer und Kampagnentracking sammelt 'Google Analytics' auch demografische Daten wie das Alter, Land oder Geschlecht über die Besucher einer Website. Durch die Erfassung dieser Daten kann sich das Unternehmen oder der Betreiber der Website beispielsweise Werbemaßnahmen überlegen, um so gezielt bestimmte Zielgruppen anzusprechen und seine Geschäfte zu optimieren. Selbstverständlich sind diese Daten für Dritte nicht einsehbar. 'Google' ermöglicht es jedoch durch die öffentliche Bereitstellung von Echtzeitdaten ihres 'Merchandise Stores' mit sehr realitätsnahen Daten zu arbeiten. Daher stammt der in diesem Use Case verwendete Datensatz von 'Google Analytics'. Auf dem Trackingdashboard können einzelne Teilmengen der Analytics-Daten - sog. Segmente - bequem zu einem Datensatz zusammengesetzt werden. Für den A/B-Test waren Segmente zu den Besucherzahlen, dem Zeitraum sowie dem Alter der Besucher nötig. Diese können dann nach dem Zusammensetzen des Datensatzes als CSV-Datei oder Excel-Tabelle heruntergeladen werden.
 
