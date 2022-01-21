@@ -1,4 +1,4 @@
-# Wer ist unsere Publikum?
+# Wer ist unser Publikum?
 
 ## Unsere Kommunikationspartner 
 * Geschäftsführung der Firma, die uns angestellt hat
