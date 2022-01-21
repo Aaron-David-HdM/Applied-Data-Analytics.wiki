@@ -1,7 +1,7 @@
 
 # Einleitung
 
-Im Rahmen des Projektes 'Applied Data Analytics' arbeiteten wir unter der Federführung einer fiktiven Unternehmensberatung, welche unter Zuhilfenahme von Datenanalysen andere Unternehmen berät. Ziel unserer fiktiven Firma ist es, unseren Kunden, anhand ihrer Kunden- und Verkaufsdaten, Möglichkeiten zur Verbesserung ihrer Verkaufszahlen sowie Verbesserungen ihrer Geschäftsmodelle aufzuzeigen.
+Im Rahmen des Projektes 'Applied Data Analytics' arbeiteten wir unter der Federführung einer fiktiven Unternehmensberatung, welche unter Zuhilfenahme von Datenanalysen andere Unternehmen berät. Ziel unserer fiktiven Firma ist es, unseren Kunden, anhand ihrer Kunden- und Verkaufsdaten, Möglichkeiten zur Verbesserung ihrer Verkaufszahlen sowie Geschäftsmodelle aufzuzeigen. Zum Abschluss des Projektes werden unseren Kunden die Ergebnisse dann mittels eines interaktiven Dashboards präsentiert, auf dem, neben der Erzeugung von Reports sowie Excel-Tabellen, Datenvisualisierungen in Form von Graphen, Charts und Plots zu finden sind. 
 
 
 
