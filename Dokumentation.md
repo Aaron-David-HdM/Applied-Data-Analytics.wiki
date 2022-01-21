@@ -22,7 +22,7 @@ Die fiktive Unternehmensberatung erhält von ihren Kunden Auträge, im Folgenden
 Der erste Auftrag bestand darin, die Besucherzahlen zweier, im Internet geschalteter Werbeanzeigen genauer zu analysieren, um zu ermitteln, welche der beiden Werbungen mehr Besucherzahlen auf der Shopseite des Kunden generiert. Dabei stand besonders die Zielgruppe des Kunden im Fokus, welche aus den 18 bis 34 Jahre alten Kunden besteht, um so ihr neues Sortiment bestmöglich an die entsprechende Altersgruppe vermarkten zu können. 
 
 
-## Was ist ein A/B-Test
+## Was ist ein A/B-Test?
 
 Der A/B-Test ist eine Testmethode, um zwei verschiedene Darstellungsweisen zu bewerten. Mit ihm können Unternehmen zielgerichtete und testbasierte Entscheidungen treffen, welche zuvor bereits an der gewünschten Zielgruppe getestet wurden.  
 Wird A/B-Testing beispielsweise für die Optimierung einer Website eingesetzt, so wird ein bestimmtes Element der Website verändert. Bei der Durchführung wird der Testgruppe A die Website ohne eine Veränderung dargestellt, während Testgruppe B die Website inklusive der Veränderung sieht. 
