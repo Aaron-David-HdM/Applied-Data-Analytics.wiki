@@ -114,7 +114,7 @@ Zählt das Dashboard als Deployment des Data Science Lifecycles?
 Bewertungskriterien
 > Antwort:
 
-Können wir im Quellenverzeichnis die Zitation mittels APA als Linknamen verwenden und unter der jeweiligen Zitation die Quelle verlinken? -> Schöne Nutzung von Markdown. Und selbiges bei möglichen Abbildungen?
+Können wir im Quellenverzeichnis die Zitation mittels APA als Linknamen verwenden und unter der jeweiligen Zitation die Quelle verlinken? -> Schöne Nutzung von Markdown. Und ebenso bei möglichen Abbildungen?
 
 Beispiel: [Darwin Core Task Group, (2015, 02. Juni). Darwin Core XML guide. TDWG. [16.08.2021]](https://dwc.tdwg.org/xml/.)
 > Antwort:
