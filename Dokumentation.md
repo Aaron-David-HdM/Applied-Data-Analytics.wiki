@@ -5,10 +5,10 @@ Im Rahmen des Projektes 'Applied Data Analytics' wurden unter der Federführung 
 
 # Projektorganisation
 
-Das Projekt wurde in diesem Fall als Partnerarbeit bearbeitet und mit dem Projekt "Data Storytelling", welches ebenfalls von Prof. Dr. Jan Kirenz durchgeführt wurde, verbunden. 
+Das Projekt wurde in diesem Fall als Partnerarbeit bearbeitet und mit dem Projekt 'Data Storytelling', welches ebenfalls von Prof. Dr. Jan Kirenz durchgeführt wurde, verbunden. 
 Innerhalb des Projekts gab es bereits einige Vorgaben bezüglich der Tools, die für das Projektmanagement genutzt werden sollten. 
-Hierbei handelt es sich unter anderem um die Nutzung eines "GitHub Project Boards". Dieses [Kanban Board](https://github.com/Aaron-David-HdM/Applied-Data-Analytics/projects?type=beta) lässt sich in ein Repository auf "GitHub" integrieren und eignet sich für die Dokumentation des Arbeitsprozesses. 
-Der Webserver "GitHub" wurde ebenfalls für die Strukturierung und Bereitstellung des Codes und der Daten, welche meist in Form von Jupyter Notebooks oder CSV-Dateien vorlagen, verwendet. Die Jupyter Notebooks wurden mit Hilfe von "Google Colab" erstellt, so war es problemlos möglich, die Notebooks für beide Gruppenmitglieder zur kollaborativen Arbeit bereitzustellen und über GitHub zu versionieren. 
+Hierbei handelt es sich unter anderem um die Nutzung eines 'GitHub Project Boards'. Dieses [Kanban Board](https://github.com/Aaron-David-HdM/Applied-Data-Analytics/projects?type=beta) lässt sich in ein Repository auf "GitHub" integrieren und eignet sich für die Dokumentation des Arbeitsprozesses. 
+Der Webserver "GitHub" wurde ebenfalls für die Strukturierung und Bereitstellung des Codes und der Daten, welche meist in Form von Jupyter Notebooks oder CSV-Dateien vorlagen, verwendet. Die Jupyter Notebooks wurden mit Hilfe von 'Google Colab' erstellt, so war es problemlos möglich, die Notebooks für beide Gruppenmitglieder zur kollaborativen Arbeit bereitzustellen und über GitHub zu versionieren. 
 Als Tool für die Dokumentation gibt es, ähnlich wie das "GitHub Project Board" die Möglichkeit, ein Wiki in ein bestehendes GitHub-Repository einzubinden. Zur Gestaltung der einzelnen Seiten wird ausschließlich markdown verwendet. Außerdem können die erstellten Seiten beliebig angeordnet werden und es wird automatisch ein Inhaltsverzeichnis mit Verlinkungen erzeugt. 
 
 
@@ -29,7 +29,7 @@ Der erste Auftrag bestand darin, die Besucherzahlen zweier, im Internet geschalt
 Der A/B-Test ist eine Testmethode, um zwei verschiedene Darstellungsweisen zu bewerten. Mit ihm können Unternehmen zielgerichtete und testbasierte Entscheidungen treffen, welche zuvor bereits an der gewünschten Zielgruppe getestet wurden.  
 Wird A/B-Testing beispielsweise für die Optimierung einer Website eingesetzt, so wird ein bestimmtes Element der Website verändert. Bei der Durchführung wird der Testgruppe A die Website ohne eine Veränderung dargestellt, während Testgruppe B die Website inklusive der Veränderung sieht. 
 Es gibt einige Punkte, die es während eines A/B-Tests zu beachten gilt. Ein wichtiger Aspekt ist die Auswahl der Testgruppen, welche optimalerweise gleichgroß sein sollten. Außerdem sollte die Veränderung der Website nicht zu umfangreich sein, damit die Ergebnisse interpretierbar bleiben. 
-Durch die Verwendung mehrerer A/B-Tests kann sich ein Unternehmen den Bedürfnissen der Zielgruppe besser anpassen. Diese Testmethode stellt einen zentralen Erfolgsfaktor von Unternehmen wie "Google" oder "Netflix" dar (vgl. Witzenleiter, 2021, S.2 f.)
+Durch die Verwendung mehrerer A/B-Tests kann sich ein Unternehmen den Bedürfnissen der Zielgruppe besser anpassen. Diese Testmethode stellt einen zentralen Erfolgsfaktor von Unternehmen wie 'Google' oder 'Netflix' dar (vgl. Witzenleiter, 2021, S.2 f.)
 
 ## Datenbeschaffung
 
