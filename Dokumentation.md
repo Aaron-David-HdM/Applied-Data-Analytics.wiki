@@ -20,7 +20,8 @@ Aufträge im Folgenden UseCases genannt, die sich mit verschiedenen Unternehmens
 
 
 # Use Case 1 - A/B-Test:
-Einleitung: 
+
+Der erste Auftrag bestand darin, die Besucherzahlen zweier, im Internet geschalteter Werbeanzeigen genauer zu analysieren, um zu ermitteln, welche der beiden Werbungen mehr Besucherzahlen auf der Shopseite des Kunden generiert. Dabei stand besonders die Zielgruppe des Kunden im Fokus, welche aus den 18 bis 34 Jahre alten Kunden besteht, um so ihr neues Sortiment bestmöglich an die entsprechende Altersgruppe vermarkten zu können. 
 
 
 ## Was ist ein A/B-Test
@@ -28,3 +29,5 @@ Einleitung:
 
 
 ## Datenbeschaffung
+
+Im Rahmen dieses Use Cases wurden Daten aus dem 'Google Merchandise Store' über 'Google Analytics' bezogen und für die jeweiligen analytischen Aufgaben etwas zurechtgeschnitten. Das Trackingtool 'Google Analytics' stellt für Unternehmen eine Möglichkeit dar, verschiedenste Daten zu ihrer Onlinepräsenz sowie ihren Onlinegeschäften zu sammeln, analysieren und visualisieren. Neben Daten wie der Absprungrate von Webseitenbesuchern, Sitzungsdauer und Kampagnentracking sammelt Google Analytics auch demografische Daten wie das Alter, Land oder Geschlecht über die Besucher einer Webseite. Durch die Erfassung dieser Daten kann sich das Unternehmen oder der Betreiber der Webseite beispielsweise Werbemaßnahmen überlegen, um so gezielt bestimmte Zielgruppen anzusprechen und seine Geschäfte zu optimieren. Selbstverständlich sind diese Daten für Dritte nicht einsehbar. Google ermöglicht es jedoch durch die öffentliche Bereitstellung von Echtzeitdaten ihres Merchandise Store's mit sehr realitätsnahen Daten zu arbeiten. Daher stammt, der in diesem Use Case verwendete Datensatz von Google Analytics. Auf dem Trackingdashboard können einzelne Datenabschnitte - sog. Segmente - bequem zu einem Datensatz zusammengesetzt werden. Für den A/B-Test waren Segmente zu den Besucherzahlen, dem Zeitraum sowie dem Alter der Besucher nötig. Diese konnten dann nach dem Zusammensetzten der 
