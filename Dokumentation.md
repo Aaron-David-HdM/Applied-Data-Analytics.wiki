@@ -3,6 +3,13 @@
 
 Im Rahmen des Projektes 'Applied Data Analytics' wurden unter der Federführung einer fiktiven Unternehmensberatung, welche unter Zuhilfenahme von Datenanalysen andere Unternehmen berät, die generellen Methoden und Konzepte der Datenanalyse angewandt. Ziel dieser fiktiven Firma ist es, ihren Kunden, anhand ihrer Kunden- und Verkaufsdaten, Möglichkeiten zur Verbesserung ihrer Verkaufszahlen sowie Geschäftsmodelle aufzuzeigen. Zum Abschluss des Projektes werden ihren Kunden die Ergebnisse dann mittels eines interaktiven Dashboards präsentiert, auf dem, neben der Erzeugung von Reports sowie Excel-Tabellen, Datenvisualisierungen in Form von Graphen, Charts und Plots zu finden sind. 
 
+# Projektorganisation
+
+Das Projekt "Applied Data Analytics" wurde in diesem Fall als Partnerarbeit bearbeitet und mit dem Projekt "Data Storytelling", welches ebenfalls von Prof. Dr. Jan Kirenz durchgeführt wurde, verbunden. 
+Innerhalb des Projekts gab es bereits einige Vorgaben bezüglich der Tools, die für das Projektmanagement genutzt werden sollten. Hierbei handelt es sich unter anderem um die Nutzung eines "GitHub Project Boards". Dieses [Kanban Board](https://github.com/Aaron-David-HdM/Applied-Data-Analytics/projects?type=beta) lässt sich in ein Repository auf "GitHub" integrieren und eignet sich für die Dokumentation des Arbeitsprozesses. 
+Der Webserver "GitHub" wurde ebenfalls für die Strukturierung und Bereitstellung des Codes und der Daten, welche meist in Form von Jupyter Notebooks oder CSV-Dateien vorlagen, verwendet. Die Jupyter Notebooks wurden mit Hilfe von "Google Colab" ausgeführt, so war es problemlos möglich, die Notebooks für beide Gruppenmitglieder bereitzustellen. 
+Als Tool für die Dokumentation gibt es, ähnlich wie das "GitHub Project Board" die Möglichkeit, ein Wiki in ein bestehendes GitHub-Repository einzubinden. Zur Gestaltung der einzelnen Seiten wird ausschließlich markdown verwendet. Außerdem können die erstellten Seiten beliebig angeordnet werden und es wird automatisch ein Inhaltsverzeichnis mit Verlinkungen erzeugt. 
+
 
 # Die Unternehmensberatung
 
