@@ -12,7 +12,7 @@ Der Webserver "GitHub" wurde ebenfalls für die Strukturierung und Bereitstellun
 Als Tool für die Dokumentation gibt es, ähnlich wie das "GitHub Project Board" die Möglichkeit, ein Wiki in ein bestehendes GitHub-Repository einzubinden. Zur Gestaltung der einzelnen Seiten wird ausschließlich markdown verwendet. Außerdem können die erstellten Seiten beliebig angeordnet werden und es wird automatisch ein Inhaltsverzeichnis mit Verlinkungen erzeugt. 
 
 
-# Konzept der unternehmensberatung
+# Konzept der Unternehmensberatung
 
 Die fiktive Unternehmensberatung erhält von ihren Kunden Auträge, im Folgenden Use Cases genannt sowie einen Zugang zu Kunden- und Geschäftdaten für verschiedenste Datenanalysen. Ziel dieser Analysen ist es, den zu beratenden Kunden Möglichkeiten aufzuzeigen, wie sie ihre Verkaufsszahlen, Kundenzufriedenheit oder Geschäftsmodelle verbessern und anpassen können.
 Aufträge im Folgenden UseCases genannt, die sich mit verschiedenen Unternehmensbereichen der Firmen beschäftigen.
