@@ -18,7 +18,7 @@ Als Tool für die Dokumentation gibt es, ähnlich wie das "GitHub Project Board"
 
 ### Die Unternehmensberatung
 
-Aufträge im Folgenden UseCases genannt, die sich mit verschiedenen Themenbereichen der Firmen beschäftigen.
+Aufträge im Folgenden UseCases genannt, die sich mit verschiedenen Unternehmensbereichen der Firmen beschäftigen.
 
 
 ### Ideen:
