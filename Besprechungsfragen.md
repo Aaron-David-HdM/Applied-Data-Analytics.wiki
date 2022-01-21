@@ -110,3 +110,11 @@ Wir sollen uns in Data Storytelling auch am Data Science Lifecycle orientieren. 
 
 Zählt das Dashboard als Deployment des Data Science Lifecycles?
 > Antwort:
+
+Bewertungskriterien
+> Antwort:
+
+Können wir im Quellenverzeichnis die Zitation mittels APA als Linknamen verwenden und unter der jeweiligen Zitation die Quelle verlinken? -> Schöne Nutzung von Markdown. Und selbiges bei möglichen Abbildungen?
+
+Beispiel: [Darwin Core Task Group, (2015, 02. Juni). Darwin Core XML guide. TDWG. [16.08.2021]](https://dwc.tdwg.org/xml/.)
+> Antwort:
