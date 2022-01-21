@@ -1,10 +1,15 @@
-Hier kommt unsere Dokumentation für's Erste rein.
+
+# Einleitung
+
+Im Rahmen des Projektes 'Applied Data Analytics' arbeiteten wir unter der Federführung einer fiktiven Unternehmensberatung, welche unter Zuhilfenahme von Datenanalysen andere Unternehmen berät. Ziel unserer fiktiven Firma ist es, unseren Kunden, anhand ihrer Kunden- und Verkaufsdaten, Möglichkeiten zur Verbesserung ihrer Verkaufszahlen sowie Verbesserungen ihrer Geschäftsmodelle aufzuzeigen.
+
+
+
 
 ### Ideen:
-
+- Kurze Einleitung über das Projekt
 - Projektorganisation (GitHub, Wiki, KanbanBoard)
 - Einleitung über unsere Firma (Unternehmensberatung)
-- Data Science Lyfecycle!
 - UseCases (Auftrag/Idee, Daten, Umsetzung, Interpretation, Beratung) werden nach dem Data Science Lifecycle strukturiert.
 - Quellenverzeichnis
 
