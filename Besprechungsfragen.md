@@ -85,7 +85,7 @@ Am Montag, den 24.01.2022 ist ein Termin um 14:15 Uhr, an dem ich aufgrund einer
 ***
 # Fragen für den 24.01.2022:
 Wann sind die Präsentationen?
-> Antwort:
+> Antwort: 14.02. oder 15.02. Applied Data Analytics und 09.02. Data Storytelling
 
 Klassifikation: 
 Das Ergebnis der Klassifikation ist leider nicht so gut. Zumindest laut unserer Interpretation:
@@ -99,30 +99,32 @@ Das Ergebnis der Klassifikation ist leider nicht so gut. Zumindest laut unserer 
 
 Was können wir dagegen machen? Kann das für dieses Projekt so stehen bleiben?
 
-> Antwort:
+> Antwort:Ja wir müssen nur gut erklären können, warum wir uns für welchen Threshold entschieden haben und was Accuracy/Precision/Recall ist und wie diese durch den Threshold beeinflusst werden.
 
 Zu einer Unternehmensberatung gehört abschließend ja auch eine Beratung dazu. Wie weit muss diese umgesetzt werden?
-> Antwort:
+> Antwort: Nicht so weit.
 
 An der praktischen Umsetzung haben wir durchgehend zusammen gearbeitet. Wie sollen wir das in der Doku festhalten? Sie wollten ja, dass wir erkennbar machen, wer and welchen Inhalten gearbeitet hat.
-> Antwort:
+> Antwort: Einmal am Anfang schreiben, dass wir alles zusammen bearbeitet haben.
 
 Wir sollen uns in Data Storytelling auch am Data Science Lifecycle orientieren. Wenn wir jedoch nicht auf unsere Datenbeschaffung/Datenbereinigung und auf das Model eingehen sollen, wo fangen wir dann beim Data Science Lifecycle an? 
-> Antwort:
+> Antwort: Lifecylce fällt raus.
 
 Zählt das Dashboard als Deployment des Data Science Lifecycles?
-> Antwort:
+> Antwort: Lifecylce fällt raus.
 
 Bewertungskriterien
-> Antwort:
+> Antwort: Kommen...
 
 Können wir im Quellenverzeichnis die Zitation mittels APA als Linknamen verwenden und unter der jeweiligen Zitation die Quelle verlinken? -> Schöne Nutzung von Markdown. Und ebenso bei möglichen Abbildungen?
 
 Beispiel: [Darwin Core Task Group, (2015, 02. Juni). Darwin Core XML guide. TDWG. [16.08.2021]](https://dwc.tdwg.org/xml/.)
-> Antwort:
+> Antwort: Ja dürfen wir.
 
-Wir wollten in der Dokumentation auch über den Code schreiben. Müss dort auch grundlegender Code erklärt werden?
-> Antwort:
+Wir wollten in der Dokumentation auch über den Code schreiben. Müssen dort auch grundlegender Code erklärt werden?
+> Antwort: Ja so wie wir es wollen. Mit Code-Markdown einfügen!
 
 Müssen wir Ihre Folien als Quellen angeben?
-> Antwort:
+> Antwort: Nein.
+
+**Regression nochmal mit mehr YearlyPurchases machen!**
