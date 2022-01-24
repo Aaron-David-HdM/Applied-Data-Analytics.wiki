@@ -84,6 +84,8 @@ Am Montag, den 24.01.2022 ist ein Termin um 14:15 Uhr, an dem ich aufgrund einer
 
 ***
 # Fragen für den 24.01.2022:
+Wann sind die Präsentationen?
+> Antwort:
 
 Klassifikation: 
 Das Ergebnis der Klassifikation ist leider nicht so gut. Zumindest laut unserer Interpretation:
