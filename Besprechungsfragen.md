@@ -128,3 +128,13 @@ Müssen wir Ihre Folien als Quellen angeben?
 > Antwort: Nein.
 
 **Regression nochmal mit mehr YearlyPurchases machen!**
+
+***
+
+# Fragen für den 24.01.2022:
+
+Wie ausführlich sollte der Report in Data Storytelling sein?
+> Antwort:
+
+Wie würden in Data Storytelling nur auf den A/B-Test, das Clustering und die Classification eingehen. Ist das in Ordnung, wenn wir nicht auf alle 4 Use Cases von 'Applied Data Analytics' eingehen?
+>Antwort 
