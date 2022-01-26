@@ -141,3 +141,24 @@ df.to_csv('Werbung_A.csv', sep=',')
 
 ### Datenanpassung für die zweite Werbeanzeige
 
+Zunächst wurde auch hier wieder eine Verbindung zum 'GitHub'-Repository hergestellt und die beiden Python-Bibliotheken 'Numpy' und 'Pandas' importiert. Außerdem wird die CSV-Datei der ersten Werbeanzeige als Pandas-Dataframe geladen.
+
+Im weiteren Verlauf wurden die Besucherzahlen der einzelnen Altersgruppen auf den A/B-Test zugeschnitten, um ein möglichst gute Ergebnis zu erzielen. Dabei wurden die Besucherzahlen der Altersgruppen innerhalb der Unternehmens-Zielgruppe, also 18-34 Jahre, erhöht und die Bersucherzahlen der restlichen Altersgruppen reduziert.
+
+Umgesetzt wurde dies, indem zuerst pro Altersgruppe ein leeres Dictionary angelegt wurde, welches mittels Iteration über den Datensatz mit den gesteigerten Besucherzahlen der jeweiligen Altersgruppe gefüllt wurde. Die angepassten Werte wurden mit einem Zufallswert zwischen eins und vier multipliziert und durch zehn dividiert, um somit eine zufällige Steigerung von 10-30% zu erzielen. Dieser Wert wurde dann erneut mit der Besucherzahl addiert und diese dann auf eine Ganzzahl gerundet. Im Anschluss wurde dann aus den Dictionaries wieder ein 'Pandas'-Dataframe erzeugt. 
+
+```python
+age_18_24 = {}
+
+for key, value in df["18-24"].iteritems():
+  value = int(round(value + (value * (np.random.randint(1, 4) / 10))))
+  age_18_24[key] = value
+
+df['18-24'] = df.index.to_series().map(age_18_24)
+```
+
+
+
+
+Optimalerweise hätte hier noch ein Seed (Wert, der immer die selben 'zufälligen' Zahlen generiert) bei dem Erzeugen der zufällig generierten Werte angegeben werden müssen, um den Code auch zu einem späteren Zeitpunkt nochmals ausführen zu können. Leider ist dies erst nach der Durchführung des A/B-Tests und der Interpretation der Ergebnisse aufgefallen, weshalb dies aus zeitlichen Gründen nur erwähnt, nicht aber umgesetzt wurde.
+
