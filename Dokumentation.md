@@ -48,7 +48,7 @@ Durch die Verwendung mehrerer A/B-Tests kann sich ein Unternehmen den Bedürfnis
 
 Im Rahmen dieses Use Cases wurden Daten aus dem 'Google Merchandise Store' über 'Google Analytics' bezogen und für die jeweiligen analytischen Aufgaben etwas zurechtgeschnitten. Das Trackingtool 'Google Analytics' stellt für Unternehmen eine Möglichkeit dar, verschiedenste Daten zu ihrer Onlinepräsenz sowie ihren Onlinegeschäften zu sammeln, analysieren und visualisieren. Neben Daten wie der Absprungrate von Website-Besuchern, Sitzungsdauer und Kampagnentracking sammelt 'Google Analytics' auch demografische Daten wie das Alter, Land oder Geschlecht über die Besucher einer Website. Durch die Erfassung dieser Daten kann sich das Unternehmen oder der Betreiber der Website beispielsweise Werbemaßnahmen überlegen, um so gezielt bestimmte Zielgruppen anzusprechen und seine Geschäfte zu optimieren. Selbstverständlich sind diese Daten für Dritte nicht einsehbar. 'Google' ermöglicht es jedoch durch die öffentliche Bereitstellung von Echtzeitdaten ihres 'Merchandise Stores' mit sehr realitätsnahen Daten zu arbeiten. Daher stammt der in diesem Use Case verwendete Datensatz von 'Google Analytics'. Auf dem Trackingdashboard können einzelne Teilmengen der Analytics-Daten - sog. Segmente - bequem zu einem Datensatz zusammengesetzt werden. Für den A/B-Test waren Segmente zu den Besucherzahlen, dem Zeitraum sowie dem Alter der Besucher nötig. Diese können dann nach dem Zusammensetzen des Datensatzes als CSV-Datei oder Excel-Tabelle heruntergeladen werden.
 
-### Datenbereinigung und Datenanpassung
+### Datenbereinigung
 
 Für die Durchführung des A/B-Tests wird jeweils ein Datensatz der Testgruppe A und B benötigt. Die beiden Datensätze sollten im gleichen Zeitraum entstanden sein und sich durch die ausgewählte Zielgruppe unterscheiden. Da dies jedoch auf 'Google Analytics' nicht möglich war, wurde ein Datensatz im Zeitraum eines beliebigen Monats heruntergeladen und für beide Testgruppen benutzt. Damit dies möglich war, mussten die Daten von Testgruppe B etwas verändert und auf die Bedürfnisse der Testmethode angepasst werden.  
 'Google Analytics' hat zudem eine Beschränkung was die maximale Anzahl der zu verknüpfenden Segmente angeht. Somit mussten die verschiedenen Altersgruppen zunächst auf zwei Tabellen aufgeteilt und im Nachhinein wieder zu einer Tabelle zusammengeführt werden.   
@@ -79,7 +79,6 @@ df_2 = pd.read_csv(filepath_2, decimal=',')
 | 02.08.21 | 01.08.2021 - 31.08.2021 | Alle Nutzer | 2.505 |
 
 _Ausschnitt des ersten Rohdatensatzes_
-
 
 Im Anschluss an den Daten- und Bibliotheken-Import wurden die beiden Datensätze dann auf NaN-Werte überprüft und von diesen bereinigt, da diese für die weitere Datenanalyse von Nachteil gewesen wären. Außerdem gab es zunächst ein Problem mit der Nutzer-Spalte, da deren Zahlenwerte vom Objekt-Datentyp waren und durch die, in Deutschland unüblichen, Dezimaltrennzeichen nicht einfach in, nach deutschen Regeln getrennte, Integer-Datentypen konvertiert werden konnten. Um dieses Problem zu lösen, wurden die 'Nutzer'-Zellen zunächst zu Strings konvertiert, bei denen dann der Punkt durch einen leeren String ersetzt wurde. Zusätzlich wurde die 'Zeitraum'-Spalte gelöscht, da diese für die weitere Datenanalyse obsolet war, jedoch automatisch von den 'Google Analytics'-Daten mitgeliefert wurde.
 
@@ -123,7 +122,7 @@ df.drop(columns=['Alle Nutzer'])
 df['Alle Nutzer'] = df.iloc[:, 1:].sum(axis=1)
 ```
 
-Der Datensatz beinhaltete nun sechs Spalten zu den verschiedenen Altersgruppen '18-24', '25-34', 35-44', '45-54', '55-64' und '65+' sowie den 'Tag' und die Summenzeile 
+Der Datensatz beinhaltete nun sechs Spalten zu den verschiedenen Altersgruppen '18-24', '25-34', 35-44', '45-54', '55-64' und '65+' sowie den 'Tag' und die Summenzeile 'Alle Nutzer'. 
 
 | Tag | Alle Nutzer | 18-24 | 25-34 | 35-44 | 45-54 | 55-64 | 65+ |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -132,6 +131,13 @@ Der Datensatz beinhaltete nun sechs Spalten zu den verschiedenen Altersgruppen '
 | 03.08.21 | 1134 | 279 | 397 | 201 | 127 | 69  | 61  |
 | 04.08.21 | 1172 | 306 | 407 | 225 | 120 | 77  | 37  |
 
-_Ausschnitt des fertigen Dataframes von Werbung_A_
-Zuletzt beinhaltet der benutze Datensatz sechs Spalten zu den verschiedenen Altersgruppen '18-24', '25-34', 35-44', '45-54', '55-64' und '65+', da die Daten in diese aufgeteilt wurden. 
+_Ausschnitt des fertigen Datensatzes der ersten Werbeanzeige_
+
+Im letzten Schritt der Datenbereinigung wurde der Datensatz der ersten Werbeanzeige dann als CSV-Datei abgespeichert, um aus der Kopie der Daten im nächsten Schritt den Datensatz der zweiten Werbeanzeige generieren zu können.
+
+```python
+df.to_csv('Werbung_A.csv', sep=',')
+```
+
+### Datenanpassung für die zweite Werbeanzeige
 
