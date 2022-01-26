@@ -137,4 +137,8 @@ Wie ausführlich sollte der Report in Data Storytelling sein?
 > Antwort:
 
 Wie würden in Data Storytelling nur auf den A/B-Test, das Clustering und die Classification eingehen. Ist das in Ordnung, wenn wir nicht auf alle 4 Use Cases von 'Applied Data Analytics' eingehen?
->Antwort 
+>Antwort:
+
+Die Abgaben der Module sind schon einige Tage vor der finalen Präsentation geplant. Beinhaltet die Abgabefrist trotzdem auch die Folien für die Präsentation? 
+>Antwort: 
+
