@@ -7,8 +7,23 @@ Im Rahmen des Projektes 'Applied Data Analytics' wurden unter der Federführung 
 
 Das Projekt wurde in diesem Fall als Partnerarbeit bearbeitet und mit dem Projekt 'Data Storytelling', welches ebenfalls von Prof. Dr. Jan Kirenz durchgeführt wurde, verbunden. 
 Innerhalb des Projekts gab es bereits einige Vorgaben bezüglich der Tools, die für das Projektmanagement genutzt werden sollten. 
-Hierbei handelt es sich unter anderem um die Nutzung eines 'GitHub Project Boards'. Dieses [Kanban Board](https://github.com/Aaron-David-HdM/Applied-Data-Analytics/projects?type=beta) lässt sich in ein Repository auf 'GitHub' integrieren und eignet sich für die Dokumentation des Arbeitsprozesses. 
+Hierbei handelt es sich unter anderem um die Nutzung eines 'GitHub Project Boards'. Dieses [Kanban-Board](https://github.com/Aaron-David-HdM/Applied-Data-Analytics/projects?type=beta) lässt sich in ein Repository auf 'GitHub' integrieren und eignet sich für die Dokumentation des Arbeitsprozesses. 
 Der Webserver 'GitHub' wurde ebenfalls für die Strukturierung und Bereitstellung des Codes und der Daten, welche meist in Form von Jupyter Notebooks oder CSV-Dateien vorlagen, verwendet. Die Jupyter Notebooks wurden mit Hilfe von 'Google Colab' erstellt, so war es problemlos möglich, die Notebooks für beide Gruppenmitglieder zur kollaborativen Arbeit bereitzustellen und über GitHub zu versionieren. 
+
+Dazu musste innerhalb von 'Google Colab' mittels einfachen 'Git'-Befehlen zunächst eine Verknüpfung zum 'GitHub'-Repository angelegt werden, um beispielsweise auf die dort enthaltenen CSV-Datensätze zuzugreifen und die bearbeiteten 'Google Colab'-Dokumente einfach in das Repository pushen zu können. 
+
+```bash
+!git clone https://github.com/Aaron-David-HdM/Applied-Data-Analytics.git
+
+Cloning into 'Applied-Data-Analytics'...
+remote: Enumerating objects: 173, done.
+remote: Counting objects: 100% (14/14), done.
+remote: Compressing objects: 100% (10/10), done.
+remote: Total 173 (delta 3), reused 0 (delta 0), pack-reused 159
+Receiving objects: 100% (173/173), 44.84 KiB | 2.04 MiB/s, done.
+Resolving deltas: 100% (60/60), done.
+```
+
 Als Tool für die Dokumentation gibt es, ähnlich wie das 'GitHub Project Board' die Möglichkeit, ein Wiki in ein bestehendes GitHub-Repository einzubinden. Zur Gestaltung der einzelnen Seiten wird ausschließlich markdown verwendet. Außerdem können die erstellten Seiten beliebig angeordnet werden und es wird automatisch ein Inhaltsverzeichnis mit Verlinkungen erzeugt. 
 
 
@@ -37,7 +52,46 @@ Im Rahmen dieses Use Cases wurden Daten aus dem 'Google Merchandise Store' über
 
 Für die Durchführung des A/B-Tests wird jeweils ein Datensatz der Testgruppe A und B benötigt. Die beiden Datensätze sollten im gleichen Zeitraum entstanden sein und sich durch die ausgewählte Zielgruppe unterscheiden. Da dies jedoch auf 'Google Analytics' nicht möglich war, wurde ein Datensatz im Zeitraum eines beliebigen Monats heruntergeladen und für beide Testgruppen benutzt. Damit dies möglich war, mussten die Daten von Testgruppe B etwas verändert und auf die Bedürfnisse der Testmethode angepasst werden.  
 'Google Analytics' hat zudem eine Beschränkung was die maximale Anzahl der zu verknüpfenden Segmente angeht. Somit mussten die verschiedenen Altersgruppen zunächst auf zwei Tabellen aufgeteilt und im Nachhinein wieder zu einer Tabelle zusammengeführt werden.   
-Die finalen Rohdatensätze bestehen aus der Variable 'Tag', welche den Tag des Seitenzugriffs der jeweiligen Altersgruppe dokumentiert, der Variable 'Zeitraum' welche den Zeitraum angibt, in dem der A/B-Test stattfand, der Variable 'Segment', welche die Altersgruppe des jeweiligen Tages beschreibt sowie die Spalte 'Nutzer', welche die Besucherzahlen der Altersgruppen des jeweiligen Tages beschreiben.
+Die finalen Rohdatensätze bestehen aus der Variable 'Index: Tag', welche den Tag des Seitenzugriffs der jeweiligen Altersgruppe dokumentiert, der Variable 'Zeitraum' welche den Zeitraum angibt, in dem der A/B-Test stattfand, der Variable 'Segment', welche die Altersgruppe des jeweiligen Tages beschreibt sowie die Spalte 'Nutzer', welche die Besucherzahlen der Altersgruppen des jeweiligen Tages beschreiben.
+
+Nach der Beschaffung der CSV-Daten mussten die 'Pandas'- und 'Numpy'-Bibliotheken importiert sowie die Rohdaten geladen werden. Diese wurden dann  mittels Pandas zu Pandas-Dataframes konvertiert. 
+
+```python
+
+import pandas as pd
+import numpy as np
+
+%cd /content/Applied-Data-Analytics/UseCase_1 # Wechsel zum richtigen 'Google Colab'-Pfad
+
+filepath_1 = 'Rohdaten_18-34_Jahre.csv' # Gesamtzahl der Nutzer,18-24 sowie 25-34 jährige Nutzer
+filepath_2 = 'Rohdaten_35-65+_Jahre.csv' # 35-44, 45-54 und 55-64 jährige Nutzer sowie Nutzer über 65 Jahren
+
+df_1 = pd.read_csv(filepath_1, decimal=',')
+df_2 = pd.read_csv(filepath_2, decimal=',')
+
+```
+
+| Index: Tag | Zeitraum | Segment | Nutzer |
+| --- | --- | --- | --- |
+| 01.08.21 | 01.08.2021 - 31.08.2021 | Alle Nutzer | 1.420 |
+| 01.08.21 | 01.08.2021 - 31.08.2021 | Alter 18-24 | 144 |
+| 01.08.21 | 01.08.2021 - 31.08.2021 | Alter 25-34 | 177 |
+| 02.08.21 | 01.08.2021 - 31.08.2021 | Alle Nutzer | 2.505 |
+
+_Kleiner Ausschnitt des ersten Rohdatensatzes_
+
+
+Im Anschluss an den Daten- und Bibliotheken-Import wurden die beiden Datensätze dann auf NaN-Werte überprüft und von diesen bereinigt, da diese für die weitere Datenanalyse von Nachteil gewesen wären. Außerdem gab es zunächst ein Problem mit der Nutzer-Spalte, da deren Zahlenwerte vom Objekt-Datentyp waren und durch die, in Deutschland unüblichen, Dezimaltrennzeichen nicht einfach in, nach deutschen Regeln getrennte, Integer-Datentypen konvertiert werden konnten. Um dieses Problem zu lösen, wurden die 'Nutzer'-Zellen zunächst zu Strings konvertiert, bei denen dann der Punkt durch einen leeren String ersetzt wurde. Zusätzlich wurde die 'Zeitraum'-Spalte gelöscht, da diese für die weitere Datenanalyse obsolet war, jedoch automatisch von den 'Google Analytics'-Daten mitgeliefert wurde.
+
+```python
+new_df_1 = df_1.dropna()
+new_df_1 = df_1.drop(columns=['Zeitraum'])
+new_df_1['Nutzer'] = new_df_1['Nutzer'].str.replace('.', '')
+
+new_df_2 = df_2.dropna()
+new_df_2 = df_2.drop(columns=['Zeitraum'])
+new_df_2['Nutzer'] = new_df_2['Nutzer'].str.replace('.', '')
+```
 
 
 
