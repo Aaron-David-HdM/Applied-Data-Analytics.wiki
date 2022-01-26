@@ -93,6 +93,35 @@ new_df_2 = df_2.drop(columns=['Zeitraum'])
 new_df_2['Nutzer'] = new_df_2['Nutzer'].str.replace('.', '')
 ```
 
+Für die bessere Lesbarkeit der Datensätze und die Vereinfachung der bevorstehenden Datenanalysen wurden im weiteren Verlauf die Spaltenüberschriften zunächst umbenannt und die Spalten anschließend nach den Altersgruppen neu gruppiert. Außerdem wurde eine neue Spalte 'Alle Nutzer' gebildet. Diese bestand aus den, von 'Google Analytics' berechneten, Gesamtbesucherzahlen, welche jedoch nicht zu dem vorhandenen Datensatz passten und in einem späteren Schritt durch die richtigen Gesamtbesucherzahlen ersetzt wurden.
+
+```python
+new_df_1 = new_df_1.rename(columns={'Segment':'Altersgruppe', 'Index: Tag':'Tag'})
+new_df_1 = new_df_1.groupby(['Tag', 'Altersgruppe'])['Nutzer'].first().unstack()
+new_df_1.columns = ['Alle Nutzer', '18-24', '25-34']
+
+new_df_2 = new_df_2.rename(columns={'Segment':'Altersgruppe', 'Index: Tag':'Tag'})
+new_df_2 = new_df_2.groupby(['Tag', 'Altersgruppe'])['Nutzer'].first().unstack()
+new_df_2.columns = ['35-44', '45-54', '55-64', '65+']
+```
+
+Im nächsten Schritt wurden die Nutzerzahlen dann mittels einer 'Numpy'-Funktion zu Integer-Werten konvertiert und die beiden Datensätze zu einem Datensatz zusammengeführt.
+
+```python
+new_df_1[['18-24', '25-34', 'Alle Nutzer']] = new_df_1[['18-24', '25-34', 'Alle Nutzer']].apply(np.int64)
+
+new_df_2[['35-44', '45-54', '55-64', '65+']] = new_df_2[['35-44', '45-54', '55-64', '65+']].apply(np.int64)
+
+df = new_df_1.merge(new_df_2, how='inner', left_index=True, right_index=True)
+```
+
+Wie bereits erwähnt wurde nun die Spalte 'Alle Nutzer', aufgrund ihrer, mit diesen Daten nicht übereinstimmenden Werten, entfernt. Da die Gesamtbesucherzahlen für die weitere Datenanalyse jedoch wichtig war, wurde außerdem eine neue Spalte erzeugt, welche die richtige Summe der Besucherzahlen je Tag enthält.
+
+```python
+df.drop(columns=['Alle Nutzer'])
+
+df['Alle Nutzer'] = df.iloc[:, 1:].sum(axis=1)
+```
 
 
 Zuletzt beinhaltet der benutze Datensatz sechs Spalten zu den verschiedenen Altersgruppen '18-24', '25-34', 35-44', '45-54', '55-64' und '65+', da die Daten in diese aufgeteilt wurden. 
