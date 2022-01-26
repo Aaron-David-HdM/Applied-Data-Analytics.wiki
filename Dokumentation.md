@@ -156,9 +156,40 @@ for key, value in df["18-24"].iteritems():
 
 df['18-24'] = df.index.to_series().map(age_18_24)
 ```
+Zusätzlich zur Steigerung der Besucherzahlen, wurden die Besucherzahlen der Altersgruppen außerhalb der Unternehmens-Zielgruppe, also 35-65+ Jahre, reduziert. Diese wurden mittels einer sehr ähnlcihen Vorgehensweise um 10-20% verringert.
 
+```python
+age_45_54 = {}
 
+for key, value in df["45-54"].iteritems():
+  value = int(round(value - (value * (np.random.randint(1, 3) / 10))))
+  age_45_54[key] = value
+
+df['45-54'] = df.index.to_series().map(age_45_54)
+```
 
 
 Optimalerweise hätte hier noch ein Seed (Wert, der immer die selben 'zufälligen' Zahlen generiert) bei dem Erzeugen der zufällig generierten Werte angegeben werden müssen, um den Code auch zu einem späteren Zeitpunkt nochmals ausführen zu können. Leider ist dies erst nach der Durchführung des A/B-Tests und der Interpretation der Ergebnisse aufgefallen, weshalb dies aus zeitlichen Gründen nur erwähnt, nicht aber umgesetzt wurde.
 
+Anschließend wurde die Summenspalte 'Alle Nutzer' mit den alten Summenwerten entfernt und durch eine neue Summenspalte mit den veränderten Werten ersetzt.
+
+```python
+df.drop(columns=['Alle Nutzer'])
+df['Alle Nutzer_2'] = df.iloc[:, 2:].sum(axis=1)
+```
+
+| Tag | 18-24 | 25-34 | 35-44 | 45-54 | 55-64 | 65+ | Alle Nutzer |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 01.08.21 | 173 | 230 | 86  | 45  | 36  | 18  | 588 |
+| 02.08.21 | 329 | 545 | 190 | 128 | 59  | 40  | 1291 |
+| 03.08.21 | 363 | 437 | 181 | 102 | 55  | 49  | 1187 |
+| 04.08.21 | 398 | 448 | 180 | 108 | 69  | 33  | 1236 |
+| 05.08.21 | 292 | 470 | 186 | 112 | 59  | 47  | 1166 |
+
+_Ausschnitt des fertigen Datensatzes der zweiten Werbeanzeige_
+
+Abschließend wurde der Datensatz dann als CSV-Datei gespeichert.
+
+```python
+df.to_csv('Werbung_B.csv', sep=',')
+```
