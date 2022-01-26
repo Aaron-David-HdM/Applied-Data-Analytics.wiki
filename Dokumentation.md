@@ -78,7 +78,7 @@ df_2 = pd.read_csv(filepath_2, decimal=',')
 | 01.08.21 | 01.08.2021 - 31.08.2021 | Alter 25-34 | 177 |
 | 02.08.21 | 01.08.2021 - 31.08.2021 | Alle Nutzer | 2.505 |
 
-_Kleiner Ausschnitt des ersten Rohdatensatzes_
+_Ausschnitt des ersten Rohdatensatzes_
 
 
 Im Anschluss an den Daten- und Bibliotheken-Import wurden die beiden Datensätze dann auf NaN-Werte überprüft und von diesen bereinigt, da diese für die weitere Datenanalyse von Nachteil gewesen wären. Außerdem gab es zunächst ein Problem mit der Nutzer-Spalte, da deren Zahlenwerte vom Objekt-Datentyp waren und durch die, in Deutschland unüblichen, Dezimaltrennzeichen nicht einfach in, nach deutschen Regeln getrennte, Integer-Datentypen konvertiert werden konnten. Um dieses Problem zu lösen, wurden die 'Nutzer'-Zellen zunächst zu Strings konvertiert, bei denen dann der Punkt durch einen leeren String ersetzt wurde. Zusätzlich wurde die 'Zeitraum'-Spalte gelöscht, da diese für die weitere Datenanalyse obsolet war, jedoch automatisch von den 'Google Analytics'-Daten mitgeliefert wurde.
@@ -123,6 +123,15 @@ df.drop(columns=['Alle Nutzer'])
 df['Alle Nutzer'] = df.iloc[:, 1:].sum(axis=1)
 ```
 
+Der Datensatz beinhaltete nun sechs Spalten zu den verschiedenen Altersgruppen '18-24', '25-34', 35-44', '45-54', '55-64' und '65+' sowie den 'Tag' und die Summenzeile 
 
+| Tag | Alle Nutzer | 18-24 | 25-34 | 35-44 | 45-54 | 55-64 | 65+ |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 01.08.21 | 535 | 144 | 177 | 96  | 50  | 45  | 23  |
+| 02.08.21 | 1184 | 253 | 454 | 211 | 142 | 74  | 50  |
+| 03.08.21 | 1134 | 279 | 397 | 201 | 127 | 69  | 61  |
+| 04.08.21 | 1172 | 306 | 407 | 225 | 120 | 77  | 37  |
+
+_Ausschnitt des fertigen Dataframes von Werbung_A_
 Zuletzt beinhaltet der benutze Datensatz sechs Spalten zu den verschiedenen Altersgruppen '18-24', '25-34', 35-44', '45-54', '55-64' und '65+', da die Daten in diese aufgeteilt wurden. 
 
