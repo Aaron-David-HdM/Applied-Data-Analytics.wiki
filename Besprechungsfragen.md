@@ -131,7 +131,7 @@ Müssen wir Ihre Folien als Quellen angeben?
 
 ***
 
-# Fragen für den 24.01.2022:
+# Fragen für den 27.01.2022:
 
 Wie ausführlich sollte der Report in Data Storytelling sein?
 > Antwort:
