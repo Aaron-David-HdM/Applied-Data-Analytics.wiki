@@ -1,6 +1,7 @@
 ## Quellen(in Doku benutzt):
 
 * Witzenleiter, M. (2021). Quick Guide A/B Testing: Wie Sie Ihr Website- und E-Commerce-Testing erfolgreich auf- und umsetzen (1. Aufl. 2021 Aufl.). Springer Gabler.
+* Henderson, C. (o. D.). Data Mining vs. Machine Learning- 4 Hauptunterschiede. Hubworks. Abgerufen am 26. Januar 2022, von https://zipforecasting.com/de/predictive-analytics/data-mining-vs-machine-learning.html
 
 
 ## Quellen(noch nicht in Doku benutzt):
