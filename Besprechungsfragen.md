@@ -134,16 +134,16 @@ Müssen wir Ihre Folien als Quellen angeben?
 # Fragen für den 27.01.2022:
 
 Wie ausführlich sollte der Report in Data Storytelling sein?
-> Antwort:
+> Antwort: Es sollte ungefähr wie die Präsentation in stärker kommentiert sein, damit es Außenstehende verstehen können. Hauptsächlich ist unser fiktives Use Case von Bedeutung und die Abbildungen sollen kommentiert werden. Erklärungen zum Code sind nicht Teil des Reports. 
 
 Wie würden in Data Storytelling nur auf den A/B-Test, das Clustering und die Classification eingehen. Ist das in Ordnung, wenn wir nicht auf alle vier Use Cases von 'Applied Data Analytics' eingehen?
-> Antwort:
+> Antwort: Wir können theoretisch auch nur auf ein Use Case eingehen. Es geht nur um die Ergebnisse und die Methoden aus 'Applied Data Analytics' sind unwichtig und müssen nicht erneut erwähnt werden. 
 
 Die Abgaben der Module sind schon einige Tage vor der finalen Präsentation geplant. Beinhaltet die Abgabefrist trotzdem auch die Folien für die Präsentation? 
->Antwort: 
+>Antwort: Ja :(
 
 Vorgabe für die finale Abgabe ist es, die Dateien als ZIP-Datei hochzuladen. Das ist bei manchen Teilen das Abgabe nicht möglich, wie beispielsweise bei der Dokumentation (GitHub Wiki). Wie soll das gehandhabt werden? 
-> Antwort:  
+> Antwort: Wir sollen ihm einen Link zu unserer Dokumentation zukommen lassen, er wird diesbezüglich auch noch eine E-Mail schicken. 
 
 Unser Code sollte an manchen Stellen nicht erneut ausgeführt werden, da sich sonst die Werte ändern würden und unsere Interpretation dann ihren Sinn verlieren würde. Sollen wir Ihnen am Anfang der Dateien diesbezüglich einen Hinweis hinterlassen? 
-> Antwort: 
+> Antwort: Ist nicht nötig, Herr Kirenz weiß das. 
