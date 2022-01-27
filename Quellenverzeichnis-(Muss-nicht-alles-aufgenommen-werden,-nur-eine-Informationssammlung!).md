@@ -2,6 +2,7 @@
 
 * Witzenleiter, M. (2021). Quick Guide A/B Testing: Wie Sie Ihr Website- und E-Commerce-Testing erfolgreich auf- und umsetzen (1. Aufl. 2021 Aufl.). Springer Gabler.
 * Henderson, C. (o. D.). Data Mining vs. Machine Learning- 4 Hauptunterschiede. Hubworks. Abgerufen am 26. Januar 2022, von https://zipforecasting.com/de/predictive-analytics/data-mining-vs-machine-learning.html
+* Universität Zürich. (2018). Clusteranalyse. Abgerufen am 27. Januar 2022, von https://www.methodenberatung.uzh.ch/de/datenanalyse_spss/interdependenz/gruppierung/cluster.html
 
 
 ## Quellen(noch nicht in Doku benutzt):
