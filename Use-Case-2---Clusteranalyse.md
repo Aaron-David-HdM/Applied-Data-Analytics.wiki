@@ -23,3 +23,9 @@ import pandas as pd
 filepath = 'Verkaufszahlen_Kaggle.csv' 
 df = pd.read_csv(filepath, decimal='.')
 ```
+| Invoice ID | Branch | City | Customer type | Gender | Product line | Unit price | Quantity | Tax 5% | Total | Date | Time | Payment | cogs | gross margin percentage | gross income | Rating |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| 750-67-8428 | A   | Yangon | Member | Female | Health and beauty | 74.69 | 7   | 26.1415 | 548.9715 | 1/5/2019 | 13:08 | Ewallet | 522.83 | 4.761904762 | 26.1415 | 9.1 |
+| 226-31-3081 | C   | Naypyitaw | Normal | Female | Electronic accessories | 15.28 | 5   | 3.82 | 80.22 | 3/8/2019 | 10:29 | Cash | 76.4 | 4.761904762 | 3.82 | 9.6 |
+| 631-41-3108 | A   | Yangon | Normal | Male | Home and lifestyle | 46.33 | 7   | 16.2155 | 340.5255 | 3/3/2019 | 13:23 | Credit card | 324.31 | 4.761904762 | 16.2155 | 7.4 |
+| 123-19-1176 | A   | Yangon | Member | Male | Health and beauty | 58.22 | 8   | 23.288 | 489.048 | 1/27/2019 | 20:33 | Ewallet | 465.76 | 4.761904762 | 23.288 | 8.4 |
