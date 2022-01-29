@@ -193,3 +193,7 @@ Abschließend wurde der Datensatz dann als CSV-Datei gespeichert.
 ```python
 df.to_csv('Werbung_B.csv', sep=',')
 ```
+
+### Durchführung des A/B-Tests
+
+
