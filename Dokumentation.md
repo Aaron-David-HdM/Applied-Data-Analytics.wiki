@@ -42,7 +42,7 @@ Der erste Auftrag bestand darin, die Besucherzahlen zweier, im Internet geschalt
 Der A/B-Test ist eine Testmethode, um zwischen zwei verschiedene Optionen - beispielsweise Website-Elementen - die bestmögliche Option zu identifizieren. Mit ihm können Unternehmen zielgerichtete und testbasierte Entscheidungen treffen, welche zuvor bereits an der gewünschten Zielgruppe getestet wurden.  
 Wird A/B-Testing beispielsweise für die Optimierung einer Website eingesetzt, so wird ein bestimmtes Element der Website verändert. Bei der Durchführung wird der Testgruppe A die Website ohne eine Veränderung dargestellt, während Testgruppe B die Website inklusive der Veränderung sieht. 
 Es gibt einige Punkte, die es während eines A/B-Tests zu beachten gilt. Ein wichtiger Aspekt ist die Auswahl der Testgruppen, welche optimalerweise gleichgroß sein sollten. Außerdem sollte die Veränderung der Website nicht zu umfangreich sein, damit die Ergebnisse interpretierbar bleiben. 
-Durch die Verwendung mehrerer A/B-Tests kann sich ein Unternehmen den Bedürfnissen der Zielgruppe besser anpassen. Diese Testmethode stellt einen der zentralen Erfolgsfaktoren von Unternehmen wie 'Google' oder 'Netflix' dar (vgl. Witzenleiter, 2021, S.2 f.)
+Durch die Verwendung mehrerer A/B-Tests kann sich ein Unternehmen den Bedürfnissen der Zielgruppe besser anpassen. Diese Testmethode stellt einen der zentralen Erfolgsfaktoren von Unternehmen wie 'Google' oder 'Netflix' dar (vgl. Witzenleiter, 2021, S.2 f.).
 
 ### Datenbeschaffung
 
