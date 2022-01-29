@@ -248,7 +248,8 @@ print(p_value)
 
 ### Interpretation des A/B-Tests
 
-Die Null Hypothese kann zurückgewiesen werden, da der P-Wert kleiner als die signifikanten 5% sind. Zusätzlich ist die Conversion Rate von Werbung B um 8% höher als die Baseline Conversion Rate von Werbung A.
+Die Null Hypothese konnte zurückgewiesen werden, da der P-Wert kleiner als die signifikanten 5% waren. Zusätzlich war die Conversion Rate von Werbung B um 8% höher als die Baseline Conversion Rate von Werbung A. Somit trat die alternative Hypothese H<sub>1</sub> ein, welche besagte, dass zwischen den beiden Conversion Rates ein Unterschied bestand.  
 
-- Bedeutung/Handlungsvorschläge
+Zwar hat ein A/B-Test in den wenigsten Fällen ein 'schlechtes' Ergebnis, da man nach der Durchführung immer Rückschlüsse auf beispielsweise das Verhalten der Nutzer ziehen kann. Trotzdem gibt es Ergebnisse, wie in diesem Fall, die nicht nur eine Werbung besonders hervorstechen lassen, sondern auch die bisherigen Nutzerzahlen übertreffen. Obwohl der A/B-Test unter anderem anfällig für saisonale Besonderheiten ist, sollte der gewählte Zeitraum von dem Monat August sowohl lang genug, also auch abseits jeglicher Besonderheiten wie zum Beispiel dem Weihnachtsgeschäft, welches das Verhalten der Nutzer beeinflussen kann, sein. 
 
+Aus diesem A/B-Test geht eindeutig hervor, dass Werbung B mehr Nutzer der angepeilten Zielgruppe anspricht und zur Shopseite führt, weshalb dem Kunden der Unternehmensberatung eindeutig eine Umstellung von Werbung A zu Werbung B empfohlen werden sollte.
