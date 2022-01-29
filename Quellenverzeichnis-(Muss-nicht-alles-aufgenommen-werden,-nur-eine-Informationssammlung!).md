@@ -4,6 +4,8 @@
 * Henderson, C. (o. D.). Data Mining vs. Machine Learning- 4 Hauptunterschiede. Hubworks. Abgerufen am 26. Januar 2022, von https://zipforecasting.com/de/predictive-analytics/data-mining-vs-machine-learning.html
 * Universität Zürich. (2018). Clusteranalyse. Abgerufen am 27. Januar 2022, von https://www.methodenberatung.uzh.ch/de/datenanalyse_spss/interdependenz/gruppierung/cluster.html
 
+Datensatz:
+* Pyae, A. (2019, 27. Mai). Supermarket sales (Version 3) [The dataset is one of the historical sales of supermarket company which has recorded in 3 different branches for 3 months data.]. Kaggle.
 
 ## Quellen(noch nicht in Doku benutzt):
 
