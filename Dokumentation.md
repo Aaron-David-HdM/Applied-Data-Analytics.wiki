@@ -196,8 +196,8 @@ df.to_csv('Werbung_B.csv', sep=',')
 
 ### Durchführung des A/B-Tests
 
-Für die Durchführung des A/B-Tests wurden zunächst beide CSV-Datensätze als 'Pandas'-Dataframes importiert beziehungsweise geladen. Der A/B-Test wurde mittels Binomialtest durchgeführt, mit dem die statistische Signifikanz der Unterschiede zwischen Werbung A und Werbung B näher untersucht werden sollte. Dieser eignete sich hier besonders gut, da die Werbekonsumenten bei diesem A/B-Test nur zwei Zuständen zugeteilt werden konnten: Nutzer, der auf die Werbung klickt oder Nutzer, der nicht auf die Werbung klickt. Für Fälle mit mehreren Zuständen gibts es weitere statistische Tests, wie zum Beispiel den Multinomialtest.  
- Für den Binomialtest mussten zuerst die beiden Altersgruppen '18-24 Jahre' und '25-34 Jahre' sowie die Spalte 'Alle Nutzer' pro Werbung summiert werden, um die 'conversion rate' beziehungsweise 'baseline conversion rate' der beiden Werbungen berechnen zu können. 
+Für die Durchführung des A/B-Tests wurden zunächst beide CSV-Datensätze als 'Pandas'-Dataframes importiert beziehungsweise geladen. Der A/B-Test wurde mittels Binomialtest durchgeführt, mit dem die statistische Signifikanz der Unterschiede zwischen Werbung A und Werbung B näher untersucht werden sollte. Dieser eignete sich hier besonders gut, da die Werbekonsumenten bei diesem A/B-Test nur zwei Zuständen zugeteilt werden konnten: Nutzer, der auf die Werbung klickt oder Nutzer, der nicht auf die Werbung klickt. Für Fälle mit mehreren Zuständen gibts es weitere statistische Tests, wie zum Beispiel den Multinomialtest.    
+Für den Binomialtest mussten zuerst die beiden Altersgruppen '18-24 Jahre' und '25-34 Jahre' sowie die Spalte 'Alle Nutzer' pro Werbung summiert werden, um die Conversion Rate beziehungsweise Baseline Conversion Rate der beiden Werbungen berechnen zu können. 
 
 ```python
 # Werbung A:
@@ -214,19 +214,41 @@ Nutzer_25_34_B = sum(df_B['25-34'])
 
 Zielgruppenbesucherzahlen_B = Nutzer_18_24_B + Nutzer_25_34_B
 ```
-Werbung A war dabei die Kontrollgruppe und zählte 15603 der Zielgruppe zugehörigen Nutzer sowie 25872 Gesamtnutzer. Werbung B als Testgruppe setzte sich aus 18716 Nutzern der Zielgruppe und 27413 Gesamtnutzern zusammen. Für die Berechnungen der beiden 'conversion rates' mussten die jeweiligen Anteile der Zielgruppen durch die dazugehörigen Gesamtnutzer dividiert werden. Die Ergebnisse wurde dann auf drei Nachkommastellen gerundet.  
+Werbung A war dabei die Kontrollgruppe und zählte 15603 der Zielgruppe zugehörigen Nutzer sowie 25872 Gesamtnutzer. Werbung B als Testgruppe setzte sich aus 18716 Nutzern der Zielgruppe und 27413 Gesamtnutzern zusammen. Für die Berechnungen der beiden Conversion Rates mussten die jeweiligen Anteile der Zielgruppen durch die dazugehörigen Gesamtnutzer dividiert werden. Die Ergebnisse wurde dann auf drei Nachkommastellen gerundet.  
 
 ```python
 # Baseline conversion rate Werbung A (Kontrollgruppe)
 Baseline_Conversion_Rate = round((Zielgruppenbesucherzahlen_A / Alle_Nutzer_A), 3)
 print(Baseline_Conversion_Rate)
+>>> 0.603
 
 # Conversion rate Werbung B (Testgruppe)
 Conversion_Rate_B = round((Zielgruppenbesucherzahlen_B / Alle_Nutzer_B), 3)
 print(Conversion_Rate_B)
+>>> 0.683
 ```
-Als erstes Ergebnis konnte hier festgehalten werden, dass Werbung B eine um 8% höhere 'conversion rate' aufwies als Werbung A. Im nächsten Schritt galt es die statistische Signifikanz dieser Erkenntnis mittels eines Binomialtests zu untersuchen. Dabei wurden folgende Hypothesen aufgestellt:
+Als erstes Ergebnis konnte hier festgehalten werden, dass Werbung B mit 0.683 eine um 8% höhere Conversion Rate aufwies als Werbung A mit 0.603. Im nächsten Schritt galt es, die statistische Signifikanz dieser Erkenntnis mittels eines Binomialtests zu untersuchen. Dabei wurden folgende Hypothesen aufgestellt:
 
 - Null Hypothese H<sub>0</sub>: Zwischen den beiden Conversion-Rates besteht kein Unterschied.
 - Alternative Hypothese H<sub>1</sub>: Zwischen den beiden Conversion-Rates besteht ein Unterschied.
+
+```python
+p_value = stats.binom_test(Zielgruppenbesucherzahlen_B, n=Alle_Nutzer_A, p=Baseline_Conversion_Rate, alternative='two-sided')
+
+print(p_value)
+>>> 5e-324
+```
+Der vom Binomialtest zurückgelieferte P-Wert von 5e-324 war so klein, dass dieser nach dem Runden auf zwei Nachkommastellen 0.0 betrug und somit ein eindeutiges Ergebnis lieferte.
+
+```python
+p_value = round(p_value, 2)
+print(p_value)
+>>> 0.0
+```
+
+### Interpretation des A/B-Tests
+
+Die Null Hypothese kann zurückgewiesen werden, da der P-Wert kleiner als die signifikanten 5% sind. Zusätzlich ist die Conversion Rate von Werbung B um 8% höher als die Baseline Conversion Rate von Werbung A.
+
+- Bedeutung/Handlungsvorschläge
 
