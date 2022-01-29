@@ -34,7 +34,7 @@ Die fiktive Unternehmensberatung erhält von ihren Kunden Auträge, im Folgenden
 
 # Use Case 1 - A/B-Test:
 
-Der erste Auftrag bestand darin, die Besucherzahlen zweier, im Internet geschalteter Werbeanzeigen genauer zu analysieren, um zu ermitteln, welche der beiden Werbungen mehr Besucherzahlen auf der Shopseite des Kunden generiert. Dabei stand besonders die Zielgruppe des Kunden im Fokus, welche aus den 18 bis 34 Jahre alten Kunden besteht, um so ihr neues Sortiment bestmöglich an die entsprechende Altersgruppe vermarkten zu können. 
+Der erste Auftrag bestand darin, die Besucherzahlen zweier, im Internet geschalteter Werbeanzeigen genauer zu analysieren, um zu ermitteln, welche der beiden Werbungen mehr Besucherzahlen auf der Shopseite des Kunden generiert. Dabei stand besonders die Zielgruppe des Kunden im Fokus, welche aus den 18 bis 34 Jahre alten Kunden besteht, um so ihr neues Sortiment bestmöglich an die entsprechende Altersgruppe vermarkten zu können. Werbung A wurde dabei als Kontrollgruppe betrachtet und stellte eine Werbeanzeige dar, die bereits seit einiger Zeit für die Shopseite und deren neues Sortiment warb. Wohingegen Werbung B als neue, noch unveröffentlichte Werbeanzeige ihr Debüt feierte und beim Erziehlen eines besseren Werbeergebnisses Werbung A ersetzten sollte. 
 
 
 ### Was ist ein A/B-Test?
@@ -50,7 +50,7 @@ Im Rahmen dieses Use Cases wurden Daten aus dem 'Google Merchandise Store' über
 
 ### Datenbereinigung
 
-Für die Durchführung des A/B-Tests wird jeweils ein Datensatz der Testgruppe A und B benötigt. Die beiden Datensätze sollten im gleichen Zeitraum entstanden sein und sich durch die ausgewählte Zielgruppe unterscheiden. Da dies jedoch auf 'Google Analytics' nicht möglich war, wurde ein Datensatz im Zeitraum eines beliebigen Monats heruntergeladen und für beide Testgruppen benutzt. Damit dies möglich war, mussten die Daten von Testgruppe B etwas verändert und auf die Bedürfnisse der Testmethode angepasst werden.  
+Für die Durchführung des A/B-Tests wird jeweils ein Datensatz der Testgruppe A und B benötigt. Die beiden Datensätze sollten im gleichen Zeitraum entstanden sein und sich durch die Nutzerzahlen innerhalb des Zielgruppenalters unterscheiden. Da dies jedoch auf 'Google Analytics' nicht möglich war, wurde ein Datensatz im Zeitraum eines beliebigen Monats heruntergeladen und für beide Testgruppen benutzt. Um einen sinnvollen A/B-Test durchführen zu können, mussten die Daten von Testgruppe B etwas verändert und auf die Bedürfnisse der Testmethode angepasst werden.  
 'Google Analytics' hat zudem eine Beschränkung was die maximale Anzahl der zu verknüpfenden Segmente angeht. Somit mussten die verschiedenen Altersgruppen zunächst auf zwei Tabellen aufgeteilt und im Nachhinein wieder zu einer Tabelle zusammengeführt werden.   
 Die finalen Rohdatensätze bestehen aus der Variable 'Index: Tag', welche den Tag des Seitenzugriffs der jeweiligen Altersgruppe dokumentiert, der Variable 'Zeitraum' welche den Zeitraum angibt, in dem der A/B-Test stattfand, der Variable 'Segment', welche die Altersgruppe des jeweiligen Tages beschreibt sowie die Spalte 'Nutzer', welche die Besucherzahlen der Altersgruppen des jeweiligen Tages beschreiben.
 
@@ -196,16 +196,26 @@ df.to_csv('Werbung_B.csv', sep=',')
 
 ### Durchführung des A/B-Tests
 
-Für die Durchführung des A/B-Tests wurden zunächst beide CSV-Datensätze als 'Pandas'-Dataframes importiert beziehungsweise geladen. Der A/B-Test wurde mittels Binomialtest durchgeführt, mit dem die statistische Signifikanz der Unterschiede zwischen Werbung-A und Werbung-B näher untersucht werden sollte. Dazu mussten zuerst die beiden Altersgruppen '18-24 Jahre' und '25-34 Jahre' sowie die Spalte 'Alle Nutzer' pro Werbung summiert werden, um die conversion rate beziehungsweise baseline conversion rate der beiden Werbungen berechnen zu können. 
+Für die Durchführung des A/B-Tests wurden zunächst beide CSV-Datensätze als 'Pandas'-Dataframes importiert beziehungsweise geladen. Der A/B-Test wurde mittels Binomialtest durchgeführt, mit dem die statistische Signifikanz der Unterschiede zwischen Werbung A und Werbung B näher untersucht werden sollte. Dieser eignete sich hier besonders gut, da die Werbekonsumenten bei diesem A/B-Test nur zwei Zuständen zugeteilt werden konnten: Nutzer, der auf die Werbung klickt oder Nutzer, der nicht auf die Werbung klickt. Für Fälle mit mehreren Zuständen gibts es weitere statistische Tests, wie zum Beispiel den Multinomialtest. Dazu mussten zuerst die beiden Altersgruppen '18-24 Jahre' und '25-34 Jahre' sowie die Spalte 'Alle Nutzer' pro Werbung summiert werden, um die 'conversion rate' beziehungsweise 'baseline conversion rate' der beiden Werbungen berechnen zu können. 
 
 ```python
+# Werbung A:
 Alle_Nutzer_A = sum(df_A['Alle Nutzer'])
 Nutzer_18_24_A = sum(df_A['18-24'])
 Nutzer_25_34_A = sum(df_A['25-34'])
+
 Zielgruppenbesucherzahlen_A = Nutzer_18_24_A + Nutzer_25_34_A
 
+# Werbung B:
 Alle_Nutzer_B = sum(df_B['Alle Nutzer'])
 Nutzer_18_24_B = sum(df_B['18-24'])
 Nutzer_25_34_B = sum(df_B['25-34'])
+
 Zielgruppenbesucherzahlen_B = Nutzer_18_24_B + Nutzer_25_34_B
+```
+Werbung A war dabei die Kontrollgruppe und zählte 15603 der Zielgruppe zugehörigen Nutzer sowie 25872 Gesamtnutzer. Werbung B als Testgruppe setzte sich aus 18716 Nutzern der Zielgruppe und 27413 Gesamtnutzern zusammen. Für die Berechnung der beiden conversion rates mussten 
+
+```python
+Baseline_Conversion_Rate = round((Zielgruppenbesucherzahlen_A / Alle_Nutzer_A), 3)
+print(Baseline_Conversion_Rate)
 ```
