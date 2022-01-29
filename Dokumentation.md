@@ -196,4 +196,16 @@ df.to_csv('Werbung_B.csv', sep=',')
 
 ### Durchführung des A/B-Tests
 
+Für die Durchführung des A/B-Tests wurden zunächst beide CSV-Datensätze als 'Pandas'-Dataframes importiert beziehungsweise geladen. Der A/B-Test wurde mittels Binomialtest durchgeführt, mit dem die statistische Signifikanz der Unterschiede zwischen Werbung-A und Werbung-B näher untersucht werden sollte. Dazu mussten zuerst die beiden Altersgruppen '18-24 Jahre' und '25-34 Jahre' sowie die Spalte 'Alle Nutzer' pro Werbung summiert werden, um die conversion rate beziehungsweise baseline conversion rate der beiden Werbungen berechnen zu können. 
 
+```python
+Alle_Nutzer_A = sum(df_A['Alle Nutzer'])
+Nutzer_18_24_A = sum(df_A['18-24'])
+Nutzer_25_34_A = sum(df_A['25-34'])
+Zielgruppenbesucherzahlen_A = Nutzer_18_24_A + Nutzer_25_34_A
+
+Alle_Nutzer_B = sum(df_B['Alle Nutzer'])
+Nutzer_18_24_B = sum(df_B['18-24'])
+Nutzer_25_34_B = sum(df_B['25-34'])
+Zielgruppenbesucherzahlen_B = Nutzer_18_24_B + Nutzer_25_34_B
+```
