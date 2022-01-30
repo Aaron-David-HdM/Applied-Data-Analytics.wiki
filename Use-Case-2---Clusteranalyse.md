@@ -129,6 +129,8 @@ plt.xlabel('Number of clusters')
 plt.ylabel('WCSS')
 plt.show()
 ```
-<img src="https://github.com/Aaron-David-HdM/Applied-Data-Analytics/blob/main/Abbildungen/Elbow_Point_Graph_Gesamtdatensatz.PNG" alt="Elbow Point Graph" width="400" height="250"/
+<img src="https://github.com/Aaron-David-HdM/Applied-Data-Analytics/blob/main/Abbildungen/Elbow_Point_Graph_Gesamtdatensatz.PNG" alt="Elbow Point Graph" width="400" height="250"/>
 
 _Elbow Point Graph_
+
+Für diesen Graphen wären drei Cluster die optimale Anzahl, da der WCSS-Wert nach drei Clustern nur noch minimal sinkt. 
