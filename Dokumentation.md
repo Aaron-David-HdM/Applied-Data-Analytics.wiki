@@ -24,8 +24,11 @@ Receiving objects: 100% (173/173), 44.84 KiB | 2.04 MiB/s, done.
 Resolving deltas: 100% (60/60), done.
 ```
 
-Als Tool für die Dokumentation gibt es, ähnlich wie das 'GitHub Project Board' die Möglichkeit, ein Wiki in ein bestehendes GitHub-Repository einzubinden. Zur Gestaltung der einzelnen Seiten wird ausschließlich 'Markdown' verwendet. Außerdem können die erstellten Seiten beliebig angeordnet werden und es wird automatisch ein Inhaltsverzeichnis mit Verlinkungen erzeugt. 
+Als Tool für die Dokumentation gibt es, ähnlich wie das 'GitHub Project Board', die Möglichkeit, ein Wiki in ein bestehendes GitHub-Repository einzubinden. Zur Gestaltung der einzelnen Seiten wird ausschließlich 'Markdown' verwendet. Außerdem können die erstellten Seiten beliebig angeordnet werden und es wird automatisch ein Inhaltsverzeichnis mit Verlinkungen erzeugt. 
 
+### Data Science Lifecycle
+
+Im Rahmen dieses Projektes wurde sich je Usecase am Data Science Lifecycle orientiert. Die Reihenfolge der Dokumentationsabsätze spiegelt dies ebenfalls wider, jedoch wird im weiteren Verlauf nicht detaillierter auf die einzelnen Elemente des Data Science Lifecycles eingegangen. 
 
 # Konzept der Unternehmensberatung
 
