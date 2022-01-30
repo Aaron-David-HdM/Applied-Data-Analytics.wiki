@@ -3,6 +3,8 @@
 * Witzenleiter, M. (2021). Quick Guide A/B Testing: Wie Sie Ihr Website- und E-Commerce-Testing erfolgreich auf- und umsetzen (1. Aufl. 2021 Aufl.). Springer Gabler.
 * Henderson, C. (o. D.). Data Mining vs. Machine Learning- 4 Hauptunterschiede. Hubworks. Abgerufen am 26. Januar 2022, von https://zipforecasting.com/de/predictive-analytics/data-mining-vs-machine-learning.html
 * Universität Zürich. (2018). Clusteranalyse. Abgerufen am 27. Januar 2022, von https://www.methodenberatung.uzh.ch/de/datenanalyse_spss/interdependenz/gruppierung/cluster.html
+* Nair, A. (2021, 24. August). Beginner’s Guide To K-Means Clustering. Analytics India Magazine. Abgerufen am 30. Januar 2022, von https://analyticsindiamag.com/beginners-guide-to-k-means-clustering/
+* Kumar, A. (2021, 28. November). Elbow Method vs Silhouette Score - Which is Better? Data Analytics. Abgerufen am 30. Januar 2022, von https://vitalflux.com/elbow-method-silhouette-score-which-better/
 
 Daten:
 * Pyae, A. (2019, 27. Mai). Supermarket sales (Version 3) [The dataset is one of the historical sales of supermarket company which has recorded in 3 different branches for 3 months data.]. Kaggle. https://www.kaggle.com/aungpyaeap/supermarket-sales
