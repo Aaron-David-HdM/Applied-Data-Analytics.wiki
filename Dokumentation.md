@@ -273,7 +273,7 @@ Was ist das?
 
 ### Datenbeschaffung
 
-Die Daten der Klassifikationsanalyse basieren auf dem bereinigten Datensatz der Clusteranalyse und wurden für den dritten Auftrag mit weiteren Spalten und generierten Werten angepasst. Die Werte von 'Total' eigneten sich dabei gut, um ein fiktives Monatseinkommen von Kunden zu bilden zu können. Das Geschlecht der Kunden konnte als zusätzlicher, demografischer Wert ebenso auf etwaige Zusammenhänge mit dem Kaufverhalten untersucht werden. Die Spalte 'Rating' fiehl im weiteren Verlauf der Datenbereinigung raus, da sie für diese Klassifikationsanalyse nicht benötigt wurde.  
+Die Daten der Klassifikationsanalyse basieren auf dem bereinigten Datensatz der Clusteranalyse und wurden für den dritten Auftrag mit weiteren Spalten und generierten Werten angepasst. Die Werte von 'Total' eigneten sich dabei gut, um ein fiktives Monatseinkommen von Kunden zu bilden zu können. Das Geschlecht der Kunden konnte als zusätzlicher, demografischer Wert ebenso auf etwaige Zusammenhänge mit dem Kaufverhalten untersucht werden. Die Spalte 'Rating' fiel im weiteren Verlauf der Datenbereinigung raus, da sie für diese Klassifikationsanalyse nicht benötigt wurde.  
 
 
 |     | Gender | Total | Rating | 
@@ -369,3 +369,5 @@ Im Anschluss wurde der Datensatz als CSV-Datei gespeichert, mit dem dann die Kla
 ```python
 df.to_csv('Einkommen_und_Verkaeufe.csv', sep=',')
 ```
+
+### Durchführung der Klassifikationsanalyse
