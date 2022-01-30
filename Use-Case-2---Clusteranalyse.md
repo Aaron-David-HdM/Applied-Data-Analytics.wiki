@@ -82,7 +82,7 @@ sns.pairplot(df, hue='Gender', aspect=2)
 
 <img src="https://github.com/Aaron-David-HdM/Applied-Data-Analytics/blob/main/Abbildungen/Pairplot_Clustering.PNG" alt="Pairplot CLustering" width="600" height="300"/>
 
-_Pairplot zum Gesamtdatensatz der Clusteranalyse_
+_Abbildung X: Pairplot zum Gesamtdatensatz der Clusteranalyse_
 
 Auf diesem 'Pairplot' ist zu erkennen, dass eine gleichmäßige Verteilung der Werte vorliegt. Es sind nur minimale Unterschiede zwischen den Geschlechtern der Einkäufer zu erkennen. Allerdings lässt sich sagen, dass die Ausgaben bei einem Kauf nach oben hin abnehmen und es somit mehr Käufe gibt, bei denen vergleichsweise wenig Geld ausgegeben wurde. 
 
@@ -93,7 +93,7 @@ sns.scatterplot(x='Total_expenses', y='Rating', data=df);
 ```
 <img src="https://github.com/Aaron-David-HdM/Applied-Data-Analytics/blob/main/Abbildungen/Scatterplot_Clustering.PNG" alt="Scatterplot CLustering" width="400" height="250"/>
 
-_Scatterplot zu den Gesamtausgaben der Kunden und deren Bewertung_
+_Abbildung X: Scatterplot zu den Gesamtausgaben der Kunden und deren Bewertung_
 
 Als nächstes wurde eine Standardisierung der Daten vorgenommen, um die unterschiedlich verteilten Variablen besser miteinander vergleichen zu können. 
 
@@ -110,7 +110,7 @@ plt.scatter(X_std[:, 0], X_std[:, 1], s=40);
 ```
 <img src="https://github.com/Aaron-David-HdM/Applied-Data-Analytics/blob/main/Abbildungen/Scatterplot_standardisiert.PNG" alt="Scatterplot standardisiert" width="400" height="250"/>
 
-_Scatterplot mit standardisierten Variablen_
+_Abbildung X: Scatterplot mit standardisierten Variablen_
 
 Bei der Clusteranalyse ist die gewählte Anzahl der Cluster (K) von hoher Bedeutung. Diese kann das gesamte Ergebnis der Clusteranalyse und die Auswahl der geeigneten Algorithmen maßgeblich beeinflussen. Damit eine für den Datensatz geeignete Clusteranzahl gewählt werden kann, sollte der 'WCSS' (Within-Cluster-Sum-of-Squares) berechnet werden. 
 Um die geeignete Anzahl der Cluster herauszufinden wurde zunächst ein 'Elbow Point Graph' eingesetzt. Bei dieser Methode wird für mehrere K-Werte der k-Means-Algorithmus initialisiert und dem entsprechenden 'WCSS' für den K-Wert gegenübergestellt (vgl. Nair, 2021).  
@@ -131,7 +131,7 @@ plt.show()
 ```
 <img src="https://github.com/Aaron-David-HdM/Applied-Data-Analytics/blob/main/Abbildungen/Elbow_Point_Graph_Gesamtdatensatz.PNG" alt="Elbow Point Graph" width="500" height="300"/>
 
-_Elbow Point Graph_
+_Abbildung X: Elbow Point Graph_
 
 Dem Graphen zufolge wären drei Cluster die optimale Anzahl gewesen, da der WCSS-Wert nach drei Clustern nur noch minimal sinkt und mit Blick auf die Daten drei Cluster sinnvoller wären, da zwei Cluster die Datenpunkte auf dem Scatterplot lediglich durch eine horizontale Linie teilt. Dennoch wären laut dem 'Elbow Point Graph' auch zwei Cluster denkbar gewesen. 
 
@@ -165,5 +165,5 @@ Werden die oben beschriebenen Punkte bei der Interpretation der Silhouetten-Anal
 
 <img src="https://github.com/Aaron-David-HdM/Applied-Data-Analytics/blob/main/Abbildungen/Silhouetten_Analyse_4_Cluster.PNG" alt="Silhouetten_Analyse_4_Cluster.PNG" width="500" height="300"/>
 
-_Silhouetten-Analyse mit vier Clustern_
+_Abbildung X: Silhouetten-Analyse mit vier Clustern_
 
