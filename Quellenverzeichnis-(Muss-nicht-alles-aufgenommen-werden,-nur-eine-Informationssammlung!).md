@@ -4,8 +4,9 @@
 * Henderson, C. (o. D.). Data Mining vs. Machine Learning- 4 Hauptunterschiede. Hubworks. Abgerufen am 26. Januar 2022, von https://zipforecasting.com/de/predictive-analytics/data-mining-vs-machine-learning.html
 * Universität Zürich. (2018). Clusteranalyse. Abgerufen am 27. Januar 2022, von https://www.methodenberatung.uzh.ch/de/datenanalyse_spss/interdependenz/gruppierung/cluster.html
 
-Datensatz:
-* Pyae, A. (2019, 27. Mai). Supermarket sales (Version 3) [The dataset is one of the historical sales of supermarket company which has recorded in 3 different branches for 3 months data.]. Kaggle.
+Daten:
+* Pyae, A. (2019, 27. Mai). Supermarket sales (Version 3) [The dataset is one of the historical sales of supermarket company which has recorded in 3 different branches for 3 months data.]. Kaggle. https://www.kaggle.com/aungpyaeap/supermarket-sales
+* Google LLC. (2021, August). Google Merchandise Store [Das Trackingtool „Google Analytics“ stellt für Unternehmen eine Möglichkeit dar, verschiedenste Daten zu ihrer Onlinepräsenz sowie ihren Onlinegeschäften zu sammeln, analysieren und visualisieren.]. https://analytics.google.com/analytics/web/#/report-home/a54516992w87479473p92320289
 
 ## Quellen(noch nicht in Doku benutzt):
 
