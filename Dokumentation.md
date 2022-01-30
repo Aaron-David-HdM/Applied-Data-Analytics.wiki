@@ -253,3 +253,15 @@ Die Null Hypothese konnte zurückgewiesen werden, da der P-Wert kleiner als die 
 Zwar hat ein A/B-Test in den wenigsten Fällen ein "schlechtes" Ergebnis, da man nach der Durchführung immer Rückschlüsse auf beispielsweise das Verhalten der Nutzer ziehen kann. Trotzdem gibt es Ergebnisse, wie in diesem Fall, die nicht nur eine Werbung besonders hervorstechen lassen, sondern auch die bisherigen Nutzerzahlen übertreffen. Obwohl der A/B-Test unter anderem anfällig für saisonale Besonderheiten ist, sollte der gewählte Zeitraum von dem Monat August sowohl lang genug, also auch abseits jeglicher Besonderheiten wie zum Beispiel dem Weihnachtsgeschäft, welches das Verhalten der Nutzer beeinflussen kann, sein. 
 
 Aus diesem A/B-Test geht eindeutig hervor, dass Werbung B mehr Nutzer der angestrebten Zielgruppe anspricht und zur Shopseite führt, weshalb dem Kunden der Unternehmensberatung unter den gegebenen Gesichtspunkten eindeutig eine Umstellung von Werbung A zu Werbung B empfohlen werden sollte. Allerdings konnte durch die vorhandenen Daten nicht bestimmt werden, inwieweit die durch Werbung B angeworbenen Besucher zahlungskräftiger sind, als die Besucher, die durch die Werbung A auf die Seite geführt wurden. Dies könnte und sollte in einem weiteren Test mit Daten, die das Kaufverhalten der Kundschaft widerspiegeln, untersucht werden, bevor Werbung B anstelle von Werbung A eingesetzt wird.
+
+
+
+# Use Case 3 - Klassifikationsanalyse:
+
+Data Science Lifecycle
+
+Einleitung
+
+Was ist das?
+
+
