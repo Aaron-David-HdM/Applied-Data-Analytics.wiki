@@ -30,8 +30,9 @@ Als Tool für die Dokumentation gibt es, ähnlich wie das 'GitHub Project Board'
 
 Im Rahmen dieses Projektes wurde sich je Usecase am Data Science Lifecycle orientiert. Die Reihenfolge der Dokumentationsabsätze spiegelt dies ebenfalls wider, jedoch wird im weiteren Verlauf nicht detaillierter auf die einzelnen Elemente des Data Science Lifecycles eingegangen. 
 
-<img src="https://github.com/Aaron-David-HdM/Applied-Data-Analytics/blob/main/Abbildungen/DataScienceLifecycle.png" alt="DataScienceLifecycle" width="500" height="300"/>
-
+<img src="https://github.com/Aaron-David-HdM/Applied-Data-Analytics/blob/main/Abbildungen/Data_Science_Lifecycle.png" alt="DataScienceLifecycle" width="800" height="500"/>   
+    
+_Data Science Lifecycle_
 
 # Konzept der Unternehmensberatung
 
