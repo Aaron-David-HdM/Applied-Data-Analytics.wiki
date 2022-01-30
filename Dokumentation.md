@@ -32,7 +32,7 @@ Im Rahmen dieses Projektes wurde sich je Usecase am Data Science Lifecycle orien
 
 <img src="https://github.com/Aaron-David-HdM/Applied-Data-Analytics/blob/main/Abbildungen/Data_Science_Lifecycle.png" alt="DataScienceLifecycle" width="800" height="500"/>   
     
-_Data Science Lifecycle_
+_Abbildung 1: Data Science Lifecycle_
 
 # Konzept der Unternehmensberatung
 
