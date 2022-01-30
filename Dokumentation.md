@@ -341,7 +341,7 @@ Um die Ergebnisse der Datengenerierung zu überprüfen, wurde der Durchschnitt d
 df.groupby(by=['Purchased']).describe().T
 ```
 
-Dabei fiehl auf, dass die durchschnittlichen Werte des monatlichen Einkommens mit 3204.90 bei den Nicht-Käufern und 3290.57 bei den Käufern sowie das durchschnittliche Alter mit 25.78 Jahren bei den Nicht-Käufern und 25.86 Jahren bei den Käufern zu ähnlich waren. Somit wurden diese Werte im nächsten Schritt abhängig vom 'Purchased'-Wert angepasst.
+Dabei fiel auf, dass die durchschnittlichen Werte des monatlichen Einkommens mit 3204.90 bei den Nicht-Käufern und 3290.57 bei den Käufern sowie das durchschnittliche Alter mit 25.78 Jahren bei den Nicht-Käufern und 25.86 Jahren bei den Käufern zu ähnlich waren. Somit wurden diese Werte im nächsten Schritt abhängig vom 'Purchased'-Wert angepasst.
 
 ERKLÄREN
 
