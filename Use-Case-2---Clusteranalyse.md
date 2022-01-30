@@ -31,7 +31,7 @@ df = pd.read_csv(filepath, decimal='.')
 
 _Ausschnitt des Rohdatensatzes_
 
-Der ursprüngliche Datensatz auf 'Kaggle' bestand aus 17 Spalten und 1000 Zeilen, jedoch waren nicht alle Spalten für diese Clusteranalyse von Bedeutung, weshalb zuerst die nicht benötigten Spalten entfernt wurden mussten.
+Der ursprüngliche Datensatz auf 'Kaggle' bestand aus 17 Spalten und 1000 Zeilen, jedoch waren nicht alle Spalten für diese Clusteranalyse von Bedeutung, weshalb zuerst die nicht benötigten Spalten entfernt werden mussten.
 
 ```Python
 new_df = df.drop(columns=['Invoice ID', 'Branch', 'City', 'Customer type', 'Product line', 'Tax 5%', 'Date', 'Time', 'Payment', 'cogs', 'gross margin percentage', 'gross income', 'Quantity', 'Unit price' ])
@@ -45,7 +45,7 @@ new_df = df.drop(columns=['Invoice ID', 'Branch', 'City', 'Customer type', 'Prod
 
 _Ausschnitt des Datensatzes mit den benötigten Spalten_
 
-Nun beinhaltete der Datensatz insgesamt drei Spalten, von denen die Spalte  'Gender' die Werte 'Male' oder 'Female' annehmen kann. Die Variable 'Total' steht für die Gesamtausgaben eines Einkaufs des Kunden und die Spalte 'Rating gibt auf einer Skala von 1-10 an, wie der Kunde den Einkauf bewertet hat. 
+Nun beinhaltete der Datensatz insgesamt drei Spalten, von denen die Spalte  'Gender' die Werte 'Male' oder 'Female' annehmen kann. Die Variable 'Total' steht für die Gesamtausgaben eines Einkaufs des Kunden und die Spalte 'Rating' gibt auf einer Skala von 1-10 an, wie der Kunde den Einkauf bewertet hat. 
 Als letzten Schritt der Datenbereinigung sollten die Werte der Spalte 'Total' auf zwei Nachkommastellen gerundet werden. 
 
 ```Python
