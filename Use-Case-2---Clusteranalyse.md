@@ -91,6 +91,44 @@ Um dies zu verdeutlichen wurde ein 'Scatterplot' erstellt, welcher auf der X-Ach
 ```Python
 sns.scatterplot(x='Total_expenses', y='Rating', data=df);
 ```
-<img src="https://github.com/Aaron-David-HdM/Applied-Data-Analytics/blob/main/Abbildungen/Scatterplot_Clustering.PNG" alt="Scatterplot CLustering" width="400" height="300"/>
+<img src="https://github.com/Aaron-David-HdM/Applied-Data-Analytics/blob/main/Abbildungen/Scatterplot_Clustering.PNG" alt="Scatterplot CLustering" width="400" height="250"/>
 
 _Scatterplot zu den Gesamtausgaben der Kunden und deren Bewertung_
+
+Als nächstes wurde eine Standardisierung der Daten vorgenommen, um die unterschiedlich verteilten Variablen besser miteinander vergleichen zu können. 
+
+```Python
+X = df[['Total_expenses','Rating']] 
+
+scaler = StandardScaler()
+X_std = scaler.fit_transform(X)
+```
+Es wurde erneut ein Scatterplot, allerdings mit den standardisierten Variablen erstellt. 
+
+```Python
+plt.scatter(X_std[:, 0], X_std[:, 1], s=40);
+```
+<img src="https://github.com/Aaron-David-HdM/Applied-Data-Analytics/blob/main/Abbildungen/Scatterplot_standardisiert.PNG" alt="Scatterplot standardisiert" width="400" height="250"/>
+
+_Scatterplot mit standardisierten Variablen_
+
+Bei der Clusteranalyse ist die gewählte Anzahl der Cluster (K) von hoher Bedeutung. Diese kann das gesamte Ergebnis der Clusteranalyse und die Auswahl der geeigneten Algorithmen maßgeblich beeinflussen. Damit die für den Datensatz geeignete Clusteranzahl gewählt werden kann, sollte der 'WCSS' (Within-Cluster-Sum-of-Squares) berechnet werden. 
+Um die geeignete Anzahl der Cluster herauszufinden wurde zunächst ein 'Elbow Point Graphs' eingesetzt. Bei dieser Methode wird für mehrere K-Werte der k-Means-Algorithmus initialisiert und dem entsprechenden 'WCSS' für den K-Wert gegenübergestellt (vgl. Nair, 2021).  
+
+```Python
+wcss = [] # within-cluster sum of squares
+for i in range(1, 11):
+   kmeans = KMeans(n_clusters = i, init = 'k-means++', random_state = 42)
+   kmeans.fit(X)
+   wcss.append(kmeans.inertia_)  
+
+#Plotting The Elbow graph
+plt.plot(range(1, 11), wcss)
+plt.title('The Elbow Point Graph')
+plt.xlabel('Number of clusters')
+plt.ylabel('WCSS')
+plt.show()
+```
+<img src="https://github.com/Aaron-David-HdM/Applied-Data-Analytics/blob/main/Abbildungen/Elbow_Point_Graph_Gesamtdatensatz.PNG" alt="Elbow Point Graph" width="400" height="250"/
+
+_Elbow Point Graph_
