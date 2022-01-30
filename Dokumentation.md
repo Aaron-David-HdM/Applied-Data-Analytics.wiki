@@ -273,19 +273,22 @@ Was ist das?
 
 ### Datenbeschaffung
 
-Die Daten der Klassifikationsanalyse basieren auf dem bereinigten Datensatz der Clusteranalyse und wurden für den dritten Auftrag mit weiteren Spalten und generierten Werten angepasst. 
+Die Daten der Klassifikationsanalyse basieren auf dem bereinigten Datensatz der Clusteranalyse und wurden für den dritten Auftrag mit weiteren Spalten und generierten Werten angepasst. Die Werte von 'Total' eigneten sich gut, um ein fiktives Monatseinkommen von Kunden zu bilden und das Geschlecht der Kunden konnte als zusätzlicher, demografischer Wert ebenso auf Zusammenhänge mit dem Kaufverhalten untersucht werden. Die Spalte 'Rating' fiehl im weiteren Verlauf der Datenbereinigung raus, da sie für die Klassifikationsanalyse nicht benötigt wurde. 
+
+
+|     | Gender | Total | Rating | 
+| --- | --- | --- | --- | 
+| 0   | Female | 548.97 | 9.1 | 
+| 1   | Female | 80.22 | 9.6 |
+| 2   | Male | 340.53 | 7.4 | 
+| 3   | Male | 489.05 | 8.4 | 
+| 4   | Male | 634.38 | 5.3 | 
+
+_Ausschnitt aus dem Rohdatensatz der Klassifikationsanalyse_
 
 ### Datenbereinigung
 
-Für den dritten Auftrag wurden Daten benötigt, die eine Abhängigkeit des Kaufverhaltens von dem Alter, dem Geschlecht beziehungsweise dem Einkommen der Kunden aufzeigen. Dafür wurden die Spalten 'Einkommen', 'Alter',
+Für den dritten Auftrag wurden Daten benötigt, die eine Abhängigkeit des Kaufverhaltens von dem Alter, dem Geschlecht beziehungsweise dem Einkommen der Kunden aufzeigen. Dafür wurden die Spalten 'MonthlyIncome', 'Male', 'Age' und 'Purchased' erzeugt. 'MonthlyIncome' wies dabei Werte zum monatlichen Einkommen der Kunden auf. 'Male' und 'Age' beschrieben deren Geschlecht und Alter. Die Spalte 'Purchased' setzte sich aus Wahr/Falsch-Werten zu getätigten Einkäufen zusammen. 
 
-|     | Gender | Total | Rating |     |     |     |     |
-| --- | --- | --- | --- | --- | --- | --- | --- |
-| 0   | Female | 548.97 | 9.1 | 0   | 0   | 0   | 0   |
-| 1   | Female | 80.22 | 9.6 | 1   | 1   | 1   | 1   |
-| 2   | Male | 340.53 | 7.4 | 2   | 2   | 2   | 2   |
-| 3   | Male | 489.05 | 8.4 | 3   | 3   | 3   | 3   |
-| 4   | Male | 634.38 | 5.3 | 4   | 4   | 4   | 4   |
 
-_Ausschnitt aus dem Rohdatensatz der Klassifikationsanalyse_
 
