@@ -273,7 +273,7 @@ Was ist das?
 
 ### Datenbeschaffung
 
-Die Daten der Klassifikationsanalyse basieren auf dem bereinigten Datensatz der Clusteranalyse und wurden für den dritten Auftrag mit weiteren Spalten und generierten Werten angepasst. Die Werte von 'Total' eigneten sich dabei gut, um ein fiktives Monatseinkommen von Kunden zu bilden zu können. Das Geschlecht der Kunden konnte als zusätzlicher, demografischer Wert ebenso auf etwaige Zusammenhänge mit dem Kaufverhalten untersucht werden. Die Spalte 'Rating' fiehl im weiteren Verlauf der Datenbereinigung raus, da sie für die Klassifikationsanalyse nicht benötigt wurde.  
+Die Daten der Klassifikationsanalyse basieren auf dem bereinigten Datensatz der Clusteranalyse und wurden für den dritten Auftrag mit weiteren Spalten und generierten Werten angepasst. Die Werte von 'Total' eigneten sich dabei gut, um ein fiktives Monatseinkommen von Kunden zu bilden zu können. Das Geschlecht der Kunden konnte als zusätzlicher, demografischer Wert ebenso auf etwaige Zusammenhänge mit dem Kaufverhalten untersucht werden. Die Spalte 'Rating' fiehl im weiteren Verlauf der Datenbereinigung raus, da sie für diese Klassifikationsanalyse nicht benötigt wurde.  
 
 
 |     | Gender | Total | Rating | 
@@ -308,4 +308,47 @@ df = df.round({'MonthlyIncome': 0})
 df[['MonthlyIncome']] = df[['MonthlyIncome']].apply(np.int64)
 
 ```
+Um das Geschlecht der Kunden in der Klassifikationsanalyse optimal nutzen zu können, wurden die kategorialen Werte 'Male' und 'Female' zu binären Werten umgewandelt. Anschließend wurden die Spalten 'Unnamed: 0', 'Gender', 'Total' und 'Rating' aus dem Datensatz entfernt, da diese für die weitere Analyse nicht mehr benötigt wurden. 
 
+```python
+df['Male'] = pd.get_dummies(df['Gender'], drop_first = True)
+
+df.drop(columns= ['Unnamed: 0', 'Gender', 'Total', 'Rating'], inplace = True)
+```
+Damit auch das Alter der Kunden in der Klassifikationsanalyse untersucht werden kann, wurden "zufällige" Werte im Bereich von 18 bis 34 generiert, um innerhalb unseres Zielgruppenalters von 18-34 Jahren zu bleiben. Dabei wurde ein 'Seed' für die Reproduzierbarkeit gesetzt, mit dem auch beim erneuten Ausführen des Codes die selben, "zufälligen" Werte erzeugt werden können. Dieser Seed gilt auch für die nachfolgenden Zellen, in denen "zufällige" Werte erzeugt werden.
+
+```python
+np.random.seed(1834)
+df['Age'] = np.random.randint(18,35, size=len(df))
+```
+Im nächsten Schritt wurden die Werte der 'Purchased'-Spalte generiert. Diese setzten sich ebenfalls aus binären Werten zusammen. Dabei wurde zunächst versucht, mit Hilfe der 'Numpy'-Bibliothek "zufällige" Werte zwischen 0 und 1 zu generieren. Die Daten waren bei diesem Ansatz allerdings zu ähnlich, da die Verteilung der beiden Werte jeweils 50% betrug. Somit wurden die Werte auf ein Verhältnis von 70% Nicht-Käufern und 30% Käufern gesetzt und anschließend als binäre Werte in den Datensatz gespeichert. 
+
+```python
+# np.random.randint(0,2, size=len(df)) Verworfen, da die Daten zu ähnlich waren. 
+# Wir haben uns für eine feste Verteilung der Werte entschieden.
+
+df['Purchased'] = np.random.choice(np.arange(0, 2), p=[0.7, 0.3], size=len(df))
+```
+Zu einem späteren Zeitpunkt der Klassifikationsanalyse wurde der Datensatz in einen Trainings- und einen Testdatensatz mit einer 70/30 Verteilung aufgeteilt. Damit die "Zufallswerte" der Spalten 'Age' und 'Purchased' eine bessere Verteilung aufwiesen, wurde der Datensatz gemischt.
+
+```python
+df = df.sample(frac=1, random_state=1834).reset_index(drop=True)
+```
+
+Um die Ergebnisse der Datengenerierung zu überprüfen, wurde der Durchschnitt der Prädiktoren 'Age' und 'MonthlyIncome' anhand der zwei Labelzustände Käufer und Nicht-Käufer untersucht.
+
+```python
+df.groupby(by=['Purchased']).describe().T
+```
+
+Dabei fiehl auf, dass die durchschnittlichen Werte des monatlichen Einkommens mit 3204.90 bei den Nicht-Käufern und 3290.57 bei den Käufern sowie das durchschnittliche Alter mit 25.78 Jahren bei den Nicht-Käufern und 25.86 Jahren bei den Käufern zu ähnlich waren. Somit wurden diese Werte im nächsten Schritt abhängig vom 'Purchased'-Wert angepasst.
+
+ERKLÄREN
+
+```python
+df.loc[df['Purchased'] == 1, 'MonthlyIncome'] *= 2
+df.loc[df['Purchased'] == 1, 'Age'] += 5 
+
+df.loc[df['Age'] >= 34, 'Age'] = 34
+df[['MonthlyIncome']] = df[['MonthlyIncome']].apply(np.int64)
+```
