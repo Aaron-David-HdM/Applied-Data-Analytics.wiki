@@ -273,7 +273,7 @@ Was ist das?
 
 ### Datenbeschaffung
 
-Die Daten der Klassifikationsanalyse basieren auf dem bereinigten Datensatz der Clusteranalyse und wurden für den dritten Auftrag mit weiteren Spalten und generierten Werten angepasst. Die Werte von 'Total' eigneten sich gut, um ein fiktives Monatseinkommen von Kunden zu bilden und das Geschlecht der Kunden konnte als zusätzlicher, demografischer Wert ebenso auf Zusammenhänge mit dem Kaufverhalten untersucht werden. Die Spalte 'Rating' fiehl im weiteren Verlauf der Datenbereinigung raus, da sie für die Klassifikationsanalyse nicht benötigt wurde. 
+Die Daten der Klassifikationsanalyse basieren auf dem bereinigten Datensatz der Clusteranalyse und wurden für den dritten Auftrag mit weiteren Spalten und generierten Werten angepasst. Die Werte von 'Total' eigneten sich dabei gut, um ein fiktives Monatseinkommen von Kunden zu bilden zu können. Das Geschlecht der Kunden konnte als zusätzlicher, demografischer Wert ebenso auf etwaige Zusammenhänge mit dem Kaufverhalten untersucht werden. Die Spalte 'Rating' fiehl im weiteren Verlauf der Datenbereinigung raus, da sie für die Klassifikationsanalyse nicht benötigt wurde.  
 
 
 |     | Gender | Total | Rating | 
@@ -288,7 +288,24 @@ _Ausschnitt aus dem Rohdatensatz der Klassifikationsanalyse_
 
 ### Datenbereinigung
 
-Für den dritten Auftrag wurden Daten benötigt, die eine Abhängigkeit des Kaufverhaltens von dem Alter, dem Geschlecht beziehungsweise dem Einkommen der Kunden aufzeigen. Dafür wurden die Spalten 'MonthlyIncome', 'Male', 'Age' und 'Purchased' erzeugt. 'MonthlyIncome' wies dabei Werte zum monatlichen Einkommen der Kunden auf. 'Male' und 'Age' beschrieben deren Geschlecht und Alter. Die Spalte 'Purchased' setzte sich aus Wahr/Falsch-Werten zu getätigten Einkäufen zusammen. 
+Für den dritten Auftrag wurden Daten benötigt, die eine mögliche Abhängigkeit des Kaufverhaltens von dem Alter, dem Geschlecht beziehungsweise dem Einkommen der Kunden aufzeigen. Dafür wurden die Spalten 'MonthlyIncome', 'Male', 'Age' und 'Purchased' erzeugt. 'MonthlyIncome' wies dabei Werte zum monatlichen Einkommen der Kunden auf. 'Male' und 'Age' beschrieben deren Geschlecht und Alter. Die Spalte 'Purchased' setzte sich aus Wahr/Falsch-Werten zu getätigten Einkäufen zusammen. 
 
 
+```python
+import pandas as pd
+import numpy as np
+
+filepath = 'Rohdaten_UseCase_3.csv' # Rohdaten für Usecase 3
+df = pd.read_csv(filepath, decimal='.')
+```
+
+Nach dem Importieren der CSV-Datei und der benötigten Programmbibliotheken, wurden die Daten zunächst durch das monatliche Einkommen erweitert. Dafür konnte die 'Total'-Spalte mit zehn multipliziert werden, um ein realistisches Monatseinkommen zu generieren. Das Ergebnis wurde dann gerundet und der Datentyp von einer Gleitkommazahl(Float) zu einer Ganzzahl(Integer) umgewandelt.
+
+```python
+df['MonthlyIncome'] = df['Total'] * 10 
+df = df.round({'MonthlyIncome': 0})
+
+df[['MonthlyIncome']] = df[['MonthlyIncome']].apply(np.int64)
+
+```
 
