@@ -129,8 +129,41 @@ plt.xlabel('Number of clusters')
 plt.ylabel('WCSS')
 plt.show()
 ```
-<img src="https://github.com/Aaron-David-HdM/Applied-Data-Analytics/blob/main/Abbildungen/Elbow_Point_Graph_Gesamtdatensatz.PNG" alt="Elbow Point Graph" width="400" height="250"/>
+<img src="https://github.com/Aaron-David-HdM/Applied-Data-Analytics/blob/main/Abbildungen/Elbow_Point_Graph_Gesamtdatensatz.PNG" alt="Elbow Point Graph" width="500" height="300"/>
 
 _Elbow Point Graph_
 
 Für diesen Graphen wären drei Cluster die optimale Anzahl, da der WCSS-Wert nach drei Clustern nur noch minimal sinkt. 
+
+Um sicherzugehen, dass das Ergebnis des 'Elbow Point Graphs' stimmt, wurde im nächsten Schritt die Silhouetten-Analyse angewendet, mit der man ebenfalls die optimale Anzahl der Cluster bestimmen kann. Die Silhouetten-Analyse soll die Anzahl der Cluster präziser angeben, ist jedoch etwas aufwendiger als der 'Elbow Point Graph'. Beim Erstellen der Silhouetten kann man auswählen wie viele verschiedene Grafiken mit jeweils einem Cluster mehr ausgegeben werden sollen. In diesem Fall konnte die Anzahl der Cluster schon durch das Ergebnis der zuvor verwendeten Methode eingegrenzt, weshalb die Auswahl auf zwei bis fünf Cluster fiel. 
+
+Die Silhouetten-Analyse wird verwendet, um den Abstand zwischen den resultierenden Clustern zu bestimmen. Auf den Grafiken wird dargestellt, wie nah die Punkte eines Clusters zu den Punkten der anderen Cluster liegen.  Der Silhouetten-Koeffizient auf der X-Achse nimmt dabei die Werte [-1, 1] an. Je höher der Wert des Koeffizienten ist, desto weiter sind die Punkte der Cluster voneinander entfernt. Bei der Auswertung der Grafiken ist zu beachten, dass keines der Cluster einen unterdurchschnittlichen Silhouettenwert haben sollte. Außerdem sollte die Breite der Cluster sich nicht maßgeblich unterscheiden, damit die Cluster eine ähnliche Größe aufweisen (vgl. skikit learn, o.D.). 
+
+```Python
+X_silhouette = df[['Total_expenses','Rating']]
+
+silhouette_score_2_cluster = 0
+silhouette_score_3_cluster = 0
+silhouette_score_4_clusters = 0
+
+for i in range(2,5):
+  model = KMeans(i, random_state=42)
+  visualizer = SilhouetteVisualizer(model, colors='yellowbrick')
+
+  visualizer.fit(X_silhouette)
+
+  if(i == 2):
+    silhouette_score_2_clusters = visualizer.silhouette_score_
+  elif(i == 3):
+    silhouette_score_3_clusters = visualizer.silhouette_score_
+  else:
+    silhouette_score_4_clusters = visualizer.silhouette_score_
+
+  visualizer.show()
+```
+Werden die oben beschriebenen Punkte bei der Interpretation der Silhouetten-Analyse beachtet, so sind bei diesem Datensatz vier Cluster am geeignetsten, weshalb diese ANzahl auch im weiteren Verlauf der Clusteranalyse genutzt wird.
+
+<img src="https://github.com/Aaron-David-HdM/Applied-Data-Analytics/blob/main/Abbildungen/Silhouetten_Analyse_4_Cluster.PNG" alt="Silhouetten_Analyse_4_Cluster.PNG" width="500" height="300"/>
+
+_Silhouetten-Analyse mit vier Clustern_
+
