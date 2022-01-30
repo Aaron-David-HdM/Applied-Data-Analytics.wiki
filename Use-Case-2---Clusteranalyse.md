@@ -10,11 +10,11 @@ Das Ergebnis einer Clusteranalyse sind "Cluster", die aus gruppierten Untersuchu
 
 ### Datenbeschaffung
 
-Für das zweite Use Case sollten die Daten ebenfalls von 'Google Analytics' bezogen werden. Allerdings fiel nach mehreren Versuchen der Datenerstellung auf, dass sich die Daten des 'Google Merchandise Stores' aus mehreren Gründen nicht für die Clusteranalyse eigneten. Deswegen wurde für dieses Use Case der Datensatz 'Supermarket sales' von 'Kaggle' genutzt, welcher bereits als CSV-Datei zur Verfügung stand.  
+Für den zweiten Use Case sollten die Daten ebenfalls von 'Google Analytics' bezogen werden. Allerdings fiel nach mehreren Versuchen der Datenerstellung auf, dass sich die Daten des 'Google Merchandise Stores' aus mehreren Gründen nicht für die Clusteranalyse eigneten. Deswegen wurde für dieses Use Case der Datensatz 'Supermarket sales' von 'Kaggle' genutzt, welcher bereits als CSV-Datei zur Verfügung stand.  
 
 ### Datenbereinigung
 
-Nachdem die CSV-Datei heruntergeladen wurde, konnte die 'Pandas-Bibliothek' in das 'Jupyter Notebook' importiert werden. Nun konnte der Datensatz importiert werden und zu einem 'Pandas-Dataframe' konvertiert werden.  
+Nachdem die CSV-Datei heruntergeladen wurde, konnte die 'Pandas-Bibliothek' in das 'Jupyter Notebook' importiert werden. Nun konnte der Datensatz geladen und zu einem 'Pandas-Dataframe' konvertiert werden.  
 
 ```Python
 import pandas as pd
@@ -31,7 +31,7 @@ df = pd.read_csv(filepath, decimal='.')
 
 _Ausschnitt des Rohdatensatzes_
 
-Der ursprüngliche Datensatz auf 'Kaggle' bestand aus 17 Spalten und 1000 Zeilen, jedoch waren nicht alle Spalten für die Clusteranalyse von Bedeutung, weshalb zuerst die nicht benötigten Spalten entfernt wurden mussten.
+Der ursprüngliche Datensatz auf 'Kaggle' bestand aus 17 Spalten und 1000 Zeilen, jedoch waren nicht alle Spalten für diese Clusteranalyse von Bedeutung, weshalb zuerst die nicht benötigten Spalten entfernt wurden mussten.
 
 ```Python
 new_df = df.drop(columns=['Invoice ID', 'Branch', 'City', 'Customer type', 'Product line', 'Tax 5%', 'Date', 'Time', 'Payment', 'cogs', 'gross margin percentage', 'gross income', 'Quantity', 'Unit price' ])
@@ -45,5 +45,52 @@ new_df = df.drop(columns=['Invoice ID', 'Branch', 'City', 'Customer type', 'Prod
 
 _Ausschnitt des Datensatzes mit den benötigten Spalten_
 
-Nun beinhaltet der Datensatz insgesamt drei Spalten, von denen die Spalte  'Gender' die Werte 'Male' oder 'Female' annehmen kann. Die Variable 'Total' steht für die Gesamtausgaben eines Einkaufs des Kunden und die Spalte 'Rating gibt auf einer Skala von 1-10 an, wie der Kunde den Einkauf bewertet hat. 
-Als letzten Schritt der Datenbereinigung sollten die 
+Nun beinhaltete der Datensatz insgesamt drei Spalten, von denen die Spalte  'Gender' die Werte 'Male' oder 'Female' annehmen kann. Die Variable 'Total' steht für die Gesamtausgaben eines Einkaufs des Kunden und die Spalte 'Rating gibt auf einer Skala von 1-10 an, wie der Kunde den Einkauf bewertet hat. 
+Als letzten Schritt der Datenbereinigung sollten die Werte der Spalte 'Total' auf zwei Nachkommastellen gerundet werden. 
+
+```Python
+new_df = new_df.round({'Total': 2})
+```
+Der letzte Schritt der Datenbereinigung bestand darin, den entstandenen Datensatz als CSV-Datei abzuspeichern. 
+
+### Durchführung der Clusteranalyse am gesamten Datensatz
+
+Zuerst mussten die benötigten Bibliotheken, darunter 'Pandas' und 'Matplotlib' geladen werden, bevor der zuvor bereinigte Datensatz in das 'Jupyter Notebook' geladen werden konnte. 
+
+```Python
+%matplotlib inline
+
+import pandas as pd
+import matplotlib.pyplot as plt
+import seaborn as sns 
+
+from sklearn import datasets
+from sklearn.preprocessing import StandardScaler
+from sklearn.cluster import KMeans
+from sklearn.cluster import AgglomerativeClustering
+from yellowbrick.cluster import SilhouetteVisualizer
+
+filepath = 'Verkaufszahlen.csv' # Bereinigte Verkaufszahlen für Usecase 2
+df = pd.read_csv(filepath, decimal='.')
+```
+Im Anschluss würde das Feature 'Total' umbenannt in 'Total_expences', da diese Benennung eindeutiger den Inhalt der Spalte angibt.
+Um die Daten zu veranschaulichen wurde ein 'Pairplot' der Daten erstellt. 
+
+```Python
+sns.pairplot(df, hue='Gender', aspect=2)
+```
+
+<img src="https://github.com/Aaron-David-HdM/Applied-Data-Analytics/blob/main/Abbildungen/Pairplot_Clustering.PNG" alt="Pairplot CLustering" width="600" height="300"/>
+
+_Pairplot zum Gesamtdatensatz der Clusteranalyse_
+
+Auf diesem 'Pairplot' ist zu erkennen, dass eine gleichmäßige Verteilung der Werte vorliegt. Es sind nur minimale Unterschiede zwischen den Geschlechtern der Einkäufer zu erkennen. Allerdings lässt sich sagen, dass die Ausgaben bei einem Kauf nach oben hin abnehmen und es somit mehr Käufe gibt, die vergleichsweise billiger sind. 
+
+Um dies zu verdeutlichen wurde ein 'Scatterplot' erstellt, welcher auf der X-Achse die 'Total Expences' der Einkäufe angibt und auf der Y-Achse die mit dem Einkauf verbundene Bewertung. 
+
+```Python
+sns.scatterplot(x='Total_expenses', y='Rating', data=df);
+```
+<img src="https://github.com/Aaron-David-HdM/Applied-Data-Analytics/blob/main/Abbildungen/Scatterplot_Clustering.PNG" alt="Scatterplot CLustering" width="400" height="300"/>
+
+_Scatterplot zu den Gesamtausgaben der Kunden und deren Bewertung_
