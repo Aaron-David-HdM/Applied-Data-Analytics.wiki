@@ -121,7 +121,7 @@ new_df_2[['35-44', '45-54', '55-64', '65+']] = new_df_2[['35-44', '45-54', '55-6
 df = new_df_1.merge(new_df_2, how='inner', left_index=True, right_index=True)
 ```
 
-Wie bereits erwähnt wurde nun die Spalte 'Alle Nutzer', aufgrund ihrer, mit diesen Daten nicht übereinstimmenden Werten, entfernt. Da die Gesamtbesucherzahlen für die weitere Datenanalyse jedoch wichtig war, wurde außerdem eine neue Spalte erzeugt, welche die richtige Summe der Besucherzahlen je Tag enthält.
+Wie bereits erwähnt wurde nun die Spalte 'Alle Nutzer' aufgrund ihrer, mit diesen Daten nicht übereinstimmenden Werte, entfernt. Da die Gesamtbesucherzahlen für die weitere Datenanalyse jedoch wichtig war, wurde außerdem eine neue Spalte erzeugt, welche die richtige Summe der Besucherzahlen je Tag enthält.
 
 ```python
 df.drop(columns=['Alle Nutzer'])
@@ -271,4 +271,21 @@ Einleitung
 
 Was ist das?
 
+### Datenbeschaffung
+
+Die Daten der Klassifikationsanalyse basieren auf dem bereinigten Datensatz der Clusteranalyse und wurden für den dritten Auftrag mit weiteren Spalten und generierten Werten angepasst. 
+
+### Datenbereinigung
+
+Für den dritten Auftrag wurden Daten benötigt, die eine Abhängigkeit des Kaufverhaltens von dem Alter, dem Geschlecht beziehungsweise dem Einkommen der Kunden aufzeigen. Dafür wurden die Spalten 'Einkommen', 'Alter',
+
+|     | Gender | Total | Rating |     |     |     |     |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 0   | Female | 548.97 | 9.1 | 0   | 0   | 0   | 0   |
+| 1   | Female | 80.22 | 9.6 | 1   | 1   | 1   | 1   |
+| 2   | Male | 340.53 | 7.4 | 2   | 2   | 2   | 2   |
+| 3   | Male | 489.05 | 8.4 | 3   | 3   | 3   | 3   |
+| 4   | Male | 634.38 | 5.3 | 4   | 4   | 4   | 4   |
+
+_Ausschnitt aus dem Rohdatensatz der Klassifikationsanalyse_
 
