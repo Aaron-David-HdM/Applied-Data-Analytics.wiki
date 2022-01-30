@@ -1,20 +1,20 @@
 # Use Case 2 - Clusteranalyse:
 
-Der zweite Auftrag der Unternehmensberatung betraf die Verhaltensweisen der Kunden des Unternehmens. Es sollte analysiert werden inwieweit zwischen den Untersuchungsobjekten 'Bewertung des Einkaufs' und  'Ausgaben eines Einkaufs' ein Muster zu erkennen ist. Im weiteren Verlauf der Clusteranalyse spielt auch das Geschlecht der Käufer eine Rolle, um mögliche Zusammenhänge herauszufinden. Ziel dieses Use Cases ist es, anhand der voneinander unabhängigen Variablen, Gruppen zu bilden, um das Verhalten der Kunden besser nachvollziehen zu können. Mit den Ergebnissen der Clusteranalyse sollen die Verkaufszahlen des Unternehmens unter zusätzlicher Verwendung von passenden Marketingstrategien gesteigert werden. 
+Der zweite Auftrag der Unternehmensberatung betraf die Verhaltensweisen der Kunden des Unternehmens. Es sollte analysiert werden inwieweit zwischen den Untersuchungsobjekten 'Bewertung des Einkaufs' und  'Ausgaben eines Einkaufs' ein Muster zu erkennen ist. Im weiteren Verlauf der Clusteranalyse spielte auch das Geschlecht der Käufer eine Rolle, um mögliche Zusammenhänge aufzuzeigen. Ziel dieses Use Cases ist es, anhand der voneinander unabhängigen Variablen, Gruppen zu bilden, um das Verhalten der Kunden besser nachvollziehen zu können. Mit den Ergebnissen der Clusteranalyse sollen die Verkaufszahlen des Unternehmens unter zusätzlicher Verwendung von passenden Marketingstrategien gesteigert werden. 
 
 ### Was ist eine Clusteranalyse? 
 
-Die Clusteranalyse ist ein Verfahren, welches im Rahmen des Data Minings verwendet wird. Unter Data Mining versteht man ein Strategie, die bei umfangreichen Datensätzen angewendet wird, um bisher unbekannte Muster und Beziehungen zwischen den verschiedenen Komponenten herauszufinden. Dafür werden verschiedene Methoden und Algorithmen auf die Daten angewendet (vgl. Henderson, o. D.). 
+Die Clusteranalyse ist ein Verfahren, welches im Rahmen des Data Minings verwendet wird. Unter Data Mining versteht man ein Strategie, die bei umfangreichen Datensätzen angewendet wird, um bisher unbekannte Muster und Beziehungen zwischen den verschiedenen Komponenten aufzuzeigen. Dafür werden verschiedene Methoden und Algorithmen auf die Daten angewendet (vgl. Henderson, o. D.). 
 
-Das Ergebnis einer Clusteranalyse sind "Cluster", die aus gruppierten Untersuchungsobjekten bestehen, welche frei wählbar sind. Diese Cluster werden durch die Anwendung verschiedener Methoden und Algorithmen der Clusteranalyse auf den Datensatz gebildet. Clustering gehört zum 'Unsupervised Learning', weshalb der Datensatz aus nicht gelabelten Variablen bestehen sollte. Die Objekte werden anhand ihrer Eigenschaften gruppiert. Dabei gilt es zu beachten, dass die Cluster in sich möglichst homogen sein sollten, sich die verschiedenen Cluster aber in ihren Eigenschaften unterscheiden sollten. Das Ziel der explorativen Methode ist es neue Ähnlichkeiten in dem gewählten Datensatz zu finden. Diese Cluster werden im nächsten Schritt genauer analysiert, verglichen und beschrieben (vgl. Universität Zürich, 2018).
+Das Ergebnis einer Clusteranalyse sind "Cluster", die aus gruppierten Untersuchungsobjekten bestehen, welche frei wählbar sind. Diese Cluster werden durch die Anwendung verschiedener Methoden und Algorithmen der Clusteranalyse auf den Datensatz gebildet. Clustering gehört zum 'Unsupervised Learning', weshalb der Datensatz aus nicht gelabelten Variablen bestehen sollte. Die Objekte werden anhand ihrer Eigenschaften gruppiert. Dabei gilt es zu beachten, dass die Cluster in sich möglichst homogen sein sollten, sich die verschiedenen Cluster aber in ihren Eigenschaften unterscheiden sollten. Das Ziel der explorativen Methode ist es, neue Ähnlichkeiten in dem gewählten Datensatz zu finden. Diese Cluster werden im nächsten Schritt genauer analysiert, verglichen und beschrieben (vgl. Universität Zürich, 2018).
 
 ### Datenbeschaffung
 
-Für den zweiten Use Case sollten die Daten ebenfalls von 'Google Analytics' bezogen werden. Allerdings fiel nach mehreren Versuchen der Datenerstellung auf, dass sich die Daten des 'Google Merchandise Stores' aus mehreren Gründen nicht für die Clusteranalyse eigneten. Deswegen wurde für dieses Use Case der Datensatz 'Supermarket sales' von 'Kaggle' genutzt, welcher bereits als CSV-Datei zur Verfügung stand.  
+Für den zweiten Use Case sollten die Daten ebenfalls von 'Google Analytics' bezogen werden. Allerdings fiel nach mehreren Versuchen der Datenerstellung auf, dass sich die Daten des 'Google Merchandise Stores' nicht für die Clusteranalyse eigneten. Deswegen wurde für diesen Use Case der Datensatz 'Supermarket sales' von 'Kaggle' genutzt, welcher bereits als CSV-Datei zur Verfügung stand.  
 
 ### Datenbereinigung
 
-Nachdem die CSV-Datei heruntergeladen wurde, konnte die 'Pandas-Bibliothek' in das 'Jupyter Notebook' importiert werden. Nun konnte der Datensatz geladen und zu einem 'Pandas-Dataframe' konvertiert werden.  
+Nachdem die CSV-Datei heruntergeladen wurde, konnte die 'Pandas'-Bibliothek in das 'Jupyter Notebook' importiert werden. Nun konnte der Datensatz geladen und zu einem 'Pandas'-Dataframe konvertiert werden.  
 
 ```Python
 import pandas as pd
@@ -73,7 +73,7 @@ from yellowbrick.cluster import SilhouetteVisualizer
 filepath = 'Verkaufszahlen.csv' # Bereinigte Verkaufszahlen für Usecase 2
 df = pd.read_csv(filepath, decimal='.')
 ```
-Im Anschluss würde das Feature 'Total' umbenannt in 'Total_expences', da diese Benennung eindeutiger den Inhalt der Spalte angibt.
+Im Anschluss wurde das Feature 'Total' umbenannt in 'Total_expences', da diese Benennung eindeutiger den Inhalt der Spalte angibt.
 Um die Daten zu veranschaulichen wurde ein 'Pairplot' der Daten erstellt. 
 
 ```Python
@@ -84,9 +84,9 @@ sns.pairplot(df, hue='Gender', aspect=2)
 
 _Pairplot zum Gesamtdatensatz der Clusteranalyse_
 
-Auf diesem 'Pairplot' ist zu erkennen, dass eine gleichmäßige Verteilung der Werte vorliegt. Es sind nur minimale Unterschiede zwischen den Geschlechtern der Einkäufer zu erkennen. Allerdings lässt sich sagen, dass die Ausgaben bei einem Kauf nach oben hin abnehmen und es somit mehr Käufe gibt, die vergleichsweise billiger sind. 
+Auf diesem 'Pairplot' ist zu erkennen, dass eine gleichmäßige Verteilung der Werte vorliegt. Es sind nur minimale Unterschiede zwischen den Geschlechtern der Einkäufer zu erkennen. Allerdings lässt sich sagen, dass die Ausgaben bei einem Kauf nach oben hin abnehmen und es somit mehr Käufe gibt, bei denen vergleichsweise wenig Geld ausgegeben wurde. 
 
-Um dies zu verdeutlichen wurde ein 'Scatterplot' erstellt, welcher auf der X-Achse die 'Total Expences' der Einkäufe angibt und auf der Y-Achse die mit dem Einkauf verbundene Bewertung. 
+Um dies zu verdeutlichen wurde ein 'Scatterplot' erstellt, welcher auf der X-Achse die 'Total Expences' der Einkäufe und auf der Y-Achse die mit dem Einkauf verbundene Bewertung angibt. 
 
 ```Python
 sns.scatterplot(x='Total_expenses', y='Rating', data=df);
@@ -112,8 +112,8 @@ plt.scatter(X_std[:, 0], X_std[:, 1], s=40);
 
 _Scatterplot mit standardisierten Variablen_
 
-Bei der Clusteranalyse ist die gewählte Anzahl der Cluster (K) von hoher Bedeutung. Diese kann das gesamte Ergebnis der Clusteranalyse und die Auswahl der geeigneten Algorithmen maßgeblich beeinflussen. Damit die für den Datensatz geeignete Clusteranzahl gewählt werden kann, sollte der 'WCSS' (Within-Cluster-Sum-of-Squares) berechnet werden. 
-Um die geeignete Anzahl der Cluster herauszufinden wurde zunächst ein 'Elbow Point Graphs' eingesetzt. Bei dieser Methode wird für mehrere K-Werte der k-Means-Algorithmus initialisiert und dem entsprechenden 'WCSS' für den K-Wert gegenübergestellt (vgl. Nair, 2021).  
+Bei der Clusteranalyse ist die gewählte Anzahl der Cluster (K) von hoher Bedeutung. Diese kann das gesamte Ergebnis der Clusteranalyse und die Auswahl der geeigneten Algorithmen maßgeblich beeinflussen. Damit eine für den Datensatz geeignete Clusteranzahl gewählt werden kann, sollte der 'WCSS' (Within-Cluster-Sum-of-Squares) berechnet werden. 
+Um die geeignete Anzahl der Cluster herauszufinden wurde zunächst ein 'Elbow Point Graph' eingesetzt. Bei dieser Methode wird für mehrere K-Werte der k-Means-Algorithmus initialisiert und dem entsprechenden 'WCSS' für den K-Wert gegenübergestellt (vgl. Nair, 2021).  
 
 ```Python
 wcss = [] # within-cluster sum of squares
@@ -133,9 +133,9 @@ plt.show()
 
 _Elbow Point Graph_
 
-Für diesen Graphen wären drei Cluster die optimale Anzahl, da der WCSS-Wert nach drei Clustern nur noch minimal sinkt. 
+Dem Graphen zufolge wären drei Cluster die optimale Anzahl gewesen, da der WCSS-Wert nach drei Clustern nur noch minimal sinkt und mit Blick auf die Daten drei Cluster sinnvoller wären, da zwei Cluster die Datenpunkte auf dem Scatterplot lediglich durch eine horizontale Linie teilt. Dennoch wären laut dem 'Elbow Point Graph' auch zwei Cluster denkbar gewesen. 
 
-Um sicherzugehen, dass das Ergebnis des 'Elbow Point Graphs' stimmt, wurde im nächsten Schritt die Silhouetten-Analyse angewendet, mit der man ebenfalls die optimale Anzahl der Cluster bestimmen kann. Die Silhouetten-Analyse soll die Anzahl der Cluster präziser angeben, ist jedoch etwas aufwendiger als der 'Elbow Point Graph'. Beim Erstellen der Silhouetten kann man auswählen wie viele verschiedene Grafiken mit jeweils einem Cluster mehr ausgegeben werden sollen. In diesem Fall konnte die Anzahl der Cluster schon durch das Ergebnis der zuvor verwendeten Methode eingegrenzt werden, weshalb die Auswahl auf zwei bis fünf Cluster fiel. 
+Um sicherzugehen, dass das Ergebnis des 'Elbow Point Graphs' stimmt, wurde im nächsten Schritt die Silhouetten-Analyse angewendet, mit der man ebenfalls die optimale Anzahl der Cluster bestimmen kann. Die Silhouetten-Analyse soll die Anzahl der Cluster präziser angeben, ist jedoch etwas aufwendiger als der 'Elbow Point Graph'. Beim Erstellen der Silhouetten kann man auswählen wie viele verschiedene Grafiken mit einer jeweils zunehmenden Anzahl an Clustern ausgegeben werden sollen. In diesem Fall konnte die Anzahl der Cluster schon durch das Ergebnis der zuvor verwendeten Methode eingegrenzt werden, weshalb die Auswahl auf zwei bis fünf Cluster fiel. 
 
 Die Silhouetten-Analyse wird verwendet, um den Abstand zwischen den Clustern zu bestimmen. Auf den Grafiken wird dargestellt, wie nah die Punkte eines Clusters zu den Punkten der anderen Cluster liegen.  Der Silhouetten-Koeffizient auf der X-Achse nimmt dabei die Werte [-1, 1] an. Je höher der Wert des Koeffizienten ist, desto weiter sind die Punkte der Cluster voneinander entfernt. Bei der Auswertung der Grafiken ist zu beachten, dass keines der Cluster einen unterdurchschnittlichen Silhouettenwert haben sollte. Außerdem sollte die Breite der Cluster sich nicht maßgeblich voneinander unterscheiden, damit die Cluster eine ähnliche Größe aufweisen (vgl. skikit learn, o.D.). 
 
@@ -161,7 +161,7 @@ for i in range(2,5):
 
   visualizer.show()
 ```
-Werden die oben beschriebenen Punkte bei der Interpretation der Silhouetten-Analyse beachtet, so sind bei diesem Datensatz vier Cluster am geeignetsten, weshalb diese Anzahl auch im weiteren Verlauf der Clusteranalyse verwendet wird.
+Werden die oben beschriebenen Punkte bei der Interpretation der Silhouetten-Analyse beachtet, so sind bei diesem Datensatz vier Cluster am geeignetsten, weshalb diese Anzahl auch im weiteren Verlauf der Clusteranalyse verwendet wurde.
 
 <img src="https://github.com/Aaron-David-HdM/Applied-Data-Analytics/blob/main/Abbildungen/Silhouetten_Analyse_4_Cluster.PNG" alt="Silhouetten_Analyse_4_Cluster.PNG" width="500" height="300"/>
 
