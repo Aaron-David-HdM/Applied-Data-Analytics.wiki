@@ -343,7 +343,7 @@ df.groupby(by=['Purchased']).describe().T
 ![Describe-Ausgabe_1](https://github.com/Aaron-David-HdM/Applied-Data-Analytics/blob/main/Abbildungen/Describe_Ausgabe_1_Klassifikation.png)  
 _Abbildung x: Describe-Ausgabe_  
 
-Dabei fiel auf, dass die durchschnittlichen Werte des monatlichen Einkommens mit 3204.90€ bei den Nicht-Käufern und 3290.57€ bei den Käufern sowie das durchschnittliche Alter mit 25.78 Jahren bei den Nicht-Käufern und 25.86 Jahren bei den Käufern zu ähnlich waren. Somit wurden diese Werte im nächsten Schritt abhängig vom 'Purchased'-Wert angepasst.
+Dabei fiel auf, dass die durchschnittlichen Werte des monatlichen Einkommens mit 3.204,90€ bei den Nicht-Käufern und 3.290,57€ bei den Käufern sowie das durchschnittliche Alter mit 25.78 Jahren bei den Nicht-Käufern und 25.86 Jahren bei den Käufern zu ähnlich waren. Somit wurden diese Werte im nächsten Schritt abhängig vom 'Purchased'-Wert angepasst.
 
 Das monatliche Einkommen aller Käufer wurde dabei verdoppelt und ihr Alter um 5 Jahre erhöht. Dabei galt es zu beachten, jeden Alterswert, der die 34 Jahre überschritt, auf 34 Jahre zurückzusetzen, um weiterhin nur Alterswerte innerhalb des angestrebten Zielgruppenalters im Datensatz zu führen. 
 
@@ -362,7 +362,7 @@ df.groupby(by=['Purchased']).describe().T
 ![Describe-Ausgabe_1](https://github.com/Aaron-David-HdM/Applied-Data-Analytics/blob/main/Abbildungen/Describe_Ausgabe_2_Klassifikation.png)  
 _Abbildung x: Describe-Ausgabe_ 
 
-Die durchschnittlichen Monatseinkommen der Käufer waren nun mit 6581.14€ erwartungsgemäß deutlich höher, als die der Nicht-Käufer mit 3290.57€. Dasselbe galt für das durchschnittliche Alter der Käufer mit 29.96 Jahren.
+Die durchschnittlichen Monatseinkommen der Käufer waren nun mit 6.581,14€ erwartungsgemäß deutlich höher, als die der Nicht-Käufer mit 3.290,57€. Dasselbe galt für das durchschnittliche Alter der Käufer mit 29.96 Jahren.
 
 Im Anschluss wurde der Datensatz als CSV-Datei gespeichert, mit dem dann die Klassifikationsanalyse durchgeführt wurde.
 
