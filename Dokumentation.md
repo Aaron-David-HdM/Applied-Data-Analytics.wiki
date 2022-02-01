@@ -469,7 +469,29 @@ _Abbildung x: Korrelations-Heatmap_
 Anhand der Korrelations-Heatmap kann man gut erkennen, dass zwischen dem Kauf und dem Einkommen sowie Alter des Käufers ein gewisser Zusammenhang besteht. Dieser wird mittels des Korrelationskoeffizienten gemessen, der einen Wert von -1 bis +1 annehmen kann. Nähert er sich der -1 beziehungsweise +1, kann von einer negativen beziehungsweise positiven, linearen Beziehung ausgegangen werden. Geht er gegen 0 ist davon auszugehen, dass keine lineare Beziehung zwischen den beiden Variablen besteht. 
 
 In diesem Fall betrug der Korrelationskoeffizient zwischen dem Label 'Purchased' und dem Feature 'MonthlyIncome' 0,42. Zwischen dem Label und dem Feature 'Age' betrug der Korrelationskoeffizient 0,38. Der Rest der Features wies keine nennenswerte Korrelation mit dem Label auf. 
+Mit den so ermittelten, relevanten Features, konnte die explorative Datenanalyse geziehlter fortgeführt werden.
+
+Zunächst wurde ein 'kernel density estimate'-Plot (kz. KDE-Plot) zur Visualisierung des Zusammenhangs zwischen dem Alter und ob es sich um Käufer oder Nicht-Käufer handelt erstellt.
+
+```python
+sns.kdeplot(hue="Purchased", x='Age', data=train_dataset);
+```
+![KDE_Plot](https://github.com/Aaron-David-HdM/Applied-Data-Analytics/blob/main/Abbildungen/KDE_Plot_Age_Klassifikationsanalyse.png)  
+_Abbildung x: KDE-Plot_ 
+
+Hier fiel besonders die breitere Altersspanne der Nicht-Käufer auf, die sich über das gesamte Altersspektrum von 18 bis 34 Jahren zog. Die Käufer hingegen wiesen neben einer besonders hohen Dichte bei etwa 34 Jahren auch ein höheres Mindestalter auf.
+
+Anschließend wurde ein Boxplot zum Untersuchen der Zusammenhänge zwischen dem Alter, dem Geschlecht und dem Käuferstatus erstellt.
+
+```python
+sns.boxplot(x="Male", y="Age", hue="Purchased", data=train_dataset);
+```
+![Box_Plot](https://github.com/Aaron-David-HdM/Applied-Data-Analytics/blob/main/Abbildungen/Boxplot_Age_Gender_Klassifikationsanalyse.png)  
+_Abbildung x: Box-Plot zum Alter, Geschlecht und Käuferstatus_ 
 
 
 
-Breitere Alterspanne vs Hohe Dichte bei etwa 34 Jahren.
+Männliche Käufer sind durchschnittlich älter als weibliche, dafür sind männliche Nicht-Käufer im Durchschnitt jünger als weibliche Nicht-Käufer.
+
+Während das Alter der Käufer bei 23 Jahren beginnt, verteilen sich die Nicht-Käufer auf die volle Zielgruppenspanne von 18-34 Jahren.
+
