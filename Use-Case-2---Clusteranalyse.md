@@ -167,3 +167,100 @@ Werden die oben beschriebenen Punkte bei der Interpretation der Silhouetten-Anal
 
 _Abbildung X: Silhouetten-Analyse mit vier Clustern_
 
+Nachdem die Anzahl der Cluster auf vier Cluster festgelegt wurde, konnte der k-Means-Algorithmus auf die Daten angewendet werden. 
+
+```Python
+kmeans = KMeans(n_clusters=4)
+kmeans.fit(X_std)
+y_kmeans = kmeans.predict(X_std)
+```
+Um sich die Ergebnisse des k-Means-Algorithmus anzuschauen, wurde erneut ein Scatterplot ausgegeben. 
+```Python
+plt.scatter(X_std[:, 0], X_std[:, 1], c=y_kmeans, s=50, cmap='viridis')
+centers = kmeans.cluster_centers_
+plt.scatter(centers[:, 0], centers[:, 1], c='black', s=200, alpha=0.5);
+```
+<img src="https://github.com/Aaron-David-HdM/Applied-Data-Analytics/blob/main/Abbildungen/Scatterplot_k_Means.PNG" alt="Scatterplot k-Means.PNG" width="500" height="350"/>
+
+_Abbildung X: Verteilung der vier Cluster nach Anwendung des k-Means-Algorithmus_
+
+Der k-Means-Algorithmus teilt die Daten in Cluster auf, indem er versucht die Stichproben der Daten in mehrere Gruppen mit gleicher Varianz aufzuteilen. Dabei wird versucht den WCSS-Wert so gering wie möglich zu halten. Die verschiedenen Cluster, die dabei entstehen, werden durch einen Mittelwert beschrieben, welche auch "Zentrum des Clusters" genannt werden und auf der Abbildung als graue Kreise zu sehen sind (vgl. scikit learn, o.D.). 
+
+Die entstandenen Cluster lassen sich aufteilen in Einkäufe, bei denen mehr Geld ausgegeben wurde und das Rating besser war (oben rechts), Einkäufe, die verhältnismäßig nicht so kostspielig waren und gute Bewertungen hatten (oben links), Einkäufe mit einer schlechteren Bewertung und geringeren Ausgaben (unten links) und Einkäufe mit höheren Ausgaben und negativeren Bewertungen (unten rechts). Es ist zu erkennen, dass die Cluster mit den höheren Ausgaben weniger Daten enthalten, da sie eine geringere Dichte aufweisen als die Cluster mit den niedrigeren Ausgaben. 
+Da die Cluster sehr nah beieinander liegen und durchaus eine andere Aufteilung der Cluster denkbar wäre, wurde zusätzlich der Ward-Algorithmus auf die Daten angewendet. 
+
+```Pthon```
+ward = AgglomerativeClustering(linkage='ward', affinity='euclidean', n_clusters=4)
+ward.fit(X_std)
+```
+Auch nach der Anwendung dieses Algorithmus wurde zur Visualisierung ein Scatterplot erstellt und ausgegeben. 
+
+```Python
+plt.scatter(X_std[:, 0], X_std[:, 1], c=ward.labels_, s=50, cmap='viridis');
+```
+
+<img src="https://github.com/Aaron-David-HdM/Applied-Data-Analytics/blob/main/Abbildungen/Scatterplot_ward.PNG" alt="Scatterplot Ward.PNG" width="500" height="350"/>
+
+_Abbildung X: Verteilung der vier Cluster nach Anwendung des Ward-Algorithmus_
+
+Der Ward-Algorithmus hält die Summe der quadrierten Differenzen innerhalb aller Cluster so gering wie möglich. Dieser Ansatz, der die Varianz der Custer zu minimieren versucht, ähnelt dem k-Means-Algorithmus. Jedoch ist der Ward-Algorithmus mit einem agglomerativen hierarchischen Ansatz verbunden (vgl. scikit learn, o.D.).
+
+Die nach dem Ward-Algorithmus entstandene Verteilung der Cluster weist einige Unterschiede im Vergleich zum k-Means-Algorithmus auf. Die Cluster gehen deutlicher ineinander über und lassen sich nicht mehr eindeutig in die vier Ecken des Graphen einteilen. 
+
+Nun sollten die beiden benutzten Algorithmen miteinander verglichen werden. 
+Zuerst wurde gezählt, wie groß der Anteil an Männern und Frauen im gewählten Datensatz ist. Diese waren fast gleich verteilt, mit 501 Frauen und 499 Männern. 
+Im Folgenden sollten zunächst die verschiedenen Cluster des k-Mean-Algorithmus genauer analysiert werden, indem der Anteil der Geschlechter insgesamt und  je Cluster berechnet wurde. 
+
+```Python
+df['gender_kmeans'].value_counts()
+```
+
+Dafür wurde zuerst gezählt, wie viele Kunden es pro Cluster gibt, da zuvor schon festgestellt wurde, dass diese eine unterschiedliche Größe aufweisen. 
+Das Cluster der Kunden, die eine schlechte Bewertung gegeben haben und für weniger Geld eingekauft haben, macht den größten Anteil der Daten aus, mit insgesamt 378 Stück. Den zweitgrößten Anteil mit 310 Kunden, bilden diejenigen, die eine bessere Bewertung gegeben haben und einen billigeren Einkauf getätigt haben. Kunden, die ihren Einkauf schlecht bewertet und für mehr Geld eingekauft haben, sind 162 Mal vertreten. Das Cluster mit Käufern, die eine gute Bewertung hinterließen und für viel Geld eingekauft haben, sind 149 Mal in den Daten vorhanden. 
+
+Im weiteren Verlauf der Durchführung wurde für alle Cluster der Anteil des Geschlecht berechnet, um eventuelle Unterschiede zwischen den Clustern herauszufinden, woraus das Kaufverhalten der Kunden analysiert werden könnte.
+Es trat allerdings bei keinem der Cluster ein signifikanter Unterschied zwischen den Geschlechtern auf, weshalb im Nachgang nur das Cluster mit dem größten Unterschied von ca. sieben Prozentpunkten eingegangen wird.
+
+```Python
+df_kmeans_cluster_1 = df[df.gender_kmeans == 1]
+kmeans_gender_occurencies_cluster_1_female = df_kmeans_cluster_1['Gender'].value_counts()['Female']
+kmeans_gender_occurencies_cluster_1_male = df_kmeans_cluster_1['Gender'].value_counts()['Male']
+
+kmeans_gender_sum_cluster_1 = kmeans_gender_occurencies_cluster_1_female + kmeans_gender_occurencies_cluster_1_male
+female_proportion_kmeans_cluster_1 = round((kmeans_gender_occurencies_cluster_1_female /  kmeans_gender_sum_cluster_1) * 100, 2)
+male_proportion_kmeans_cluster_1 = 100 - female_proportion_kmeans_cluster_1
+
+print("Cluster 1:\n", "Female: ",kmeans_gender_occurencies_cluster_1_female,"\n",
+      "Male: ", kmeans_gender_occurencies_cluster_1_male, "\n Anteil der Frauen: ",
+      female_proportion_kmeans_cluster_1, "%", "\n Anteil der Männer: ", male_proportion_kmeans_cluster_1, "%")
+```
+
+Es handelt sich hierbei um das Cluster mit den schlechteren Bewertungen und den höheren Ausgaben der Kunden. 
+Um den Anteil der Geschlechter zu berechnen, wurde zuerst die Anzahl der Männer und Frauen gezählt und summiert, um eine Variable mit der Gesamtanzahl aller Kunden des Clusters zu erhalten. Im Anschluss wurde der Anteil der Frauen berechnet, indem die Anzahl der Frauen durch die Gesamtzahl der Kunden dividiert wurde. Das Ergebnis wurde nun mit 100 multipliziert, um eine Prozentzahl zu erhalten und auf zwei Nachkommastellen gerundet. 
+Danach wurde der Anteil der Männer berechnet, indem der Anteil der Frauen von 100 subtrahiert wurde. 
+Folglich erhält man den Wert 53,02 % als Anteil der Frauen und dementsprechend den Anteil der Männer von 46,98 %.
+
+Als nächsten Schritt wurden die Cluster des Ward-Algorithmus genauer untersucht. Da fast derselbe Code verwendet wurde wie beim vorherigen Algorithmus, wird im Folgenden nur auf die Ergebnisse genauer eingegangen. 
+Die vier Cluster sind bei diesem Algorithmus was die Größe betrifft noch unterschiedlicher aufgestellt. 
+Das Cluster der Kunden, die eine schlechte Bewertung gegeben haben und für weniger Geld eingekauft haben, macht den größten Anteil der Daten aus, mit insgesamt 429 Kunden. Den zweitgrößten Anteil mit 336 Kunden, bilden diejenigen, die eine bessere Bewertung gegeben haben und einen billigeren Einkauf getätigt haben. Kunden, die ihren Einkauf schlecht bewertet und für mehr Geld eingekauft haben, sind 155 Mal vertreten. Das Cluster mit Käufern, die eine gute Bewertung hinterließen und für viel Geld eingekauft haben, sind 55 Mal in den Daten vorhanden. 
+
+Daraufhin wurde ebenfalls bei allen Clustern der Anteil an Männern und Frauen berechnet. 
+Den größten geschlechterspezifischen Unterschied stellte das Cluster mit Kunden, die eine bessere Bewertung gegeben und mehr Geld im Shop ausgegeben haben, dar. Der Anteil der Frauen betrug dabei 53,75 % und der der Männer 46,25 %. Auch hierbei ist eine Differenz von gerundeten sieben Prozentpunkten zu beobachten. 
+
+Als letzten Schritt wurde für beide Algorithmen je Cluster der Anteil des Geschlechts, gemessen an der Gesamtanzahl der beiden Geschlechter im Datensatz berechnet. 
+
+```Python
+overall_kmeans_female_proportion_cluster_3 = round((kmeans_gender_occurencies_cluster_3_female / df['Gender'].value_counts()['Female']) * 100, 2)
+overall_kmeans_male_proportion_cluster_3 = round((kmeans_gender_occurencies_cluster_3_male / df['Gender'].value_counts()['Male']) * 100, 2)
+```
+Jedoch ließen sich auch hierbei keine signifikanten Unterschiede zwischen den Geschlechtern feststellen, die höher als vier Prozentpunkte waren. 
+
+### Interpretation der Clusteranalyse am gesamten Datensatz
+
+### Durchführung der Clusteranalyse am aufgeteilten Datensatz mit unterdurchschnittlichen Bewertungen
+
+### Interpretation der Clusteranalyse am aufgeteilten Datensatz mit unterdurchschnittlichen Bewertungen
+
+### Durchführung der Clusteranalyse am aufgeteilten Datensatz mit überdurchschnittlichen Bewertungen
+
+### Interpretation der Clusteranalyse am aufgeteilten Datensatz mit überdurchschnittlichen Bewertungen
