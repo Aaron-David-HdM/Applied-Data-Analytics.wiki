@@ -371,3 +371,59 @@ df.to_csv('Einkommen_und_Verkaeufe.csv', sep=',')
 ```
 
 ### Durchführung der Klassifikationsanalyse
+
+Für die Durchführung der Klassifikationsanalyse wurde die logistische Regression mit einer L2-Regularisierung sowie einer Cross-Validation, die den besten Hyperparameter für die Regularisierung finden soll, angewendet. Zunächst wurden die Daten jedoch noch auf die Klassifikationsanalyse vorbereitet und mittels einer explorativen Datenanalyse (EDA) weiter untersucht. Dazu wurden vor allem Graphen und Plots erstellt, mit denen weitere Zusammenhänge und Abhängigkeiten der Daten aufgezeigt werden konnten.
+
+Dafür wurden die im vorherigen Schritt bereinigten Daten zusammen mit den Programm-Bibliotheken, die für die Erstellung der Plots und der Klassifikationsanalyse benötigt wurden, importiert.
+
+```python
+import pandas as pd
+import numpy as np
+import seaborn as sns
+import matplotlib.pyplot as plt
+import sklearn.linear_model as skl_lm
+from sklearn.model_selection import train_test_split 
+from sklearn.metrics import confusion_matrix, ConfusionMatrixDisplay, classification_report
+
+filepath = 'Einkommen_und_Verkaeufe.csv' # Bereinigte Daten für UseCase_3
+df = pd.read_csv(filepath, decimal='.')
+```
+
+Bei dem Importieren der CSV-Daten wurde erneut eine nicht benötigte 'Unnamed: 0'-Spalte erzeugt, die dann aus dem Datensatz entfernt wurde.
+
+```python
+df.drop(columns= ['Unnamed: 0'], inplace = True)
+```
+
+Um die Verteilung der Käufer beziehungsweise Nicht-Käufer nochmals zu überprüfen, wurde diese ausgegeben.
+
+```python
+df['Purchased'].value_counts()
+>>> 0  711
+>>> 1  289
+```
+Die vorher festgelegte, ungefähre 70/30 Verteilung konnte somit bestätigt werden.   
+Anschließend wurde das Label(y) und die Features(x) der Klassifikationsanalyse zwei Variablen zugeteilt. Die Features setzten sich dabei aus allen Spalten, außer der 'Purchased'-Spalte zusammen. Das Label, also die Variable, die prognostiziert werden sollte, beinhaltete die 'Purchased'-Spalte. 
+
+```python
+X = df.drop(columns=['Purchased'])
+y = df.Purchased
+```
+Für die Durchführung der Klassifikationsanalyse wurden im späteren Verlauf zwei Datensätze benötigt. Zum einen den Trainingsdatensatz und zum anderen den Testdatensatz. Der Trainingsdatensatz beinhaltete etwa 70% des ursprünglichen Gesamtdatensatzes und wurde für das Trainieren des Models verwendet. Der Testdatensatz setzte sich aus den restlichen 30% zusammen und wurde zum Testen des trainierten Models verwendet.  
+
+Bei dem Teilen des Gesamtdatensatzes wurde zudem ein Seed verwendet, durch den eine Reproduzierbarkeit gewährleistet werden konnte.
+
+```python
+X_train, X_test, y_train, y_test = train_test_split(X, y, test_size=0.3, random_state = 1834)
+```
+
+Für die Datenexploration wurde zunächst eine Kopie der Trainingsdaten erstellt, bei der auch das Label wieder dem Datensatz zugeführt wurde.
+
+```python
+train_dataset = pd.DataFrame(X_train).copy()
+train_dataset['Purchased'] = pd.DataFrame(y_train)
+
+train_dataset
+```
+![Trainingsdatensatz-Ausgabe](https://github.com/Aaron-David-HdM/Applied-Data-Analytics/blob/main/Abbildungen/Trainingsdatensatz_fuer_die_Datenexploration_Klassifikationsanalyse.png)  
+_Abbildung x: Ausschnitt des Trainingsdatensatzes_
