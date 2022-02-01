@@ -454,4 +454,22 @@ sns.pairplot(hue='Purchased', kind="reg", diag_kind="kde", data=train_dataset);
 _Abbildung x: Pairplot des Trainingsdatensatzes_ 
 
 
-Neben den bereits bekannten Zusammenhängen wie dem höheren Alter und Gehalt von Käufern, fiel hier noch  auf, dass männliche Käufer im Schnitt etwas älter sind, als weibliche Käufer. Dafür wiesen die weiblichen Nicht-Käufer das genaue Gegenteil auf und waren somit im Schnitt älter als die männlichen Nicht-Käufer. Um genauere Aussagen treffen zu können, wurden im weiteren Verlauf einzelne Plots und Graphen zu relevanten Features erstellt. Um relevante Features zunächst zu bestimmen, wurde eine Korrelationsmatrix angelegt.
+Neben den bereits bekannten Zusammenhängen wie dem höheren Alter und Gehalt von Käufern, fiel hier noch auf, dass männliche Käufer im Schnitt etwas älter sind, als weibliche Käufer. Dafür wiesen die weiblichen Nicht-Käufer das genaue Gegenteil auf und waren somit im Schnitt älter als die männlichen Nicht-Käufer. Um genauere Aussagen treffen zu können, wurden im weiteren Verlauf einzelne Plots und Graphen zu relevanten Features erstellt. Um relevante Features zunächst zu bestimmen, wurden die Korrelationskoeffizienten berechnet und mit einer Korrelations-Heatmap visualisiert.
+
+```python
+corr = train_dataset.corr()
+mask = np.zeros_like(corr, dtype=bool)
+mask[np.triu_indices_from(mask)] = True
+cmap = sns.diverging_palette(220, 10, as_cmap=True)
+sns.heatmap(corr, mask=mask, cmap=cmap, annot=True, square=True, annot_kws={"size": 12});
+```
+![Korrelations_Heatmap](https://github.com/Aaron-David-HdM/Applied-Data-Analytics/blob/main/Abbildungen/Korrelations_Heatmap_Klassifikationsanalyse.png)  
+_Abbildung x: Korrelations-Heatmap_ 
+
+Anhand der Korrelations-Heatmap kann man gut erkennen, dass zwischen dem Kauf und dem Einkommen sowie Alter des Käufers ein gewisser Zusammenhang besteht. Dieser wird mittels des Korrelationskoeffizienten gemessen, der einen Wert von -1 bis +1 annehmen kann. Nähert er sich der -1 beziehungsweise +1, kann von einer negativen beziehungsweise positiven, linearen Beziehung ausgegangen werden. Geht er gegen 0 ist davon auszugehen, dass keine lineare Beziehung zwischen den beiden Variablen besteht. 
+
+In diesem Fall betrug der Korrelationskoeffizient zwischen dem Label 'Purchased' und dem Feature 'MonthlyIncome' 0,42. Zwischen dem Label und dem Feature 'Age' betrug der Korrelationskoeffizient 0,38. Der Rest der Features wies keine nennenswerte Korrelation mit dem Label auf. 
+
+
+
+Breitere Alterspanne vs Hohe Dichte bei etwa 34 Jahren.
