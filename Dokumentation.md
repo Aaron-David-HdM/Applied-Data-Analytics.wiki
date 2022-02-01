@@ -427,3 +427,31 @@ train_dataset
 ```
 ![Trainingsdatensatz-Ausgabe](https://github.com/Aaron-David-HdM/Applied-Data-Analytics/blob/main/Abbildungen/Trainingsdatensatz_fuer_die_Datenexploration_Klassifikationsanalyse.png)  
 _Abbildung x: Ausschnitt des Trainingsdatensatzes_
+
+Nach dem Aufteilen des Gesamtdatensatzes wurde nochmals die Verteilung der Käufer beziehungsweise Nicht-Käufer überprüft, da sich diese theoretisch  ungleich auf den Test- beziehungsweise Trainingsdatensatz hätten verteilen können. 
+
+```python
+train_dataset['Purchased'].value_counts()
+>>> 0  493
+>>> 1  207
+```
+Die ungefähre 70/30 Verteilung bestand nach wie vor und musste nicht weiter angepasst werden. Nach dem Erstellen der Kopie des Trainingsdatensatzes, konnte die explorative Datenanalyse durchgeführt werden. Dabei wurde zunächst der Durchschnitt der Prädiktoren 'Age' und 'MonthlyIncome' anhand der zwei Labelzustände Käufer und Nicht-Käufer untersucht.
+
+```python
+train_dataset.groupby(by=['Purchased']).describe().T
+```
+![Describe-Ausgabe_1](https://github.com/Aaron-David-HdM/Applied-Data-Analytics/blob/main/Abbildungen/Describe_Ausgabe_3_Klassifikation.png)  
+_Abbildung x: Describe-Ausgabe_ 
+
+Hierbei fiel auf, dass Käufer durchschnittlich etwa 4,2 Jahre älter als Nicht-Käufer sind und monatlich ungefähr 3.309€ mehr verdienen. Desweiteren schien das Geschlecht keine weitere Rolle zu spielen, da dieses eine ungefähre Verteilung auf die Käufer und Nicht-Käufer von je 50% aufwies.
+
+Im nächsten Schritt wurde ein Pairplot mit den Trainingsdaten angelegt, mit dem weitere Untersuchungen zu möglichen Zusammenhängen durchgeführt wurden.
+
+```python
+sns.pairplot(hue='Purchased', kind="reg", diag_kind="kde", data=train_dataset);
+```
+![Pairplot_Trainingsdatensatz](https://github.com/Aaron-David-HdM/Applied-Data-Analytics/blob/main/Abbildungen/Pairplot_Trainingsdatensatz_Klassifikationsanalyse.png)  
+_Abbildung x: Pairplot des Trainingsdatensatzes_ 
+
+
+Neben den bereits bekannten Zusammenhängen wie dem höheren Alter und Gehalt von Käufern, fiel hier noch  auf, dass männliche Käufer im Schnitt etwas älter sind, als weibliche Käufer. Dafür wiesen die weiblichen Nicht-Käufer das genaue Gegenteil auf und waren somit im Schnitt älter als die männlichen Nicht-Käufer. Um genauere Aussagen treffen zu können, wurden im weiteren Verlauf einzelne Plots und Graphen zu relevanten Features erstellt. Um relevante Features zunächst zu bestimmen, wurde eine Korrelationsmatrix angelegt
