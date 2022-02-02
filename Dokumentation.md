@@ -501,7 +501,7 @@ _Abbildung x: KDE-Plot mit dem Einkommen_
 
 Das monatliche Einkommen der Käufer war durchschnittlich höher, als das der Nicht-Käufer und erstreckte sich über eine breitere Einkommensspanne. Die Nicht-Käufer dagegen wiesen bei etwa 2.000€ eine sehr hohe Dichte auf und verzeichneten lediglich eine Einkommensspanne von 107€ bis 10.426€. Die Käufer dagegen bildeten eine deutlich größere Einkommensspanne von 482€ bis 20.450€. Auffallend dabei war, dass der Großteil der Nicht-Käufer unterhalb des durchschnittlichen Monatseinkommens von 3.200€ lagen. Somit wurde der Durchschnittsverdienst vermutlich von Ausreißern deutlich erhöht.
 
-Zum Schluss der Datenexploration wurde ein weiteres Box-Plot erstellt, mit dem die Zusammenhänge von dem Einkommen, dem Geschlecht und dem Käuferstatus visualisiert werden sollten.
+Zum Schluss der explorativen Datenanalyse wurde ein weiteres Box-Plot erstellt, mit dem die Zusammenhänge von dem Einkommen, dem Geschlecht und dem Käuferstatus visualisiert werden sollten.
 
 ```python
 sns.boxplot(x="Male", y="MonthlyIncome", hue="Purchased", data=train_dataset);
@@ -512,3 +512,36 @@ _Abbildung x: Box-Plot zum Einkommen, Geschlecht und Käuferstatus_
 
 Beide Geschlechter der Käufer und Nicht-Käufer wiesen Ausreißer vor. Beim Gehalt der Käufer gab es jedoch mehr Ausreißer nach oben als bei den Nicht-Käufern. Zusätzlich hatten die weiblichen Käufer ein durchschnittlich höheres Einkommen als die männlichen Käufer. Bei den Nicht-Käufern gab es außerdem keinen großen Unterschied zwischen den zwei Geschlechtern.
 
+Im Anschluss an die explorative Datenanalyse wurde das Modell trainiert, wobei sich hier auf das Alter und das monatliche Einkommen beschränkt wurde, da nur diese Features relevant für das Label erschienen. Somit wurde der Test- und Trainingsdatensatz nochmals leicht angepasst, indem das Geschlecht entfernt wurde.
+
+```python
+features_model = ['Age','MonthlyIncome'] 
+
+X_train = X_train[features_model] 
+X_test = X_test[features_model]
+```
+
+Danach wurde der Logistic Regression-Algorithmus mittels L2-Regularisierung und Cross-Validation auf den Testdatensatz angewendet und somit dessen Labels prognostiziert.
+
+```python
+clf = skl_lm.LogisticRegressionCV(penalty='l2')
+y_pred = clf.fit(X_train, y_train).predict(X_test)
+```
+Anschließend wurde die durchschnittliche Genauigkeit der Vorhersagen ausgegeben.
+```python
+clf.score(X_test, y_test)
+>>> 0.7766666666666666
+```
+Diese betrug mit etwa 78% einen zunächst vielversprechenden Wert.
+
+### Interpretation und Verbesserung der Klassifikationsanalyse
+
+Um die Ergebnisse weiter untersuchen zu können, wurde zunächst eine Konfusionsmatrix (Confusion Matrix) mit den jeweiligen Feature-Werten des Test- und Trainingsdatensatzes.
+
+```python
+cm = confusion_matrix(y_test, y_pred)
+
+disp = ConfusionMatrixDisplay(confusion_matrix=cm, display_labels=['NotPurchased', 'Purchased'])
+disp.plot()
+plt.show()
+```
