@@ -548,8 +548,21 @@ plt.show()
 ![Confusion_Matrix](https://github.com/Aaron-David-HdM/Applied-Data-Analytics/blob/main/Abbildungen/Konfusionsmatrix_Versuch_1.png)   
 _Abbildung x: Konfusionsmatrix nach erstem Durchlauf_
 
-Hier fiel auf, dass 196 der 218 Nicht-Käufer auch als solche prognostiziert wurden. Jedoch wurden nur 37 der 82 Käufer der Käufergruppe zugeschrieben. Weiter wurden 45 der 82 Käufer als Nicht-Käufer und 22 Nicht-Käufer als Käufer eingeschätzt. Um diese Zahlen weiter zu untersuchen, wurde ein Klassifikations-Bericht (Classifikation-Report) angelegt.
+Hier fiel auf, dass 196 der 218 Nicht-Käufer auch als solche prognostiziert wurden (Wahr-Negativ). Jedoch wurden nur 37 der 82 Käufer der Käufergruppe zugeschrieben (Wahr-Positiv). Weiter wurden 45 der 82 Käufer als Nicht-Käufer (Falsch-Negativ) und 22 Nicht-Käufer als Käufer eingeschätzt (Falsch-Positiv). Um diese Zahlen weiter zu untersuchen, wurde ein Klassifikations-Bericht (Classifikation-Report) angelegt.
 
 ```python
 print(classification_report(y_test, y_pred, target_names=['NotPurchased', 'Purchased']))
+
+>>>           precision    recall  f1-score   support
+
+NotPurchased       0.81      0.90      0.85       218
+   Purchased       0.63      0.45      0.52        82
+
+    accuracy                           0.78       300
+   macro avg       0.72      0.68      0.69       300
+weighted avg       0.76      0.78      0.76       300
+
 ```
+Wichtig für den Einsatz des Modells in der Praxis ist, dass möglichst wenige potenzielle Käufer als Nicht-Käufer eingeschätzt werden. Diese falsch eingeschätzten Käufer könnten dann beispielsweise nicht die passende Werbung vorgespielt bekommen und somit keinen Einkauf tätigen.
+
+Threshold 0.4 ist das beste, da dort am wenigsten Käufer als Nicht-Käufer eingestuft wurden.
