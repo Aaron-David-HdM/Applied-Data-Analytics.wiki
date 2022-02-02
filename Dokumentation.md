@@ -563,6 +563,10 @@ NotPurchased       0.81      0.90      0.85       218
 weighted avg       0.76      0.78      0.76       300
 
 ```
-Wichtig für den Einsatz des Modells in der Praxis ist, dass möglichst wenige potenzielle Käufer als Nicht-Käufer eingeschätzt werden. Diese falsch eingeschätzten Käufer könnten dann beispielsweise nicht die passende Werbung vorgespielt bekommen und somit keinen Einkauf tätigen.
+Wichtig für den Einsatz des Modells in der Praxis war es, dass möglichst wenige potenzielle Käufer als Nicht-Käufer eingeschätzt wurden. Diese falsch eingeschätzten Käufer könnten dann beispielsweise auf der Shopseite das falsche Produkt vorgeschlagen bekommen und somit keinen Einkauf tätigen. Im Bezug auf die Interpretation der Klassifikationsanalyse bedeutete dies, dass der 'Recall'-Wert besonders wichtig ist.
+
+Der Recall betrug bei diesem ersten Durchlauf lediglich 45%. Das bedeutete, dass mehr als die Hälfte der potenziellen Käufer als Nicht-Käufer prognostiziert wurden. Um diesen Wert zu erhöhen, wurde das Modell mit verschiedenen Thresholds...... (Was sind Thresholds, wie wurden diese gewählt, wie beeinflusst das das Modell?)
+
+
 
 Threshold 0.4 ist das beste, da dort am wenigsten Käufer als Nicht-Käufer eingestuft wurden.
