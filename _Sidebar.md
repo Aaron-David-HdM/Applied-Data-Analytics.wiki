@@ -1,4 +1,4 @@
-
+<h4>
 <details>
 <summary>UseCase 1 - A/B-Test</summary>
 <ol>
@@ -10,14 +10,8 @@
 <li> <a href="https://github.com/Aaron-David-HdM/Applied-Data-Analytics/wiki/A-B-Test#durchf%C3%BChrung-des-ab-tests"> Durchführung des A/B-Tests</a> </li>
 <li> <a href="https://github.com/Aaron-David-HdM/Applied-Data-Analytics/wiki/A-B-Test#interpretation-des-ab-tests"> Interpretation des A/B-Tests</a> </li>
 </ol>
-
-
- 
- 
-
-
 </details>
-
+</h4>
 # Clusteranalyse
 
 # Klassifikationsanalyse
