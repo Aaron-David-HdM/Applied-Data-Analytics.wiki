@@ -548,7 +548,7 @@ plt.show()
 ![Confusion_Matrix](https://github.com/Aaron-David-HdM/Applied-Data-Analytics/blob/main/Abbildungen/Konfusionsmatrix_Versuch_1.png)   
 _Abbildung x: Konfusionsmatrix nach erstem Durchlauf_
 
-Hier fiel auf, dass 196 der 218 Nicht-Käufer auch als solche prognostiziert wurden. Jedoch wurden nur 37 der 82 Käufer als Käufer prognostiziert. Dabei wurden 45 der 82 Käufer als Nicht-Käufer und 22 Nicht-Käufer als Käufer eingeschätzt. Um diese Zahlen weiter zu untersuchen, wurde ein Klassifikations-Bericht (Classifikation-Report) angelegt.
+Hier fiel auf, dass 196 der 218 Nicht-Käufer auch als solche prognostiziert wurden. Jedoch wurden nur 37 der 82 Käufer der Käufergruppe zugeschrieben. Weiter wurden 45 der 82 Käufer als Nicht-Käufer und 22 Nicht-Käufer als Käufer eingeschätzt. Um diese Zahlen weiter zu untersuchen, wurde ein Klassifikations-Bericht (Classifikation-Report) angelegt.
 
 ```python
 print(classification_report(y_test, y_pred, target_names=['NotPurchased', 'Purchased']))
