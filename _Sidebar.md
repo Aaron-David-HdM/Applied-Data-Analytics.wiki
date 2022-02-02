@@ -1,6 +1,6 @@
 
 <details open>
-<summary><h1>UseCase 1 - A/B-Test</h1></summary>
+<summary>UseCase 1 - A/B-Test</summary>
 1.<a href="https://github.com/Aaron-David-HdM/Applied-Data-Analytics/wiki/A-B-Test#auftrag"> Auftrag</a> 
 <br> 
 2.<a href="https://github.com/Aaron-David-HdM/Applied-Data-Analytics/wiki/A-B-Test#use-case-1---ab-test"> Was ist ein A/B-Test?</a> 
