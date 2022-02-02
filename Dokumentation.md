@@ -567,7 +567,23 @@ Wichtig für den Einsatz des Modells in der Praxis war es, dass möglichst wenig
 
 Der 'Recall' betrug bei diesem ersten Durchlauf lediglich 45%. Das bedeutete, dass mehr als die Hälfte der potenziellen Käufer als Nicht-Käufer prognostiziert wurden. Um diesen Wert zu erhöhen, wurde das Modell mit verschiedenen 'Threshold'-Parametern getestet. Der standardmäßig verwendete 'Threshold' beziehungsweise Schwellenwert lag bei 0,5. Somit wurden alle Beobachtungen, die nach der 'Sigmoid'-Funktion einen größeren Wert als 0,5 aufwiesen den Käufern und bei einem Wert unterhalb von 0,5 den Nicht-Käufern zugeteilt. Dieser Schwellenwert konnte mit dem 'Threshold'-Parameter angepasst werden, um so entweder den 'Precision'-Wert oder den 'Recall'-Wert des Modells zu erhöhen. Wichtig dabei war, dass dadurch niemals beide Werte erhöht werden konnten. Um sowohl die 'Precision' als auch den 'Recall' zu erhöhen, hätten die Daten oder das Modell selbst angepasst werden müssen.
 
+Somit wurde in weiteren Versuchen mit dem 'Threshold' und den dazugehörigen Konfusionsmatrizen experimentiert. Zunächst wurde der Schwellenwert auf 0,4 gesetzt.
+
+```python
+pred_proba = clf.predict_proba(X_test)
+
+df_ = pd.DataFrame({'y_test': y_test, 'y_pred': pred_proba[:,1] > .4})
+cm = confusion_matrix(y_test, df_['y_pred'])
+
+disp = ConfusionMatrixDisplay(confusion_matrix=cm,
+                              display_labels=clf.classes_)
+disp.plot()
+plt.show()
+```
+
+![Confusion_Matrix_Threshold_4](https://github.com/Aaron-David-HdM/Applied-Data-Analytics/blob/main/Abbildungen/Konfusionmatrix_Threshold_4_Klassifikationsanalyse.png)     
+_Abbildung x: Konfusionsmatrix mit Threshold = 0,4_
 
 
 
-Threshold 0.4 ist das beste, da dort am wenigsten Käufer als Nicht-Käufer eingestuft wurden.
+Threshold 0.05 ist bei diesem Usecase der beste, da dort am wenigsten Käufer als Nicht-Käufer eingestuft wurden.
