@@ -216,7 +216,7 @@ df['gender_kmeans'].value_counts()
 ```
 
 Dafür wurde zuerst gezählt, wie viele Kunden es pro Cluster gibt, da zuvor schon festgestellt wurde, dass diese eine unterschiedliche Größe aufweisen. 
-Das Cluster der Kunden, die eine schlechte Bewertung gegeben haben und für weniger Geld eingekauft haben, macht den größten Anteil der Daten aus, mit insgesamt 378 Stück. Den zweitgrößten Anteil mit 310 Kunden, bilden diejenigen, die eine bessere Bewertung gegeben haben und einen billigeren Einkauf getätigt haben. Kunden, die ihren Einkauf schlecht bewertet und für mehr Geld eingekauft haben, sind 162 Mal vertreten. Das Cluster mit Käufern, die eine gute Bewertung hinterließen und für viel Geld eingekauft haben, sind 149 Mal in den Daten vorhanden. 
+Das Cluster der Kunden, die eine schlechte Bewertung gegeben haben und für weniger Geld eingekauft haben, macht den größten Anteil der Daten aus, mit insgesamt 378 Stück. Den zweitgrößten Anteil mit 310 Kunden, bilden diejenigen, die eine bessere Bewertung gegeben haben und einen billigeren Einkauf getätigt haben. Kunden, die ihren Einkauf besser bewertet und für mehr Geld eingekauft haben, sind 162 Mal vertreten. Das Cluster mit Käufern, die eine schlechte Bewertung hinterließen und für viel Geld eingekauft haben, sind 149 Mal in den Daten vorhanden. 
 
 Im weiteren Verlauf der Durchführung wurde für alle Cluster der Anteil des Geschlecht berechnet, um eventuelle Unterschiede zwischen den Clustern herauszufinden, woraus das Kaufverhalten der Kunden analysiert werden könnte.
 Es trat allerdings bei keinem der Cluster ein signifikanter Unterschied zwischen den Geschlechtern auf, weshalb im Nachgang nur das Cluster mit dem größten Unterschied von ca. sieben Prozentpunkten eingegangen wird.
@@ -242,7 +242,7 @@ Folglich erhält man den Wert 53,02 % als Anteil der Frauen und dementsprechend 
 
 Als nächsten Schritt wurden die Cluster des Ward-Algorithmus genauer untersucht. Da fast derselbe Code verwendet wurde wie beim vorherigen Algorithmus, wird im Folgenden nur auf die Ergebnisse genauer eingegangen. 
 Die vier Cluster sind bei diesem Algorithmus was die Größe betrifft noch unterschiedlicher aufgestellt. 
-Das Cluster der Kunden, die eine schlechte Bewertung gegeben haben und für weniger Geld eingekauft haben, macht den größten Anteil der Daten aus, mit insgesamt 429 Kunden. Den zweitgrößten Anteil mit 336 Kunden, bilden diejenigen, die eine bessere Bewertung gegeben haben und einen billigeren Einkauf getätigt haben. Kunden, die ihren Einkauf schlecht bewertet und für mehr Geld eingekauft haben, sind 155 Mal vertreten. Das Cluster mit Käufern, die eine gute Bewertung hinterließen und für viel Geld eingekauft haben, sind 55 Mal in den Daten vorhanden. 
+Das Cluster der Kunden, die eine gute Bewertung gegeben haben und für weniger Geld eingekauft haben, macht den größten Anteil der Daten aus, mit insgesamt 429 Kunden. Den zweitgrößten Anteil mit 336 Kunden, bilden diejenigen, die eine schlechtere Bewertung gegeben haben und einen billigeren Einkauf getätigt haben. Kunden, die ihren Einkauf schlecht bewertet und für mehr Geld eingekauft haben, sind 155 Mal vertreten. Das Cluster mit Käufern, die eine gute Bewertung hinterließen und für viel Geld eingekauft haben, sind 80 Mal in den Daten vorhanden. 
 
 Daraufhin wurde ebenfalls bei allen Clustern der Anteil an Männern und Frauen berechnet. 
 Den größten geschlechterspezifischen Unterschied stellte das Cluster mit Kunden, die eine bessere Bewertung gegeben und mehr Geld im Shop ausgegeben haben, dar. Der Anteil der Frauen betrug dabei 53,75 % und der der Männer 46,25 %. Auch hierbei ist eine Differenz von gerundeten sieben Prozentpunkten zu beobachten. 
@@ -257,8 +257,17 @@ Jedoch ließen sich auch hierbei keine signifikanten Unterschiede zwischen den G
 
 ### Interpretation der Clusteranalyse am gesamten Datensatz
 
-### Durchführung der Clusteranalyse am aufgeteilten Datensatz mit unterdurchschnittlichen Bewertungen
+Ziel dieser Clusteranalyse war es, die Kunden des Shop nach den Variablen 'Gesamtausgaben' und 'Bewertungen' eines Einkaufs in vier verschiedene Gruppen einzuteilen. Dies kann helfen, die Zielgruppe besser analysieren zu können, indem das Kaufverhalten näher untersucht wird.
 
+Beide im Rahmen der Clusteranalyse verwendeten Algorithmen teilten die Daten in ähnliche Cluster ein. Bei der genaueren Analyse jedes Cluster fiel auf, dass bezüglich des Geschlechts der Kunden keine signifikanten Differenzen vorlagen. Der größte Unterschied zwischen dem Anteil der beiden Geschlechter lag bei gerundeten sieben Prozentpunkten. 
+
+Als Ergebnis dieser Clusteranalyse lässt sich festhalten, dass im benutzten Datensatz kein signifikanter Unterschied im Kaufverhalten zwischen Frauen und Männern festzustellen ist, werden die Variablen 'Gesamtausgaben' und 'Bewertungen' des Einkaufs zur Bildung der Cluster verwendet.
+Die aus Marketingsicht für das Unternehmen wichtiges Gruppe von Kunden stellen diejenigen dar, die möglichst viel bei ihrem Einkauf ausgeben und den Einkauf gut bewerten. Allerdings konnte man bei der Aufteilung der Cluster sehen, dass eine weitaus größere Gruppe der Kunden den Shop gut bewerten, aber für weniger Geld einkaufen gehen, weshalb diese Gruppe für das Unternehmen auch von großer Bedeutung ist. 
+
+Um besser nachvollziehen zu können, welche Kunden dem Shop eine bestimmte Bewertung geben, wurde der Datensatz im Folgenden aufgeteilt in einen Datensatz, der Daten von Kunden enthält, die dem Unternehmen eine überdurchschnittliche Bewertung gegeben haben und ein Datensatz mit den Daten von Einkäufern, die eine unterdurchschnittliche Bewertung hinterließen. Der ursprünglich gewählte Datensatz ist mit den insgesamt 1000 Einträgen groß genug, um aufgeteilt werden, weshalb sich diese Herangehensweise sehr gut eignet, um die Daten noch genauer auf geschlechterspezifische Unterschiede im Kaufverhalten zu durchsuchen.   
+
+### Durchführung der Clusteranalyse am aufgeteilten Datensatz mit unterdurchschnittlichen Bewertungen
+  
 ### Interpretation der Clusteranalyse am aufgeteilten Datensatz mit unterdurchschnittlichen Bewertungen
 
 ### Durchführung der Clusteranalyse am aufgeteilten Datensatz mit überdurchschnittlichen Bewertungen
