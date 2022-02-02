@@ -18,7 +18,7 @@ Klassifikationsanalyse
 
 [Dokumentation](https://github.com/Aaron-David-HdM/Applied-Data-Analytics/wiki/Dokumentation)
 
-#Inhaltsverzeichnis
+# Inhaltsverzeichnis
 ## A/B-Test
 * [Home][home]
 * [Technical documentation][techdocs]
