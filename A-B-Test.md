@@ -1,4 +1,4 @@
-### Auftrag:
+### Auftrag
 
 Der erste Auftrag bestand darin, die Besucherzahlen zweier, im Internet geschalteter Werbeanzeigen genauer zu analysieren, um zu ermitteln, welche der beiden Werbungen mehr Besucherzahlen auf der Shopseite des Kunden generiert. Dabei stand besonders die Zielgruppe des Kunden im Fokus, welche aus den 18 bis 34 Jahre alten Kunden besteht, um so ihr neues Sortiment bestmöglich an die entsprechende Altersgruppe vermarkten zu können. Werbung A wurde dabei als Kontrollgruppe betrachtet und stellte eine Werbeanzeige dar, die bereits seit einiger Zeit für die Shopseite und deren neues Sortiment warb. Wohingegen Werbung B als neue, noch unveröffentlichte Werbeanzeige ihr Debüt feierte und beim Erziehlen eines besseren Werbeergebnisses Werbung A ersetzten sollte. 
 
