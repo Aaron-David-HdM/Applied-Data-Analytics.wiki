@@ -567,7 +567,7 @@ Wichtig für den Einsatz des Modells in der Praxis war es, dass möglichst wenig
 
 Der 'Recall' betrug bei diesem ersten Durchlauf lediglich 45%. Das bedeutete, dass mehr als die Hälfte der potenziellen Käufer als Nicht-Käufer prognostiziert wurden. Um diesen Wert zu erhöhen, wurde das Modell mit verschiedenen 'Threshold'-Parametern getestet. Der standardmäßig verwendete 'Threshold' beziehungsweise Schwellenwert lag bei 0,5. Somit wurden alle Beobachtungen, die nach der 'Sigmoid'-Funktion einen größeren Wert als 0,5 aufwiesen den Käufern und bei einem Wert unterhalb von 0,5 den Nicht-Käufern zugeteilt. Dieser Schwellenwert konnte mit dem 'Threshold'-Parameter angepasst werden, um so entweder den 'Precision'-Wert oder den 'Recall'-Wert des Modells zu erhöhen. Wichtig dabei war, dass dadurch niemals beide Werte erhöht werden konnten. Um sowohl die 'Precision' als auch den 'Recall' zu erhöhen, hätten die Daten oder das Modell selbst angepasst werden müssen.
 
-Somit wurde in weiteren Versuchen mit dem 'Threshold' und den dazugehörigen Konfusionsmatrizen experimentiert. Zunächst wurde der Schwellenwert auf 0,4 gesetzt.
+Somit wurde in weiteren Versuchen mit unterschiedlichen 'Thresholds', den dazugehörigen Konfusionsmatrizen sowie den Klassifikations-Berichten experimentiert. Zunächst wurde der Schwellenwert auf 0,4 gesetzt.
 
 ```python
 pred_proba = clf.predict_proba(X_test)
@@ -584,6 +584,48 @@ plt.show()
 ![Confusion_Matrix_Threshold_4](https://github.com/Aaron-David-HdM/Applied-Data-Analytics/blob/main/Abbildungen/Konfusionmatrix_Threshold_4_Klassifikationsanalyse.png)     
 _Abbildung x: Konfusionsmatrix mit Threshold = 0,4_
 
+```python
+print(classification_report(y_test, df_['y_pred']))
 
+>>>           precision    recall  f1-score   support
+
+NotPurchased       0.85      0.83      0.84       218
+   Purchased       0.59      0.62      0.60        82
+
+    accuracy                           0.78       300
+   macro avg       0.72      0.73      0.72       300
+weighted avg       0.78      0.78      0.78       300
+```
+
+Nachdem der Schwellenwert um 0,1 verringert wurde, konnte bereits eine Steigerung des 'Recall'-Wertes um 0,17 festgestellt werden. Um den Vorgaben des Auftraggebers gerecht zu werden, wurde der Schwellenwert bis auf 0,05 reduziert, da dort der Punkt erreicht war, an dem der 'Recall' einen Wert von 100% aufwies.
+
+```python
+pred_proba = clf.predict_proba(X_test)
+
+df_ = pd.DataFrame({'y_test': y_test, 'y_pred': pred_proba[:,1] > .05})
+cm = confusion_matrix(y_test, df_['y_pred'])
+
+disp = ConfusionMatrixDisplay(confusion_matrix=cm,
+                              display_labels=clf.classes_)
+disp.plot()
+plt.show()
+```
+
+![Confusion_Matrix_Threshold_0,05](https://github.com/Aaron-David-HdM/Applied-Data-Analytics/blob/main/Abbildungen/Konfusionmatrix_Threshold_0%2C05_Klassifikationsanalyse.png)     
+_Abbildung x: Konfusionsmatrix mit Threshold = 0,05_
+
+```python
+print(classification_report(y_test, df_['y_pred']))
+
+>>>           precision    recall  f1-score   support
+
+NotPurchased       1.00      0.20      0.33       218
+   Purchased       0.32      1.00      0.48        82
+
+    accuracy                           0.42       300
+   macro avg       0.66      0.60      0.41       300
+weighted avg       0.81      0.42      0.37       300
+```
+Nach der Reduktion des Schwellenwertes auf 0,05, wies der 'Recall' der Käufer einen Wert von 1 auf. Der 'Recall' der Nicht-Käufer dagagen betrug nur noch 0,2 und auch die 'Precision' der Käufer mit 0,32 litt stark unter dem niedrigen Schwellenwert. Somit konnten zwar 100% der Käufer richtig prognostiziert werden,  
 
 Threshold 0.05 ist bei diesem Usecase der beste, da dort am wenigsten Käufer als Nicht-Käufer eingestuft wurden.
