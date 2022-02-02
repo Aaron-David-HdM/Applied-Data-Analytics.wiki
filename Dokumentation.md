@@ -536,7 +536,7 @@ Diese betrug mit etwa 78% einen zunächst vielversprechenden Wert.
 
 ### Interpretation und Verbesserung der Klassifikationsanalyse
 
-Um die Ergebnisse weiter untersuchen zu können, wurde zunächst eine Konfusionsmatrix (Confusion Matrix) mit den jeweiligen Feature-Werten des Test- und Trainingsdatensatzes.
+Um die Ergebnisse weiter untersuchen zu können, wurde zunächst eine Konfusionsmatrix (Confusion Matrix) mit den jeweiligen Label-Werten des Testdatensatzes und den dazugehörigen Prognosen erstellt.
 
 ```python
 cm = confusion_matrix(y_test, y_pred)
@@ -545,3 +545,6 @@ disp = ConfusionMatrixDisplay(confusion_matrix=cm, display_labels=['NotPurchased
 disp.plot()
 plt.show()
 ```
+![Confusion_Matrix](https://github.com/Aaron-David-HdM/Applied-Data-Analytics/blob/main/Abbildungen/Konfusionsmatrix_Versuch_1.png)   
+_Abbildung x: Konfusionsmatrix nach erstem Durchlauf_
+
