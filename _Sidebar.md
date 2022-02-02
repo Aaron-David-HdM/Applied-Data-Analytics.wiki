@@ -1,11 +1,19 @@
 
-<details open>
+<details>
 <summary>UseCase 1 - A/B-Test</summary>
-1.<a href="https://github.com/Aaron-David-HdM/Applied-Data-Analytics/wiki/A-B-Test#auftrag"> Auftrag</a> 
-<br> 
-2.<a href="https://github.com/Aaron-David-HdM/Applied-Data-Analytics/wiki/A-B-Test#use-case-1---ab-test"> Was ist ein A/B-Test?</a> 
-<br> 
-3.<a href="https://github.com/Aaron-David-HdM/Applied-Data-Analytics/wiki/A-B-Test#datenbeschaffung"> Datenbeschaffung</a>
+<ol>
+<li> <a href="https://github.com/Aaron-David-HdM/Applied-Data-Analytics/wiki/A-B-Test#auftrag"> Auftrag</a> </li>
+<li> <a href="https://github.com/Aaron-David-HdM/Applied-Data-Analytics/wiki/A-B-Test#use-case-1---ab-test"> Was ist ein A/B-Test?</a> </li>
+<li> <a href="https://github.com/Aaron-David-HdM/Applied-Data-Analytics/wiki/A-B-Test#datenbeschaffung"> Datenbeschaffung</a> </li>
+<li> <a href="https://github.com/Aaron-David-HdM/Applied-Data-Analytics/wiki/A-B-Test#datenbereinigung"> Datenbereinigung</a> </li>
+<li> <a href="https://github.com/Aaron-David-HdM/Applied-Data-Analytics/wiki/A-B-Test#datenanpassung-f%C3%BCr-die-zweite-werbeanzeige"> Datenanpassung für die zweite Werbeanzeige</a> </li>
+<li> <a href="https://github.com/Aaron-David-HdM/Applied-Data-Analytics/wiki/A-B-Test#durchf%C3%BChrung-des-ab-tests"> Durchführung des A/B-Tests</a> </li>
+<li> <a href="https://github.com/Aaron-David-HdM/Applied-Data-Analytics/wiki/A-B-Test#interpretation-des-ab-tests"> Interpretation des A/B-Tests</a> </li>
+</ol>
+
+
+ 
+ 
 
 
 </details>
