@@ -563,9 +563,10 @@ NotPurchased       0.81      0.90      0.85       218
 weighted avg       0.76      0.78      0.76       300
 
 ```
-Wichtig für den Einsatz des Modells in der Praxis war es, dass möglichst wenige potenzielle Käufer als Nicht-Käufer eingeschätzt wurden. Diese falsch eingeschätzten Käufer könnten dann beispielsweise auf der Shopseite das falsche Produkt vorgeschlagen bekommen und somit keinen Einkauf tätigen. Im Bezug auf die Interpretation der Klassifikationsanalyse bedeutete dies, dass der 'Recall'-Wert besonders wichtig ist.
+Wichtig für den Einsatz des Modells in der Praxis war es, dass möglichst wenige potenzielle Käufer als Nicht-Käufer eingeschätzt wurden. Diese falsch eingeschätzten Käufer könnten dann beispielsweise auf der Shopseite das falsche Produkt vorgeschlagen bekommen und somit keinen Einkauf tätigen. Im Bezug auf die Interpretation der Klassifikationsanalyse bedeutete dies, dass der 'Recall'-Wert besonders wichtig ist und die 'Precision' eine untergeordnete Rolle spielt. Auch der 'F1-Score', der die augeglichene Mitte von 'Recall' und 'Precision' darstellt, ist in diesem UseCase nicht so wichtig.
 
-Der Recall betrug bei diesem ersten Durchlauf lediglich 45%. Das bedeutete, dass mehr als die Hälfte der potenziellen Käufer als Nicht-Käufer prognostiziert wurden. Um diesen Wert zu erhöhen, wurde das Modell mit verschiedenen Thresholds...... (Was sind Thresholds, wie wurden diese gewählt, wie beeinflusst das das Modell?)
+Der 'Recall' betrug bei diesem ersten Durchlauf lediglich 45%. Das bedeutete, dass mehr als die Hälfte der potenziellen Käufer als Nicht-Käufer prognostiziert wurden. Um diesen Wert zu erhöhen, wurde das Modell mit verschiedenen 'Threshold'-Parametern getestet. Der standardmäßig verwendete 'Threshold' beziehungsweise Schwellenwert lag bei 0,5. Somit wurden alle Beobachtungen, die nach der 'Sigmoid'-Funktion einen größeren Wert als 0,5 aufwiesen den Käufern und bei einem Wert unterhalb von 0,5 den Nicht-Käufern zugeteilt. Dieser Schwellenwert konnte mit dem 'Threshold'-Parameter angepasst werden, um so entweder den 'Precision'-Wert oder den 'Recall'-Wert des Modells zu erhöhen. Wichtig dabei war, dass dadurch niemals beide Werte erhöht werden konnten. Um sowohl die 'Precision' als auch den 'Recall' zu erhöhen, hätten die Daten oder das Modell selbst angepasst werden müssen.
+
 
 
 
