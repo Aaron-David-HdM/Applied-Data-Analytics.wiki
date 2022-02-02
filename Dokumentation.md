@@ -476,22 +476,36 @@ Zunächst wurde ein 'kernel density estimate'-Plot (kz. KDE-Plot) zur Visualisie
 ```python
 sns.kdeplot(hue="Purchased", x='Age', data=train_dataset);
 ```
-![KDE_Plot](https://github.com/Aaron-David-HdM/Applied-Data-Analytics/blob/main/Abbildungen/KDE_Plot_Age_Klassifikationsanalyse.png)  
-_Abbildung x: KDE-Plot_ 
+![KDE_Plot_Age](https://github.com/Aaron-David-HdM/Applied-Data-Analytics/blob/main/Abbildungen/KDE_Plot_Age_Klassifikationsanalyse.png)  
+_Abbildung x: KDE-Plot mit dem Alter_ 
 
 Hier fiel besonders die breitere Altersspanne der Nicht-Käufer auf, die sich über das gesamte Altersspektrum von 18 bis 34 Jahren zog. Die Käufer hingegen wiesen neben einer besonders hohen Dichte bei etwa 34 Jahren auch ein höheres Mindestalter auf.
 
-Anschließend wurde ein Boxplot zum Untersuchen der Zusammenhänge zwischen dem Alter, dem Geschlecht und dem Käuferstatus erstellt.
+Anschließend wurde ein Box-Plot zum Untersuchen der Zusammenhänge zwischen dem Alter, dem Geschlecht und dem Käuferstatus erstellt.
 
 ```python
 sns.boxplot(x="Male", y="Age", hue="Purchased", data=train_dataset);
 ```
-![Box_Plot](https://github.com/Aaron-David-HdM/Applied-Data-Analytics/blob/main/Abbildungen/Boxplot_Age_Gender_Klassifikationsanalyse.png)  
+![Box_Plot_Age_Gender](https://github.com/Aaron-David-HdM/Applied-Data-Analytics/blob/main/Abbildungen/Boxplot_Age_Gender_Klassifikationsanalyse.png)  
 _Abbildung x: Box-Plot zum Alter, Geschlecht und Käuferstatus_ 
 
+Durch das Box-Plot wurde der bereits beobachtete Unterschied zwischen weiblichen und männlichen Käufern beziehungsweise Nicht-Käufer nochmals deutlicher. Die männlichen Käufer waren durchschnittlich älter als die weiblichen Käufer, dafür waren männliche Nicht-Käufer im Durchschnitt jünger als weibliche Nicht-Käufer. Auch die Unterschiede des Alters zwischen der Käufer- und der Nicht-Käufer-Gruppe konnte hier nochmals deutlich genauer analysiert werden. Während das Alter der Käufer bei etwa 23 Jahren beginnt, verteilen sich die Nicht-Käufer auf die volle Zielgruppenspanne von 18-34 Jahren.
 
+Im nächsten Schritt wurde das monatliche Einkommen in Abhängigkeit des Käuferstatus mittels KDE-Plot visualisiert.
 
-Männliche Käufer sind durchschnittlich älter als weibliche, dafür sind männliche Nicht-Käufer im Durchschnitt jünger als weibliche Nicht-Käufer.
+```python
+sns.kdeplot(hue="Purchased", x='MonthlyIncome', data=train_dataset);
+```
+![Box_Plot](https://github.com/Aaron-David-HdM/Applied-Data-Analytics/blob/main/Abbildungen/KDE_Plot_Income_Klassifikationsanalyse.png)  
+_Abbildung x: KDE-Plot mit dem Einkommen_ 
 
-Während das Alter der Käufer bei 23 Jahren beginnt, verteilen sich die Nicht-Käufer auf die volle Zielgruppenspanne von 18-34 Jahren.
+Das monatliche Einkommen der Käufer war durchschnittlich höher, als das der Nicht-Käufer und erstreckte sich über eine breitere Einkommensspanne. Die Nicht-Käufer dagegen wiesen bei etwa 2.000€ eine sehr hohe Dichte auf und verzeichneten lediglich eine Einkommensspanne von 107€ bis 10.426€. Die Käufer dagegen bildeten eine deutlich größere Einkommensspanne von 482€ bis 20.450€. Auffallend dabei war, dass der Großteil der Nicht-Käufer unterhalb des durchschnittlichen Monatseinkommens von 3.200€ lagen. Somit wurde der Durchschnittsverdient vermutlich von Ausreißern deutlich erhöht.
 
+Zum Schluss der Datenexploration wurde ein weiteres Box-Plot erstellt, mit dem die Zusammenhänge von dem Einkommen, dem Geschlecht und dem Käuferstatus visualisiert werden sollten.
+
+```python
+sns.boxplot(x="Male", y="MonthlyIncome", hue="Purchased", data=train_dataset);
+```
+
+![Box_Plot_Income_Gender](https://github.com/Aaron-David-HdM/Applied-Data-Analytics/blob/main/Abbildungen/Boxplot_Gender_Income_Klassifikationsanalyse.png)  
+_Abbildung x: Box-Plot zum Einkommen, Geschlecht und Käuferstatus_ 
