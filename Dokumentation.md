@@ -499,7 +499,7 @@ sns.kdeplot(hue="Purchased", x='MonthlyIncome', data=train_dataset);
 ![Box_Plot](https://github.com/Aaron-David-HdM/Applied-Data-Analytics/blob/main/Abbildungen/KDE_Plot_Income_Klassifikationsanalyse.png)  
 _Abbildung x: KDE-Plot mit dem Einkommen_ 
 
-Das monatliche Einkommen der Käufer war durchschnittlich höher, als das der Nicht-Käufer und erstreckte sich über eine breitere Einkommensspanne. Die Nicht-Käufer dagegen wiesen bei etwa 2.000€ eine sehr hohe Dichte auf und verzeichneten lediglich eine Einkommensspanne von 107€ bis 10.426€. Die Käufer dagegen bildeten eine deutlich größere Einkommensspanne von 482€ bis 20.450€. Auffallend dabei war, dass der Großteil der Nicht-Käufer unterhalb des durchschnittlichen Monatseinkommens von 3.200€ lagen. Somit wurde der Durchschnittsverdient vermutlich von Ausreißern deutlich erhöht.
+Das monatliche Einkommen der Käufer war durchschnittlich höher, als das der Nicht-Käufer und erstreckte sich über eine breitere Einkommensspanne. Die Nicht-Käufer dagegen wiesen bei etwa 2.000€ eine sehr hohe Dichte auf und verzeichneten lediglich eine Einkommensspanne von 107€ bis 10.426€. Die Käufer dagegen bildeten eine deutlich größere Einkommensspanne von 482€ bis 20.450€. Auffallend dabei war, dass der Großteil der Nicht-Käufer unterhalb des durchschnittlichen Monatseinkommens von 3.200€ lagen. Somit wurde der Durchschnittsverdienst vermutlich von Ausreißern deutlich erhöht.
 
 Zum Schluss der Datenexploration wurde ein weiteres Box-Plot erstellt, mit dem die Zusammenhänge von dem Einkommen, dem Geschlecht und dem Käuferstatus visualisiert werden sollten.
 
@@ -509,3 +509,6 @@ sns.boxplot(x="Male", y="MonthlyIncome", hue="Purchased", data=train_dataset);
 
 ![Box_Plot_Income_Gender](https://github.com/Aaron-David-HdM/Applied-Data-Analytics/blob/main/Abbildungen/Boxplot_Gender_Income_Klassifikationsanalyse.png)  
 _Abbildung x: Box-Plot zum Einkommen, Geschlecht und Käuferstatus_ 
+
+Beide Geschlechter der Käufer und Nicht-Käufer wiesen Ausreißer vor. Beim Gehalt der Käufer gab es jedoch mehr Ausreißer nach oben als bei den Nicht-Käufern. Zusätzlich hatten die weiblichen Käufer ein durchschnittlich höheres Einkommen als die männlichen Käufer. Bei den Nicht-Käufern gab es außerdem keinen großen Unterschied zwischen den zwei Geschlechtern.
+
