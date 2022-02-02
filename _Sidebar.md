@@ -19,11 +19,20 @@ Klassifikationsanalyse
 [Dokumentation](https://github.com/Aaron-David-HdM/Applied-Data-Analytics/wiki/Dokumentation)
 
 # Inhaltsverzeichnis
-## A/B-Test
-* [Home][home]
-* [Technical documentation][techdocs]
-* [User manual][usermanual]
+### A/B-Test
+1. [Auftrag][auftrag]
+1. [Was ist ein A/B-Test?][Was_ist_ein_A/B-Test]
+1. [Datenbeschaffung][datenbeschaffung]
+1. [Datenbereinigung][datenbereinigung]
+1. [Datenanpassung für die zweite Werbeanzeige][datenanpassung_fuer_die_zweite_Werbeanzeige]
+1. [Durchführung des A/B-Tests][durchfuehrung_des_AB_Tests]
+1. [Interpretation des A/B-Tests][interpretation_des_AB_Tests]
 
-[home]: https://github.com/Aaron-David-HdM/Applied-Data-Analytics/wiki/A-B-Test#auftrag
-[techdocs]: https://github.com/Aaron-David-HdM/Applied-Data-Analytics/wiki/A-B-Test#use-case-1---ab-test
-[usermanual]: https://github.com/Aaron-David-HdM/Applied-Data-Analytics/wiki/A-B-Test#datenbereinigung
+
+[auftrag]: https://github.com/Aaron-David-HdM/Applied-Data-Analytics/wiki/A-B-Test#auftrag
+[Was_ist_ein_A/B-Test]: https://github.com/Aaron-David-HdM/Applied-Data-Analytics/wiki/A-B-Test#use-case-1---ab-test
+[datenbeschaffung]: https://github.com/Aaron-David-HdM/Applied-Data-Analytics/wiki/A-B-Test#datenbeschaffung
+[datenbereinigung]: https://github.com/Aaron-David-HdM/Applied-Data-Analytics/wiki/A-B-Test#datenbereinigung
+[datenanpassung_fuer_die_zweite_Werbeanzeige]: https://github.com/Aaron-David-HdM/Applied-Data-Analytics/wiki/A-B-Test#datenanpassung-f%C3%BCr-die-zweite-werbeanzeige
+[durchfuehrung_des_AB_Tests]: https://github.com/Aaron-David-HdM/Applied-Data-Analytics/wiki/A-B-Test#durchf%C3%BChrung-des-ab-tests
+[interpretation_des_AB_Tests]: https://github.com/Aaron-David-HdM/Applied-Data-Analytics/wiki/A-B-Test#interpretation-des-ab-tests
