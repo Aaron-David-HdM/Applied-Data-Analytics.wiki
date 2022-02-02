@@ -1,3 +1,4 @@
+# Inhaltsverzeichnis
 
 <details>
 <summary>UseCase 1 - A/B-Test</summary>
@@ -18,7 +19,6 @@ Klassifikationsanalyse
 
 [Dokumentation](https://github.com/Aaron-David-HdM/Applied-Data-Analytics/wiki/Dokumentation)
 
-# Inhaltsverzeichnis
 ### A/B-Test
 1. [Auftrag][auftrag]
 1. [Was ist ein A/B-Test?][Was_ist_ein_A/B-Test]
