@@ -12,9 +12,9 @@
 </ol>
 </details>
 
-# Clusteranalyse
+Clusteranalyse
 
-# Klassifikationsanalyse
+Klassifikationsanalyse
 
 [Dokumentation](https://github.com/Aaron-David-HdM/Applied-Data-Analytics/wiki/Dokumentation)
 
