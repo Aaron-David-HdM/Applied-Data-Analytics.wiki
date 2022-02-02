@@ -1,3 +1,5 @@
-# Test 1
+# A/B-Test
 [Dokumentation](https://github.com/Aaron-David-HdM/Applied-Data-Analytics/wiki/Dokumentation)
-# Test 2
+# Clusteranalyse
+
+# Klassifikationsanalyse
