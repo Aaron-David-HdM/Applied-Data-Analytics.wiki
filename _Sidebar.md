@@ -18,3 +18,11 @@ Klassifikationsanalyse
 
 [Dokumentation](https://github.com/Aaron-David-HdM/Applied-Data-Analytics/wiki/Dokumentation)
 
+# My menu
+* [Home][home]
+* [Technical documentation][techdocs]
+* [User manual][usermanual]
+
+[home]: https://github.com/Aaron-David-HdM/Applied-Data-Analytics/wiki/A-B-Test#auftrag
+[techdocs]: https://github.com/Aaron-David-HdM/Applied-Data-Analytics/wiki/A-B-Test#use-case-1---ab-test
+[usermanual]: https://github.com/Aaron-David-HdM/Applied-Data-Analytics/wiki/A-B-Test#datenbereinigung
