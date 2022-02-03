@@ -265,11 +265,14 @@ Aus diesem A/B-Test geht eindeutig hervor, dass Werbung B mehr Nutzer der angest
 
 # Use Case 3 - Klassifikationsanalyse:
 
-Auftrag/Einleitung(ohne extra Überschrift)
+Bei dieser Klassifikationsanalyse sollten anhand der bisherigen Werten zu den Kunden eines Shops und deren jährlichen Einkommen vorausgesagt werden, ob ein neuer Kunde einen Kauf tätigen würde. 
+Es ist bei diesem Use Case von besonders großer Bedeutung möglichst viele potenzielle Käufer zu erkennen, damit ihnen beispielsweise personalisierte Werbung vorgeschlagen werden kann. 
 
 ### Was ist eine Klassifikationsanalyse?
 
-
+Im Gegensatz zur Clusteranalyse gehört die Klassifikation zum 'Supervised Learning'. Das bedeutet, dass die Daten Label enthalten, weshalb auch gezielte Vorhersagen nach Anwendung verschiedener Methoden getroffen werden können. Wendet man eine Klassifikationsanalyse auf bestimmte Daten an, so erhält man als Ergebnis bestimmte Klassen. 
+Im Falle der Klassifikation sind die Objekte im benutzten Datensatz schon zuvor klassifiziert worden. 
+Ziel ist es nun die neuen unbekannten Objekte den bestehenden Klassen zuzuordnen (vgl. Bouveyron, 2019, S. 4). 
 
 ### Datenbeschaffung
 
