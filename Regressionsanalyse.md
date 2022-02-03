@@ -146,7 +146,7 @@ Der Datensatz wies nach dem Importieren erneut die 'Unnamed: 0'-Spalte auf, die 
 df.drop(columns= ['Unnamed: 0'], inplace = True)
 ```
 
-Um die Features und deren Abhängigkeiten zum Label weiter untersuchen zu können, wurde eine Korrelationsmatrix erstellt.
+Damit die Features und deren Abhängigkeiten zum Label weiter untersucht werden konnten, wurde eine Korrelationsmatrix erstellt.
 ```python
 corr = df.corr()
 
@@ -156,3 +156,6 @@ cmap = sns.diverging_palette(220, 10, as_cmap=True)
 
 sns.heatmap(corr, mask=mask, cmap=cmap, annot=True,  square=True, annot_kws={"size": 12});
 ```
+![Korrelations-Heatmap der Regressionsanalyse](https://github.com/Aaron-David-HdM/Applied-Data-Analytics/blob/main/Abbildungen/Korrelations_Heatmap_Regressionsanalyse.png)  
+_Abbildung X: Korrelations-Heatmap der Regressionsanalyse_
+
