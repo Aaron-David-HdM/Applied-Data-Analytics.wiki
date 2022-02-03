@@ -272,7 +272,7 @@ Es ist bei diesem Use Case von besonders großer Bedeutung möglichst viele pote
 
 Im Gegensatz zur Clusteranalyse gehört die Klassifikation zum 'Supervised Learning'. Das bedeutet, dass die Daten 'Label' enthalten, weshalb auch gezielte Vorhersagen nach Anwendung verschiedener Methoden getroffen werden können. Wendet man eine Klassifikationsanalyse auf den Datensatz an, so erhält man als Ergebnis bestimmte Klassen. 
 Im Falle der Klassifikation sind die Objekte im benutzten Datensatz schon zuvor klassifiziert worden. 
-Ziel ist es nun die neuen unbekannten Objekte den bestehenden Klassen zuzuordnen (vgl. Bouveyron, 2019, S. 4). 
+Ziel ist es nun die neuen unbekannten Objekte den bestehenden Klassen zuzuordnen (vgl. Bouveyron et al., 2019, S. 4). 
 
 ### Datenbeschaffung
 
