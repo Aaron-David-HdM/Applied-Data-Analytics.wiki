@@ -148,11 +148,11 @@ df.to_csv('Werbung_A.csv', sep=',')
 
 ### Datenanpassung für die zweite Werbeanzeige
 
-Zunächst wurde auch hier wieder eine Verbindung zum 'GitHub'-Repository hergestellt und die beiden Python-Bibliotheken 'Numpy' und 'Pandas' importiert. Außerdem wird die CSV-Datei der ersten Werbeanzeige als Pandas-Dataframe geladen.
+Zunächst wurde auch hier wieder eine Verbindung zum 'GitHub'-Repository hergestellt und die beiden Python-Bibliotheken 'Numpy' und 'Pandas' importiert. Außerdem wurde die CSV-Datei der ersten Werbeanzeige als Pandas-Dataframe geladen.
 
-Im weiteren Verlauf wurden die Besucherzahlen der einzelnen Altersgruppen auf den A/B-Test zugeschnitten, um ein möglichst gute Ergebnis zu erzielen. Dabei wurden die Besucherzahlen der Altersgruppen innerhalb der Unternehmens-Zielgruppe, also 18-34 Jahre, erhöht und die Bersucherzahlen der restlichen Altersgruppen reduziert.
+Im weiteren Verlauf wurden die Besucherzahlen der einzelnen Altersgruppen auf den A/B-Test zugeschnitten, um ein möglichst gute Ergebnis zu erzielen. Dabei wurden die Besucherzahlen der Altersgruppen innerhalb der Unternehmens-Zielgruppe, also 18-34 Jahre, erhöht und die Besucherzahlen der restlichen Altersgruppen reduziert.
 
-Umgesetzt wurde dies, indem zuerst pro Altersgruppe ein leeres Dictionary angelegt wurde, welches mittels Iteration über den Datensatz mit den gesteigerten Besucherzahlen der jeweiligen Altersgruppe gefüllt wurde. Die angepassten Werte wurden mit einem Zufallswert zwischen eins und vier multipliziert und durch zehn dividiert, um somit eine zufällige Steigerung von 10-30% zu erzielen. Dieser Wert wurde dann erneut mit der Besucherzahl addiert und diese dann auf eine Ganzzahl gerundet. Im Anschluss wurde dann aus den Dictionaries wieder ein 'Pandas'-Dataframe erzeugt. 
+Umgesetzt wurde dies, indem zuerst pro Altersgruppe ein leeres Dictionary angelegt wurde, welches mittels einer Iteration über den Datensatz mit den gesteigerten Besucherzahlen der jeweiligen Altersgruppe gefüllt wurde. Die angepassten Werte wurden mit einem Zufallswert zwischen eins und vier multipliziert und durch zehn dividiert, um somit eine zufällige Steigerung von 10-30% zu erzielen. Dieser Wert wurde dann erneut mit der Besucherzahl addiert und diese dann auf eine Ganzzahl gerundet. Im Anschluss wurde dann aus den Dictionaries wieder ein 'Pandas'-Dataframe erzeugt. 
 
 ```python
 age_18_24 = {}
@@ -163,7 +163,7 @@ for key, value in df["18-24"].iteritems():
 
 df['18-24'] = df.index.to_series().map(age_18_24)
 ```
-Zusätzlich zur Steigerung der Besucherzahlen, wurden die Besucherzahlen der Altersgruppen außerhalb der Unternehmens-Zielgruppe, also 35-65+ Jahre, reduziert. Diese wurden mittels einer sehr ähnlcihen Vorgehensweise um 10-20% verringert.
+Zusätzlich zur Steigerung der Besucherzahlen, wurden die Besucherzahlen der Altersgruppen außerhalb der Unternehmens-Zielgruppe, also 35-65+ Jahre, reduziert. Diese wurden mittels einer sehr ähnlichen Vorgehensweise um 10-20% verringert.
 
 ```python
 age_45_54 = {}
@@ -203,7 +203,7 @@ df.to_csv('Werbung_B.csv', sep=',')
 
 ### Durchführung des A/B-Tests
 
-Für die Durchführung des A/B-Tests wurden zunächst beide CSV-Datensätze als 'Pandas'-Dataframes importiert beziehungsweise geladen. Der A/B-Test wurde mittels Binomialtest durchgeführt, mit dem die statistische Signifikanz der Unterschiede zwischen Werbung A und Werbung B näher untersucht werden sollte. Dieser eignete sich hier besonders gut, da die Werbekonsumenten bei diesem A/B-Test nur zwei Zuständen zugeteilt werden konnten: Nutzer, der auf die Werbung klickt oder Nutzer, der nicht auf die Werbung klickt. Für Fälle mit mehreren Zuständen gibts es weitere statistische Tests, wie zum Beispiel den Multinomialtest.    
+Für die Durchführung des A/B-Tests wurden zunächst beide CSV-Datensätze als 'Pandas'-Dataframes importiert beziehungsweise geladen. Der A/B-Test wurde mittels Binomialtest durchgeführt, mit dem die statistische Signifikanz der Unterschiede zwischen Werbung A und Werbung B näher untersucht werden sollte. Dieser eignete sich hier besonders gut, da die Werbekonsumenten bei diesem A/B-Test nur zwei Zuständen zugeteilt werden konnten: Nutzer, der auf die Werbung klickt oder Nutzer, der nicht auf die Werbung klickt. Für Fälle mit mehreren Zuständen gibt es weitere statistische Tests, wie zum Beispiel den Multinomialtest.    
 Für den Binomialtest mussten zuerst die beiden Altersgruppen '18-24 Jahre' und '25-34 Jahre' sowie die Spalte 'Alle Nutzer' pro Werbung summiert werden, um die Conversion Rate beziehungsweise Baseline Conversion Rate der beiden Werbungen berechnen zu können. 
 
 ```python
