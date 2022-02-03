@@ -265,11 +265,11 @@ Aus diesem A/B-Test geht eindeutig hervor, dass Werbung B mehr Nutzer der angest
 
 # Use Case 3 - Klassifikationsanalyse:
 
-Data Science Lifecycle
+Auftrag/Einleitung(ohne extra Überschrift)
 
-Einleitung
+### Was ist eine Klassifikationsanalyse?
 
-Was ist das?
+
 
 ### Datenbeschaffung
 
