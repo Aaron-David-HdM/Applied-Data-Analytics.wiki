@@ -7,7 +7,8 @@ Ziel: Jährliche Einkäufe predicten
 
 ### Was ist eine Regressionsanalyse?
 
-  
+Die Regressionsanalyse wird verwendet, um Zusammenhänge zwischen mehreren Variablen anzugeben. Dabei ist zu beachten, dass mindestens eine der Variablen abhängig sein muss und eine unabhängig, weshalb an auch von der "linearen Regression" spricht. 
+Bei der Regressionsanalyse wird eine Funktion berechnet, welche anhand einer Geraden die Abhängigkeit der Variablen darstellt. Mit dieser Geraden können Vorhersagen für die abhängige Variable getroffen werden, indem man bestimmte Werte für die unabhängige Variable einsetzt, um einen statistischen Zusammenhang darzustellen (vgl. Statista, o. D.). 
 
 ### Datenbeschaffung
 Die Daten der Regressionsanalyse basieren ebenfalls auf dem bereinigten Datensatz der Clusteranalyse und wurden für den vierten Auftrag mit weiteren Spalten und generierten Werten angepasst. Die Werte von 'Total' eigneten sich dabei gut, um ein fiktives Jahreseinkommen von Kunden bilden zu können. Das Geschlecht und das Alter der Kunden konnten als zusätzliche, demografische Werte ebenso auf etwaige Zusammenhänge mit dem Kaufverhalten untersucht werden. Die Spalte 'Rating' wurde im weiteren Verlauf der Datenbereinigung durch eine generierte 'YearlyPurchases'-Spalte ersetzt, da die Bewertungen für diese Regressionsanalyse nicht benötigt wurden.
