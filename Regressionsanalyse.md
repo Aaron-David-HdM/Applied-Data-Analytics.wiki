@@ -1,13 +1,13 @@
 # Use Case 4 - Regressionsanalyse:
 
-Das 4. Use Case bestand darin, einen Zusammenhang zwischen bestimmten Variablen zum Kaufverhalten der Kunden zu bilden. 
+Der 4. Use Case bestand darin, einen Zusammenhang zwischen bestimmten Variablen zum Kaufverhalten der Kunden zu bilden. 
 Hierfür wurde die abhängige Variable 'Jährliche Einkäufe' gewählt, welche in Verbindung mit den unabhängigen Variablen 'Alter' und 'Jährliches Einkommen' in Abhängigkeit zueinander gesetzt werden sollte. 
 Dafür wurde die 'Lasso-Regression' auf den Datensatz angewandt, welche eine Art der linearen Regression darstellt. 
 
 ### Was ist eine Regressionsanalyse?
 
-Die Regressionsanalyse wird verwendet, um Zusammenhänge zwischen mehreren Variablen anzugeben. Dabei ist zu beachten, dass mindestens eine der Variablen abhängig sein muss und eine unabhängig, weshalb an auch von der "linearen Regression" spricht. 
-Bei der Regressionsanalyse wird eine Funktion berechnet, welche anhand einer Geraden die Abhängigkeit der Variablen darstellt. Mit dieser Geraden können Vorhersagen für die abhängige Variable getroffen werden, indem man bestimmte Werte für die unabhängige Variable einsetzt, um einen statistischen Zusammenhang darzustellen (vgl. Statista, o. D.). 
+Die Regressionsanalyse wird verwendet, um Zusammenhänge zwischen mehreren Variablen anzugeben. Dabei ist zu beachten, dass mindestens eine der Variablen abhängig sein muss und eine unabhängig, weshalb auch von der "linearen Regression" gesprochen wird. 
+Bei der Regressionsanalyse wird eine Funktion berechnet, welche anhand einer Geraden die Abhängigkeit der Variablen darstellt. Mit dieser Geraden können Vorhersagen für die abhängige Variable getroffen werden, indem bestimmte Werte für die unabhängige Variable eingesetzt werden, um einen statistischen Zusammenhang darzustellen (vgl. Statista, o. D.). 
 
 ### Datenbeschaffung
 Die Daten der Regressionsanalyse basieren ebenfalls auf dem bereinigten Datensatz der Clusteranalyse und wurden für den vierten Auftrag mit weiteren Spalten und generierten Werten angepasst. Die Werte von 'Total' eigneten sich dabei gut, um ein fiktives Jahreseinkommen von Kunden bilden zu können. Das Geschlecht und das Alter der Kunden konnten als zusätzliche, demografische Werte ebenso auf etwaige Zusammenhänge mit dem Kaufverhalten untersucht werden. Die Spalte 'Rating' wurde im weiteren Verlauf der Datenbereinigung durch eine generierte 'YearlyPurchases'-Spalte ersetzt, da die Bewertungen für diese Regressionsanalyse nicht benötigt wurden.
@@ -184,6 +184,11 @@ sns.jointplot(x="YearlyIncome", y="YearlyPurchases", hue="Male", data=df);
 ![Jointplot der Regressionsanalyse](https://github.com/Aaron-David-HdM/Applied-Data-Analytics/blob/main/Abbildungen/Jointplot_Regressionsanalyse.png)  
 _Abbildung X: Jointplot der Regressionsanalyse_
 
+Für die Durchführung der Regressionsanalyse wurde zunächst das Label bestimmt.
 
+```python
+y = df['YearlyPurchases']
+```
+Im nächsten Schritt hätten die kategorialen Features zu numerischen Features umgewandelt werden müssen. Dies wurde jedoch in einem vorherigen Schritt umgesetzt. Weiter wurden diese 
 
 Es kann auch verwendet werden, um die Beziehung zwischen den Daten zu verstehen, indem eine optionale Regressionslinie in das Diagramm gezeichnet wird. 
