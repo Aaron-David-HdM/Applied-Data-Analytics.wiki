@@ -1,6 +1,7 @@
 # Use Case 4 - Regressionsanalyse:
 
-Auftrag/Einleitung (Ohne extra Überschrift)
+
+
 
 Ziel: Jährliche Einkäufe predicten
 
