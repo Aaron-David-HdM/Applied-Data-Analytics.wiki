@@ -289,7 +289,13 @@ df.rename(columns={'Total': 'Total_expenses'}, inplace=True)
 df
 ```
 
-**Tabelle einfügen**
+|     | Gender | Total | Rating |
+| --- | --- | --- | --- |
+| 0   | Female | 548.9715 | 9.1 | 
+| 1   | Female | 80.2200 | 9.6 | 
+| 2   | Male | 340.5255 | 7.4 |
+| 3   | Male | 489.0480 | 8.4 |
+
 
 ```Python
 df = df.loc[(df['Rating'] >= average_of_ratings)]
@@ -300,7 +306,13 @@ df.rename(columns={'Total': 'Total_expenses'}, inplace=True)
 df
 ```
 
-**Tabelle einfügen**
+|     | Gender | Total | Rating |
+| --- | --- | --- | --- |
+| 0   | Female | 548.9715 | 9.1 | 
+| 1   | Female | 80.2200 | 9.6 | 
+| 2   | Male | 340.5255 | 7.4 |
+| 3   | Male | 489.0480 | 8.4 |
+
 
 Zur Visualisierung des Datensatzes mit den unterdurchschnittlichen Bewertungen, wurde ein Pairplot erstellt und ausgegeben. In dem entstandenen Datensatz sind 257 Männer und 242 Frauen enthalten. 
 
@@ -406,6 +418,8 @@ Wie zuvor wurde das Cluster mit der größten Differenz zwischen Männern und Fr
 
 ### Interpretation der Clusteranalyse am aufgeteilten Datensatz
 
-Auch bei der Betrachtung des Datensatzes mit unterdurchschnittlichen Bewertungen lässt sich kein eindeutiger Unterschied zwischen den Geschlechtern erkennen. Zwar lag die Differenz bei einem Cluster des k-Means-Algorithmus bei ca. 16 Prozentpunkten. Dies ist aber nicht signifikant genug, um dadurch Rückschlüsse auf alle Kunden des Shops zu schließen.
+Sowohl bei der Betrachtung des Datensatzes mit unterdurchschnittlichen Bewertungen, als auch bei dem Datensatz mit überdurchschnittlichen Bewertungen lassen sich keine eindeutigen Unterschiede zwischen den Geschlechtern erkennen. Zwar lag die Differenz bei einem Cluster des k-Means-Algorithmus des unterdurchschnittlichen Datensatzes bei ca. 16 Prozentpunkten. Dieses Ergebnis ist aber nicht signifikant genug, um dadurch Rückschlüsse auf alle Kunden des Shops zu schließen.
+
+
 
 
