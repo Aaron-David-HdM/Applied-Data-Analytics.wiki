@@ -45,7 +45,7 @@ df = pd.read_csv(filepath, decimal='.')
 
 _Ausschnitt aus dem Rohdatensatz der Klassifikationsanalyse nach dem Importieren_
 
-Auch hier wurde automatisch die nicht benötigte 'Unnamed: 0'-Spalte erzeugt, welche im weiteren Verlauf wieder aus dem Datensatz entfernt wurde. Zunächst wurden jedoch die Daten für das jährliche Einkommen aus den Werten der 'Total'-Spalte erzeugt und deren Datentyp von Float zu Integer abgeändert.
+Auch hier wurde automatisch die nicht benötigte 'Unnamed: 0'-Spalte erzeugt, welche im weiteren Verlauf wieder aus dem Datensatz entfernt wurde. Zunächst wurden jedoch die Daten für das jährliche Einkommen aus den Werten der 'Total'-Spalte erzeugt und deren Datentypen von Floats zu Integern abgeändert.
 
 ```python
 df['YearlyIncome'] = df['Total'] * 10 
