@@ -189,6 +189,8 @@ Für die Durchführung der Regressionsanalyse wurde zunächst das Label bestimmt
 ```python
 y = df['YearlyPurchases']
 ```
-Im nächsten Schritt hätten die kategorialen Features zu numerischen Features umgewandelt werden müssen. Dies wurde jedoch in einem vorherigen Schritt umgesetzt. Weiter wurden diese 
+Im nächsten Schritt wurde die 'Dummy'-Variable 'Male' sowie das Label 'YearlyPurchases' aus dem Datensatz entfernt.
+
+ 
 
 Es kann auch verwendet werden, um die Beziehung zwischen den Daten zu verstehen, indem eine optionale Regressionslinie in das Diagramm gezeichnet wird. 
