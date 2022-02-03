@@ -3,7 +3,7 @@
 
 Im Rahmen des Projektes 'Applied Data Analytics' wurden unter der Federführung einer fiktiven Unternehmensberatung, welche unter Zuhilfenahme von Datenanalysen andere Unternehmen berät, die generellen Methoden und Konzepte der Datenanalyse angewandt. Ziel dieser fiktiven Firma ist es, ihren Kunden, anhand ihrer Kunden- und Verkaufsdaten, Möglichkeiten zur Verbesserung ihrer Verkaufszahlen sowie Geschäftsmodelle aufzuzeigen. Zum Abschluss des Projektes werden ihren Kunden die Ergebnisse dann mittels eines interaktiven Dashboards präsentiert, auf dem, neben der Erzeugung von Reports sowie Excel-Tabellen, Datenvisualisierungen in Form von Graphen, Charts und Plots zu finden sind. 
 
-In der folgenden Dokumentation werden die wichtigsten Bestandteile der vier angewendeten Methoden dargestellt und erläutert. Jedoch wurde nicht jeder Codeabschnitt und jede erstellte grafische Darstellung genauer erklärt, da dies aus Gründen des Umfangs nicht möglich war. Auch verschiedene Bestandteile der Umsetzt, welche mehrfach auf ähnliche Art und Weise vorkamen wurden nicht mehrmals erläutert. 
+In der folgenden Dokumentation werden die wichtigsten Bestandteile der vier angewendeten Methoden dargestellt und erläutert. Jedoch wurde nicht jeder Codeabschnitt und jede erstellte grafische Darstellung genauer erklärt, da dies aus Gründen des Umfangs nicht möglich war. Auch auf verschiedene Bestandteile der Umsetzung, welche mehrfach auf ähnliche Art und Weise vorkamen, wurden nicht mehrmals eingegangen. 
 Der gesamte Code der [prototypischen Umsetzung](https://github.com/Aaron-David-HdM/Applied-Data-Analytics) mit allen erstellten Grafiken ist ebenfalls in diesem Repository enthalten und öffentlich einsehbar. 
 
 # Projektorganisation
