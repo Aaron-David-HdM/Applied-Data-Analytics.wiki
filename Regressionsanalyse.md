@@ -189,8 +189,84 @@ Für die Durchführung der Regressionsanalyse wurde zunächst das Label bestimmt
 ```python
 y = df['YearlyPurchases']
 ```
-Im nächsten Schritt wurde die 'Dummy'-Variable 'Male' sowie das Label 'YearlyPurchases' aus dem Datensatz entfernt.
+Im nächsten Schritt wurde die 'Dummy'-Variable 'Male' sowie das Label 'YearlyPurchases' aus dem Datensatz entfernt. Die 'Dummy'-Variable hätte an dieser Stelle gespeichert werden können. Im Zuge dieser Regression wurde dieses Feature jedoch aus dem Datensatz entfernt, da es laut Korrelations-Matrix keinen Zusammenhang zu dem Label aufwies.
 
- 
+```python
+X_numerical = df.drop(['YearlyPurchases', 'Male'], axis=1)
+```
+
+Danach wurde eine Liste mit allen numerischen Features für die spätere Standardisierung angelegt.
+
+```python
+list_numerical = X_numerical.columns
+list_numerical
+```
+Vor dem Aufteilen der Daten in den Trainings- und Testdatensatz wurden die Daten nochmals auf Null-Werte überprüft.
+
+```python
+X = pd.DataFrame(X_numerical)
+X.info()
+```
+```
+<class 'pandas.core.frame.DataFrame'>
+RangeIndex: 1000 entries, 0 to 999
+Data columns (total 2 columns):
+ #   Column        Non-Null Count  Dtype
+---  ------        --------------  -----
+ 0   YearlyIncome  1000 non-null   int64
+ 1   Age           1000 non-null   int64
+dtypes: int64(2)
+memory usage: 15.8 KB
+```
+Der Datensatz wies keinerlei Null-Werte auf und die Datentypen waren ebenfalls korrekt. Somit konnten die Daten nun auf den Trainings- und Testdatensatz aufgeteilt werden. Dazu wurden zunächst die benötigten 'sklearn'-Funktionen importiert. Der Daten-'Split' wurde mit einem Verhältnis von 70% Trainingsdaten und 30% Testdaten durchgeführt.
+
+```python
+from sklearn.model_selection import train_test_split
+
+X_train, X_test, y_train, y_test = train_test_split(X, y, test_size=0.3, random_state=10)
+```
+
+|   |YearlyIncome|Age|
+|---|------------|---|
+|742 |84624       |29 |
+|676 |386064      |34 |
+|571 |281988      |28 |
+|99 |51120       |34 |
+|78 |302016      |22 |
+
+_Ausschnitt aus dem Trainingsdatensatz_
+
+Im Anschluss wurden alle numerischen Features standardisiert, um einem 'Data Leakage' entgegenzuwirken. Bei einem 'Data Leakage' handelt es sich um ungleich vorliegende Informationen bei dem Trainings- beziehungsweise Testdatensatz. Wenn die Trainingsdaten Informationen enthalten, die dem Modell beim Prognostizieren des Labels nicht vorliegen, kann es zu deutlichen Unterschieden zwischen den Ergebnissen des Trainings- und Testdurchlaufes kommen. Dies soll durch die Standardisierung verhindert werden.
+Zunächst wurde die 'StandardScaler'-Funktion von 'sklearn' importiert und mit Hilfe der im Vorfeld angelegten Liste aller numerischen Features standardisiert. 
+
+```python
+from sklearn.preprocessing import StandardScaler
+
+scaler = StandardScaler().fit(X_train[list_numerical]) 
+
+X_train[list_numerical] = scaler.transform(X_train[list_numerical])
+X_test[list_numerical] = scaler.transform(X_test[list_numerical])
+```
+
+|      |YearlyIncome|Age|
+|------|------------|---|
+|742   |-0.470103   |0.023870|
+|676   |2.012095    |1.168310|
+|571   |1.155084    |-0.205018|
+|99    |-0.745990   |1.168310|
+|78    |1.320004    |-1.578347|
+
+_Ausschnitt aus den standardisierten Features 'YearlyIncome' und 'Age'_
+
+Nach der Standardisierung konnte der erste Durchlauf der Lasso-Regression mit einem willkürlichen Alpha-Wert von 1 durchgeführt werden. Dazu wurde zunächst die Lasso-Methode von 'sklearn' importiert und anschließend das Modell mit den Trainingsdaten trainiert.
+
+```python
+from sklearn.linear_model import Lasso
+
+reg = Lasso(alpha=1)
+reg.fit(X_train, y_train)
+```
+
+### Interpretation und Anpassung der Lasso-Regression
 
 Es kann auch verwendet werden, um die Beziehung zwischen den Daten zu verstehen, indem eine optionale Regressionslinie in das Diagramm gezeichnet wird. 
