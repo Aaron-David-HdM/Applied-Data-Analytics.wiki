@@ -266,7 +266,7 @@ Die aus Marketingsicht für das Unternehmen wichtiges Gruppe von Kunden stellen 
 
 Um besser nachvollziehen zu können, welche Kunden dem Shop eine bestimmte Bewertung geben, wurde der Datensatz im Folgenden aufgeteilt in einen Datensatz, der Daten von Kunden enthält, die dem Unternehmen eine überdurchschnittliche Bewertung gegeben haben und ein Datensatz mit den Daten von Einkäufern, die eine unterdurchschnittliche Bewertung hinterließen. Der ursprünglich gewählte Datensatz ist mit den insgesamt 1000 Einträgen groß genug, um aufgeteilt werden, weshalb sich diese Herangehensweise sehr gut eignet, um die Daten noch genauer auf geschlechterspezifische Unterschiede im Kaufverhalten zu durchsuchen.   
 
-### Durchführung der Clusteranalyse am aufgeteilten Datensatz mit unterdurchschnittlichen Bewertungen
+### Durchführung der Clusteranalyse am aufgeteilten Datensatz
 
 In diesem Teil der Dokumentation zur Clusteranalyse werden nur noch die Schritte genauer erläutert, welche sich maßgeblich von der vorherigen Clusteranalyse unterscheiden. 
 
@@ -278,10 +278,21 @@ print(average_of_ratings)
 ```
 
 Der Durchschnittswert aller Bewertungen der Kunden liegt bei genau sieben von zehn möglichen Punkten. 
-Anschließend sollte der Datensatz von den Kunden, deren Bewertung über sieben Punkten lag bereinigt werden. 
+Anschließend wurde der Datensatz in zwei Teile aufgeteilt, von denen der eine aus den unterdurchschnittlichen Bewertungen bestand und der andere Teil aus den Kunden, die eine durchschnittliche und überdurchschnittliche Bewertung gegeben haben.  
 
 ```Python
 df = df.loc[(df['Rating'] < average_of_ratings)]
+df = df.drop('Unnamed: 0', 1)
+
+df.rename(columns={'Total': 'Total_expenses'}, inplace=True)
+
+df
+```
+
+**Tabelle einfügen**
+
+```Python
+df = df.loc[(df['Rating'] >= average_of_ratings)]
 df = df.drop('Unnamed: 0', 1)
 
 df.rename(columns={'Total': 'Total_expenses'}, inplace=True)
@@ -296,6 +307,10 @@ Zur Visualisierung des Datensatzes mit den unterdurchschnittlichen Bewertungen, 
 <img src="https://github.com/Aaron-David-HdM/Applied-Data-Analytics/blob/main/Abbildungen/Pairplot_unter_Clustering.PNG" alt="Pairplot unterdurchschnittlich" width="700" height="350"/>
 
 _Abbildung X: Pairplot zum Datensatz mit den unterdurchschnittlichen Bewertungen_
+
+<img src="https://github.com/Aaron-David-HdM/Applied-Data-Analytics/blob/main/Abbildungen/Pairplot_ueber_Clustering.PNG" alt="Pairplot unterdurchschnittlich" width="700" height="350"/>
+
+_Abbildung X: Pairplot zum Datensatz mit den überdurchschnittlichen Bewertungen_
 
 Auf diesem ist zunächst keine eindeutige Änderung in der Verteilung der Features zu erkennen. Es ist nur erneut festzustellen, dass es auch in diesem Teil des Datensatzes mehr Kunden gibt, die einen günstigeren Einkauf tätigen. 
 
@@ -319,7 +334,11 @@ plt.show()
 
 <img src="https://github.com/Aaron-David-HdM/Applied-Data-Analytics/blob/main/Abbildungen/Elbow_unter_Clustering.PNG" alt="Elbow Point Graph" width="500" height="350"/>
 
-__Abbildung X: Anwendung des Elbow Point Graph_
+__Abbildung X: Anwendung des Elbow Point Graph auf den unterdurchschnittlichen Datensatz_
+
+<img src="https://github.com/Aaron-David-HdM/Applied-Data-Analytics/blob/main/Abbildungen/Elbow_ueber_Clustering.PNG" alt="Elbow Point Graph" width="500" height="350"/>
+
+__Abbildung X: Anwendung des Elbow Point Graph auf den überdurchschnittlichen Datensatz_
 
 Es ist zu erkennen, dass sich drei oder vier Cluster für diesen Datensatz eignen würden. Allerdings sollte dieses Ergebnis erneut mit der Silhouetten-Analyse gestützt werden. 
 
@@ -349,13 +368,22 @@ Die Silhouetten-Analyse wurde an zwei, drei und vier Silhouetten getestet, jedoc
 
 <img src="https://github.com/Aaron-David-HdM/Applied-Data-Analytics/blob/main/Abbildungen/Silhouette_unter_Clustering.PNG" alt="Silhouetten-Analyse" width="500" height="350"/>
 
-__Abbildung X: Anwendung der Silhouetten-Analyse_
+__Abbildung X: Anwendung der Silhouetten-Analyse auf den unterdurchschnittlichen Datensatz_
+
+<img src="https://github.com/Aaron-David-HdM/Applied-Data-Analytics/blob/main/Abbildungen/Silhouette_ueber_Clustering.PNG" alt="Silhouetten-Analyse" width="500" height="350"/>
+
+__Abbildung X: Anwendung der Silhouetten-Analyse auf den überdurchschnittlichen Datensatz_
+
 
 Infolgedessen wurde der k-Means Algorithmus auf den Datensatz angewendet, worauf der folgende Scatterplot erstellt wurde.
 
 <img src="https://github.com/Aaron-David-HdM/Applied-Data-Analytics/blob/main/Abbildungen/kmeans_unter_Clustering.PNG" alt="k-Means-Algorithmus" width="500" height="350"/>
 
-__Abbildung X: Durchführung des k-Means-Algorithmus_
+__Abbildung X: Durchführung des k-Means-Algorithmus am unterdurchschnittlichen Datensatz_
+
+<img src="https://github.com/Aaron-David-HdM/Applied-Data-Analytics/blob/main/Abbildungen/kmeans_ueber_Clustering.PNG" alt="k-Means-Algorithmus" width="500" height="350"/>
+
+__Abbildung X: Durchführung des k-Means-Algorithmus am überdurchschnittlichen Datensatz_
 
 Es bildete sich ein Cluster mit geringen Ausgaben und schlechten Bewertungen, welches aus 136 Kunden bestand. Das Cluster mit besseren Bewertungen, die jedoch trotzdem unterdurchschnittlich waren und geringen Ausgaben bestand aus 205 Kunden und die letzte Gruppierung enthielt 158 Einkäufer, die mehr Geld bei ihrem Einakuf ausgegeben haben. 
 
@@ -366,19 +394,18 @@ Auch der Ward-Algorithmus wurde auf diesen Datensatz angewendet. Dabei wurden fo
 
 <img src="https://github.com/Aaron-David-HdM/Applied-Data-Analytics/blob/main/Abbildungen/Ward_unter_Clustering.PNG" alt="Ward-Algorithmus" width="500" height="350"/>
 
-__Abbildung X: Durchführung des Ward-Algorithmus_
+__Abbildung X: Durchführung des Ward-Algorithmus am unterdurchschnittlichen Datensatz_
+
+<img src="https://github.com/Aaron-David-HdM/Applied-Data-Analytics/blob/main/Abbildungen/Ward_ueber_Clustering.PNG" alt="Ward-Algorithmus" width="500" height="350"/>
+
+__Abbildung X: Durchführung des Ward-Algorithmus am Überdurchschnittlichen Datensatz_
 
 Es ist zu erkennen, dass das Cluster mit den schlechten Bewertungen und günstigeren Einkäufen mit 127 Einträgen am kleinsten ist. Dahingegen hat das Cluster mit den höheren Bewertungen bei kleineren Einkaufsbeträgen eine Größe von 189 Kunden. Das Cluster mit den Kunden, die höhere Beträge bei ihrem Einkauf ausgegeben haben enthält 183 Kunden.
 
 Wie zuvor wurde das Cluster mit der größten Differenz zwischen Männern und Frauen gesucht. Dies war in diesem Fall das Cluster mit den besseren Bewertungen und niedrigeren Ausgaben. Es bestand zu 55,12 % aus Frauen und zu 44,88 % aus Frauen. 
 
-### Interpretation der Clusteranalyse am aufgeteilten Datensatz mit unterdurchschnittlichen Bewertungen
+### Interpretation der Clusteranalyse am aufgeteilten Datensatz
 
 Auch bei der Betrachtung des Datensatzes mit unterdurchschnittlichen Bewertungen lässt sich kein eindeutiger Unterschied zwischen den Geschlechtern erkennen. Zwar lag die Differenz bei einem Cluster des k-Means-Algorithmus bei ca. 16 Prozentpunkten. Dies ist aber nicht signifikant genug, um dadurch Rückschlüsse auf alle Kunden des Shops zu schließen.
 
-### Durchführung der Clusteranalyse am aufgeteilten Datensatz mit überdurchschnittlichen Bewertungen
 
-In diesem Teil der Dokumentation zur Clusteranalyse werden nur noch die Schritte genauer erläutert, welche sich maßgeblich von den vorherigen Clusteranalysen unterscheiden. 
-
-
-### Interpretation der Clusteranalyse am aufgeteilten Datensatz mit überdurchschnittlichen Bewertungen
