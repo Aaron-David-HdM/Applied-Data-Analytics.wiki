@@ -8,6 +8,7 @@
 * scikit-learn. (o. D.). Selecting the number of clusters with silhouette analysis on KMeans clustering. Abgerufen am 30. Januar 2022, von https://scikit-learn.org/stable/auto_examples/cluster/plot_kmeans_silhouette_analysis.html
 scikit learn. (o. D.). 2.3. Clustering. Abgerufen am 1. Februar 2022, von https://scikit-learn.org/stable/modules/clustering.html 
 * Bouveyron, C., Celeux, G., Murphy, B. T. & Raftery, A. E. (2019). Model-Based Clustering and Classification for Data Science: With Applications in R (Cambridge Series in Statistical and Probabilistic Mathematics, Band 50) [E-Book]. Cambridge University Press.
+* Statista. (o. D.). Regression - Statista Definition. Statista Lexikon. Abgerufen am 3. Februar 2022, von https://de.statista.com/statistik/lexikon/definition/112/regression/
 
 Daten:
 * Pyae, A. (2019, 27. Mai). Supermarket sales (Version 3) [The dataset is one of the historical sales of supermarket company which has recorded in 3 different branches for 3 months data.]. Kaggle. https://www.kaggle.com/aungpyaeap/supermarket-sales
