@@ -94,3 +94,65 @@ Anschließend wurde der Datensatz als CSV-Datei abgespeichert.
 ```python
 df.to_csv('Einkommen_und_Verkaeufe_UseCase_4.csv', sep=',')
 ```
+
+### Durchführung der Regressionsanalyse
+
+Zuerst wurden die benötigten Programm-Bibliotheken importiert und die CSV-Datei mit dem bereinigten Datensatz gelesen.
+
+```python
+import pandas as pd
+import numpy as np
+from scipy import stats
+import statsmodels.formula.api as smf
+import matplotlib.pyplot as plt
+from mpl_toolkits.mplot3d import Axes3D
+%matplotlib inline 
+import seaborn as sns  
+
+filepath = 'Einkommen_und_Verkaeufe_UseCase_4.csv' # Bereinigte Daten für Usecase 4
+df = pd.read_csv(filepath, decimal='.')
+```
+
+Nach weiteren Untersuchungen des Datensatzes sowie dessen Werteverteilungen, mussten die Daten nochmals angepasst werden, damit gewisse Zusammenhänge erkennbar wurden. Dabei wurde zunächst das jährliche Einkommen sowie das Alter in Abhängigkeit von den jährlichen Käufen erhöht. Anschließend musste das Alter wieder auf ein Maximum von 34 Jahren gesetzt werden, damit sich die Alterswerte weiterhin innerhalb des Zielgruppenalters befanden.
+
+```python
+df.loc[df['YearlyPurchases'] < 13, 'YearlyIncome'] *= 2
+df.loc[(df['YearlyPurchases'] < 24) & (df['YearlyPurchases'] > 12), 'YearlyIncome'] *= 3
+df.loc[(df['YearlyPurchases'] < 35) & (df['YearlyPurchases'] > 23), 'YearlyIncome'] *= 4
+df.loc[df['YearlyPurchases'] > 34, 'YearlyIncome'] *= 5
+
+df.loc[df['YearlyPurchases'] < 13, 'Age'] += 2 
+df.loc[(df['YearlyPurchases'] < 24) & (df['YearlyPurchases'] > 12), 'Age'] += 3 
+df.loc[(df['YearlyPurchases'] < 35) & (df['YearlyPurchases'] > 23), 'Age'] += 4 
+df.loc[df['YearlyPurchases'] > 34, 'Age'] += 5 
+
+df.loc[df['Age'] >= 34, 'Age'] = 34
+df[['YearlyIncome']] = df[['YearlyIncome']].apply(np.int64)
+```
+
+|   |Unnamed: 0|YearlyIncome|Male|Age|YearlyPurchases|
+|---|----------|------------|----|---|---------------|
+|0  |0         |130080      |0   |34 |44             |
+|1  |1         |44820       |0   |31 |46             |
+|2  |2         |183240      |0   |28 |7              |
+|3  |3         |31872       |0   |25 |5              |
+|4  |4         |308304      |0   |30 |20             |
+
+_Ausschnitt aus dem angepassten Datensatz der Regressionsanalyse_
+
+Der Datensatz wies nach dem Importieren erneut die 'Unnamed: 0'-Spalte auf, die im nächsten Schritt entfernt wurde.
+
+```python
+df.drop(columns= ['Unnamed: 0'], inplace = True)
+```
+
+Um die Features und deren Abhängigkeiten zum Label weiter untersuchen zu können, wurde eine Korrelationsmatrix erstellt.
+```python
+corr = df.corr()
+
+mask = np.zeros_like(corr, dtype=bool)
+mask[np.triu_indices_from(mask)] = True
+cmap = sns.diverging_palette(220, 10, as_cmap=True)
+
+sns.heatmap(corr, mask=mask, cmap=cmap, annot=True,  square=True, annot_kws={"size": 12});
+```
