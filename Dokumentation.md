@@ -273,7 +273,7 @@ Auftrag/Einleitung(ohne extra Überschrift)
 
 ### Datenbeschaffung
 
-Die Daten der Klassifikationsanalyse basieren auf dem bereinigten Datensatz der Clusteranalyse und wurden für den dritten Auftrag mit weiteren Spalten und generierten Werten angepasst. Die Werte von 'Total' eigneten sich dabei gut, um ein fiktives Monatseinkommen von Kunden zu bilden zu können. Das Geschlecht der Kunden konnte als zusätzlicher, demografischer Wert ebenso auf etwaige Zusammenhänge mit dem Kaufverhalten untersucht werden. Die Spalte 'Rating' fiel im weiteren Verlauf der Datenbereinigung raus, da sie für diese Klassifikationsanalyse nicht benötigt wurde.  
+Die Daten der Klassifikationsanalyse basieren auf dem bereinigten Datensatz der Clusteranalyse und wurden für den dritten Auftrag mit weiteren Spalten und generierten Werten angepasst. Die Werte von 'Total' eigneten sich dabei gut, um ein fiktives Monatseinkommen von Kunden bilden zu können. Das Geschlecht der Kunden konnte als zusätzlicher, demografischer Wert ebenso auf etwaige Zusammenhänge mit dem Kaufverhalten untersucht werden. Die Spalte 'Rating' fiel im weiteren Verlauf der Datenbereinigung raus, da sie für diese Klassifikationsanalyse nicht benötigt wurde.  
 
 
 |     | Gender | Total | Rating | 
