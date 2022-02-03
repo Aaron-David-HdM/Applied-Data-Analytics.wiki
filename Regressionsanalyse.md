@@ -267,6 +267,14 @@ reg = Lasso(alpha=1)
 reg.fit(X_train, y_train)
 ```
 
-### Interpretation und Anpassung der Lasso-Regression
+### Interpretation und Verbesserung der Lasso-Regression
 
-Es kann auch verwendet werden, um die Beziehung zwischen den Daten zu verstehen, indem eine optionale Regressionslinie in das Diagramm gezeichnet wird. 
+Beschreiben....
+
+```python
+print('R squared training set', round(reg.score(X_train, y_train)*100, 2))
+print('R squared test set', round(reg.score(X_test, y_test)*100, 2))
+
+>>> R squared training set 16.56
+>>> R squared test set 13.86
+```
