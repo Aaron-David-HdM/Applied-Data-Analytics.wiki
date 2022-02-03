@@ -1,8 +1,7 @@
 # Use Case 4 - Regressionsanalyse:
 
-Der vierte Auftrag bestand darin, einen Zusammenhang zwischen bestimmten Variablen zum Kaufverhalten der Kunden zu bilden. 
-Hierfür wurde die abhängige Variable 'Jährliche Einkäufe' gewählt, welche in Verbindung mit den unabhängigen Variablen 'Alter' und 'Jährliches Einkommen' in Abhängigkeit zueinander gesetzt werden sollte. 
-Dafür wurde die 'Lasso-Regression' auf den Datensatz angewandt, welche eine Art der linearen Regression darstellt. 
+Der vierte Auftrag bestand darin, die Anzahl jährlicher Käufe der Kunden anhand ihres jährlichen Einkommens und ihre Alters zu prognostizieren. Auch hier setzte sich das Zielgruppenalter aus 18- bis 34-jährigen Kunden zusammen.
+Hierfür wurde die abhängige Variable 'YearlyPurchases' gewählt, die anhand der unabhängigen Variablen 'Age' und 'YearlyIncome' mittels Lasso-Regression vorhergesagt werden sollte. 
 
 ### Was ist eine Regressionsanalyse?
 
