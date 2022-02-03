@@ -1,6 +1,6 @@
 # Use Case 4 - Regressionsanalyse:
 
-Der 4. Use Case bestand darin, einen Zusammenhang zwischen bestimmten Variablen zum Kaufverhalten der Kunden zu bilden. 
+Der vierte Auftrag bestand darin, einen Zusammenhang zwischen bestimmten Variablen zum Kaufverhalten der Kunden zu bilden. 
 Hierfür wurde die abhängige Variable 'Jährliche Einkäufe' gewählt, welche in Verbindung mit den unabhängigen Variablen 'Alter' und 'Jährliches Einkommen' in Abhängigkeit zueinander gesetzt werden sollte. 
 Dafür wurde die 'Lasso-Regression' auf den Datensatz angewandt, welche eine Art der linearen Regression darstellt. 
 
