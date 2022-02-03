@@ -160,3 +160,31 @@ sns.heatmap(corr, mask=mask, cmap=cmap, annot=True,  square=True, annot_kws={"si
 ![Korrelations-Heatmap der Regressionsanalyse](https://github.com/Aaron-David-HdM/Applied-Data-Analytics/blob/main/Abbildungen/Korrelations_Heatmap_Regressionsanalyse.png)  
 _Abbildung X: Korrelations-Heatmap der Regressionsanalyse_
 
+Die Korrelationsmatrix wies keine sonderlich großen Abhängigkeiten auf. Der höchste Korrelationskoeffizienten von 0,36 trat bei den jährlichen Käufen in Abhängigkeit von dem jährlichen Einkommen auf. Auch das Alter der Käufer im Zusammenhang mit den jährlichen Einkäufen lag lediglich bei einem Korrelationskoeffizienten von 0,2. Der Rest der Features wies keine nennenswerte Korrelation mit dem Label auf. 
+
+Nach dem Analysieren der Korrelationsmatrix wurden weitere Plots und Graphen erstellt. Diese sollten dem Aufzeigen neuer Zusammenhänge dienen, bestätigten jedoch nur die bereits bekannten Zusammenhänge, dass ältere Menschen mehr verdienten und mehr Käufe tätigten.
+
+
+```python
+sns.scatterplot(data=df, x="YearlyIncome", y="YearlyPurchases")
+```
+![Scatterplot der Regressionsanalyse](https://github.com/Aaron-David-HdM/Applied-Data-Analytics/blob/main/Abbildungen/Scatterplot_Regressionsanalyse.png)  
+_Abbildung X: Scatterplot der Regressionsanalyse_
+
+
+```python
+sns.pairplot(data=df, hue="Male");
+```
+![Pairplot der Regressionsanalyse](https://github.com/Aaron-David-HdM/Applied-Data-Analytics/blob/main/Abbildungen/Pairplot_Regressionsanalyse.png)  
+_Abbildung X: Pairplot der Regressionsanalyse_
+
+
+```python
+sns.jointplot(x="YearlyIncome", y="YearlyPurchases", hue="Male", data=df);
+```
+![Jointplot der Regressionsanalyse](https://github.com/Aaron-David-HdM/Applied-Data-Analytics/blob/main/Abbildungen/Jointplot_Regressionsanalyse.png)  
+_Abbildung X: Jointplot der Regressionsanalyse_
+
+
+
+Es kann auch verwendet werden, um die Beziehung zwischen den Daten zu verstehen, indem eine optionale Regressionslinie in das Diagramm gezeichnet wird. 
