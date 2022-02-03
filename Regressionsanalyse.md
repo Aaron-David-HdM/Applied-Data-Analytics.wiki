@@ -21,11 +21,11 @@ Die Daten der Regressionsanalyse basieren ebenfalls auf dem bereinigten Datensat
 | 3   | Male | 489.05 | 8.4 | 
 | 4   | Male | 634.38 | 5.3 | 
 
-_Ausschnitt aus dem Rohdatensatz der Klassifikationsanalyse_
+_Ausschnitt aus dem Rohdatensatz für die Regressionsanalyse_
 
 ### Datenbereinigung
 
-FÜr die Datenbereinigung wurde zunächst der Rohdatensatz zusammen mit benötigten Bibliotheken importiert.
+Für die Datenbereinigung wurde zunächst der Rohdatensatz zusammen mit den benötigten Programm-Bibliotheken importiert.
 
 ```python
 import pandas as pd
@@ -43,7 +43,7 @@ df = pd.read_csv(filepath, decimal='.')
 | 3   | 4 | Male | 489.05 | 8.4 | 
 | 4   | 5 | Male | 634.38 | 5.3 | 
 
-_Ausschnitt aus dem Rohdatensatz der Klassifikationsanalyse nach dem Importieren_
+_Ausschnitt aus dem Rohdatensatz der Regressionsanalyse nach dem Importieren_
 
 Auch hier wurde automatisch die nicht benötigte 'Unnamed: 0'-Spalte erzeugt, welche im weiteren Verlauf wieder aus dem Datensatz entfernt wurde. Zunächst wurden jedoch die Daten für das jährliche Einkommen aus den Werten der 'Total'-Spalte erzeugt, gerundet und deren Datentypen von Floats zu Integern abgeändert.
 
