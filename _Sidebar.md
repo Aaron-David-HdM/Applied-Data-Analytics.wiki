@@ -3,7 +3,7 @@
 <details>
 <summary>UseCase 1 - A/B-Test</summary>
 <ol>
-<li> <a href="https://github.com/Aaron-David-HdM/Applied-Data-Analytics/wiki/A-B-Test#auftrag"> Auftrag</a> </li>
+<li> <a href="https://github.com/Aaron-David-HdM/Applied-Data-Analytics/wiki/A-B-Test"> Auftrag</a> </li>
 <li> <a href="https://github.com/Aaron-David-HdM/Applied-Data-Analytics/wiki/A-B-Test#use-case-1---ab-test"> Was ist ein A/B-Test?</a> </li>
 <li> <a href="https://github.com/Aaron-David-HdM/Applied-Data-Analytics/wiki/A-B-Test#datenbeschaffung"> Datenbeschaffung</a> </li>
 <li> <a href="https://github.com/Aaron-David-HdM/Applied-Data-Analytics/wiki/A-B-Test#datenbereinigung"> Datenbereinigung</a> </li>
