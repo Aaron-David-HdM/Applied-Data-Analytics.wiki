@@ -277,3 +277,21 @@ print('R squared test set', round(reg.score(X_test, y_test)*100, 2))
 >>> R squared training set 16.56
 >>> R squared test set 13.86
 ```
+
+Beschreiben…
+```Python
+from sklearn.metrics import mean_squared_error
+
+# Trainings data
+pred_train = reg.predict(X_train)
+mse_train = mean_squared_error(y_train, pred_train)
+print('MSE training set', round(mse_train, 2))
+
+# Test data
+pred = reg.predict(X_test)
+mse_test =mean_squared_error(y_test, pred)
+print('MSE test set', round(mse_test, 2))
+
+>>> MSE training set 152.22
+>>> MSE test set 168.43
+```
