@@ -297,4 +297,42 @@ print('MSE test set', round(mse_test, 2))
 >>> MSE training set 152.22
 >>> MSE test set 168.43
 ```
-Beschreiben und den RMSE noch nachträglich hinzufügen (genauere Abweichung?->recherchieren) 
+
+Um darzustellen, wie sehr die Schätzung durchschnittlich von dem tatsächlichen Wert abweicht, wurde zusätzlich die Wurzel der mittleren Fehlerquadratsumme (RSME) berechnet.
+
+```python
+rmse = np.sqrt(mean_squared_error(y_test,pred))
+print(rmse)
+
+>>> 12.978225869866707
+```
+Der RMSE-Wert war, im Bezug auf diesen UseCase und dessen Daten, doch ziemlich groß. Ein Versuch das Modell und dessen Ergebnis zu verbessern bestand darin, den zuvor willkürlich gewählten Alpha-Wert durch den optimalen Alpha-Wert zu ersetzten. Dieser konnte mit Hilfe einer 'K-fold cross validation' ermittelt werden. 
+
+
+```python
+from sklearn.linear_model import LassoCV
+
+model = LassoCV(cv=5, random_state=0, max_iter=10000)
+
+# Fit model
+model_ = model.fit(X_train, y_train)
+
+model.alpha_
+
+>>> 0.004913849297115946
+```
+
+Nach dem Ermitteln des optimalen Alpha-Wertes wurde die Lasso-Regression mit diesem erneut durchgeführt.
+
+```python
+lasso_best = Lasso(alpha=model.alpha_)
+lasso_best.fit(X_train, y_train)
+```
+```python
+print('R squared training set', round(lasso_best.score(X_train, y_train)*100, 2))
+print('R squared test set', round(lasso_best.score(X_test, y_test)*100, 2))
+
+>>> R squared training set 17.61
+>>> R squared test set 13.79
+```
+Leider wies der R²-Wert mit 17,62 beziehungsweise 13,79 keinen deutlich besseren Wert auf und verblieb somit deutlich unter dem gewünschten Ergebnis. 
