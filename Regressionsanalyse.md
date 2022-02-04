@@ -345,6 +345,4 @@ sns.lmplot(x='YearlyIncome', y='YearlyPurchases', data=df, line_kws={'color':'re
 ![lm-Plot der Regressionsanalyse](https://github.com/Aaron-David-HdM/Applied-Data-Analytics/blob/main/Abbildungen/lm-plot_Regressionsanalyse.png)  
 _Abbildung X: lm-Plot der Regressionsanalyse_
 
-
-
-Starke streuung daher schwierig
+Anhand des lm-Plots und der darin enthaltenen Regressionslinie kann die starke Streuung der Datenpunkte gesehen werden. Diese Streuung macht es dem Modell beinahe unmöglich, vernünftige Prognosen zu treffen. Daher sind die Dverwendeten Daten dieser Regressionsanalyse vermutlich nicht geeignet. Abschließend kann gesagt werden, dass dieses Modell kein brauchbares Ergebnis liefert und somit auch keinen Mehrwert für das Unternehmen darstellt.
