@@ -1,1 +1,0 @@
-Hier kommen die zu beantwortenden Fragen für die Präsentation:
