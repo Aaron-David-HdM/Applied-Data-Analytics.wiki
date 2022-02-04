@@ -1,5 +1,6 @@
 Herzlich Willkommen zum Applied-Data-Analytics Wiki!
 
-Auf der rechten Seite finden Sie zum einen die einzelnen, unstrukturierten Seiten der Dokumentation, die durch GitHub-Wiki vorgegeben sind und zum anderen ein strukturiertes Inhaltsverzeichnis.
+Dies ist eine automatisch generierte Seite, die nicht entfernt beziehungsweise umbenannt werden konnte.
+Auf der rechten Seite finden Sie die einzelnen Abschnitte der Dokumentation.
 
 
