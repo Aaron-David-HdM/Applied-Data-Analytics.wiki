@@ -336,3 +336,15 @@ print('R squared test set', round(lasso_best.score(X_test, y_test)*100, 2))
 >>> R squared test set 13.79
 ```
 Leider wies der R²-Wert mit 17,62 beziehungsweise 13,79 keinen deutlich besseren Wert auf und verblieb somit deutlich unter dem gewünschten Ergebnis. 
+
+Anhand dieses Models können keine verlässlichen Vorhersagen bezüglich der jährlichen Käufe anhand des jährlichen Einkommens und des Alters der Kunden getroffen werden. Um das Problem dieses Modells beziehungsweise dieses Datensatzes zu visualisieren, wurde ein lm-Plot mit dem Einkommen auf der X-Achse und den Käufen auf der Y-Achse erstellt. 
+
+```python
+sns.lmplot(x='YearlyIncome', y='YearlyPurchases', data=df, line_kws={'color':'red'}, height=5, ci=None);
+```
+![lm-Plot der Regressionsanalyse](https://github.com/Aaron-David-HdM/Applied-Data-Analytics/blob/main/Abbildungen/lm-plot_Regressionsanalyse.png)  
+_Abbildung X: lm-Plot der Regressionsanalyse_
+
+
+
+Starke streuung daher schwierig
