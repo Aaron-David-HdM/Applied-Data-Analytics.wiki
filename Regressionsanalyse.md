@@ -268,7 +268,7 @@ reg.fit(X_train, y_train)
 
 ### Interpretation und Verbesserung der Lasso-Regression
 
-Beschreiben....
+Nach dem Trainieren und Testen des Modells wurden zunächst die R²-Werte ausgegeben. Der R²-Wert wird als ein statistisches Maß genutzt, um zu beschreiben, wie nah die von dem Modell erzeugte Regressionslinie an den Datenpunkten liegt und wie gut das lineare Modell an eine Gruppe von Beobachtungen angepasst ist. 
 
 ```python
 print('R squared training set', round(reg.score(X_train, y_train)*100, 2))
@@ -277,8 +277,10 @@ print('R squared test set', round(reg.score(X_test, y_test)*100, 2))
 >>> R squared training set 16.56
 >>> R squared test set 13.86
 ```
+Beim ersten Durchlauf der Lasso-Regression, erzielte das Modell mit dem Trainingsdatensatz einen R²-Wert von 16,56% und mit dem Testdatensatz einen R²-Wert von 13,86%. Die R²-Werte waren leider nicht sonderlich gut.
+Ein niedriger R²-Wert gilt allerdings nicht grundsätzlich als schlecht. Er zeigt aber auf jeden Fall, dass das Model schlecht an die Daten angepasst ist und Schwierigkeiten hat, die Streuung der Antwortvariable zu erklären.
 
-Beschreiben…
+Als nächstes wurde die mittlere quadratische Abweichung (Mean-Squared-Error) ausgegeben, die den Schätzfehler des Modells beschreibt.
 ```Python
 from sklearn.metrics import mean_squared_error
 
@@ -295,3 +297,4 @@ print('MSE test set', round(mse_test, 2))
 >>> MSE training set 152.22
 >>> MSE test set 168.43
 ```
+Beschreiben und den RMSE noch nachträglich hinzufügen (genauere Abweichung?->recherchieren) 
