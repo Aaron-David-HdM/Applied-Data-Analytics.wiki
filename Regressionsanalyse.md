@@ -3,7 +3,7 @@
 Der vierte Auftrag bestand darin, die Anzahl jährlicher Käufe der Kunden anhand ihres jährlichen Einkommens und ihre Alters zu prognostizieren. Auch hier setzte sich das Zielgruppenalter aus 18- bis 34-jährigen Kunden zusammen.
 Hierfür wurde die abhängige Variable 'YearlyPurchases' gewählt, die anhand der unabhängigen Variablen 'Age' und 'YearlyIncome' mittels Lasso-Regression vorhergesagt werden sollte. 
 
-### Was ist eine Regressionsanalyse? (Stimmt das so? Es wird eine Funktion berechnet? Bitte nochmal checken.)
+### Was ist eine Regressionsanalyse?
 
 Die Regressionsanalyse wird verwendet, um Zusammenhänge zwischen mehreren Variablen anzugeben. Dabei ist zu beachten, dass mindestens eine der Variablen abhängig sein muss und eine unabhängig, weshalb auch von der "linearen Regression" gesprochen wird. 
 Bei der Regressionsanalyse wird eine Funktion berechnet, welche anhand einer Geraden die Abhängigkeit der Variablen darstellt. Mit dieser Geraden können Vorhersagen für die abhängige Variable getroffen werden, indem bestimmte Werte für die unabhängige Variable eingesetzt werden, um einen statistischen Zusammenhang darzustellen (vgl. Statista, o. D.). 
